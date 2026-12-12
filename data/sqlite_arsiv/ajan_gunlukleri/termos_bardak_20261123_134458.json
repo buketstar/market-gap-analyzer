@@ -1,0 +1,1082 @@
+{
+  "calisma_id": "termos bardak 2026-11-23 13:44:58",
+  "kategori": "termos bardak",
+  "yorum_hedefi": 15,
+  "yorum_cekildi": false,
+  "adimlar": [
+    {
+      "adim": 1,
+      "dusunce": "",
+      "cagri": "pazar_ozeti",
+      "argumanlar": {},
+      "sonuc": {
+        "kategori": "termos bardak",
+        "pazarlar": {
+          "ana": {
+            "para_birimi": "TRY",
+            "platformlar": [
+              "Amazon",
+              "Hepsiburada",
+              "Trendyol",
+              "n11"
+            ],
+            "segment_sinirlari": {
+              "ekonomik_en_fazla": 709.98,
+              "orta_en_fazla": 1299.6666666666667
+            },
+            "segmentler": {
+              "ekonomik": {
+                "urun": 34,
+                "talep": 3757,
+                "agirlikli_puan": 3.95,
+                "fiyat_araligi": [
+                  304.36,
+                  705.47
+                ],
+                "platformlar": {
+                  "Amazon": 11,
+                  "Hepsiburada": 1,
+                  "Trendyol": 19,
+                  "n11": 3
+                },
+                "markalar_talebe_gore": {
+                  "Vera Hediye": 1752,
+                  "Dynamic": 380,
+                  "MEG TASARIM DÜNYASI": 317,
+                  "markasız": 236,
+                  "Karaca": 236
+                }
+              },
+              "orta": {
+                "urun": 34,
+                "talep": 11554,
+                "agirlikli_puan": 4.27,
+                "fiyat_araligi": [
+                  719.0,
+                  1299.0
+                ],
+                "platformlar": {
+                  "Amazon": 11,
+                  "Hepsiburada": 12,
+                  "Trendyol": 6,
+                  "n11": 5
+                },
+                "markalar_talebe_gore": {
+                  "Stanley": 9849,
+                  "KORKMAZ": 1061,
+                  "Contigo": 333,
+                  "Karaca": 179,
+                  "Simple Modern": 68
+                }
+              },
+              "premium": {
+                "urun": 34,
+                "talep": 9306,
+                "agirlikli_puan": 4.16,
+                "fiyat_araligi": [
+                  1300.0,
+                  2563.7
+                ],
+                "platformlar": {
+                  "Amazon": 4,
+                  "Hepsiburada": 4,
+                  "Trendyol": 4,
+                  "n11": 22
+                },
+                "markalar_talebe_gore": {
+                  "Stanley": 9291,
+                  "Zojirushi": 12,
+                  "markasız": 3
+                }
+              }
+            }
+          },
+          "uluslararasi": {
+            "para_birimi": "GBP",
+            "platformlar": [
+              "AliExpress"
+            ],
+            "segment_sinirlari": {
+              "ekonomik_en_fazla": 5.400000000000001,
+              "orta_en_fazla": 10.37
+            },
+            "segmentler": {
+              "ekonomik": {
+                "urun": 10,
+                "talep": 2275,
+                "agirlikli_puan": 4.59,
+                "fiyat_araligi": [
+                  2.2,
+                  5.4
+                ],
+                "platformlar": {
+                  "AliExpress": 10
+                },
+                "markalar_talebe_gore": {
+                  "Thermo Cafe": 1311,
+                  "markasız": 964
+                }
+              },
+              "orta": {
+                "urun": 10,
+                "talep": 1426,
+                "agirlikli_puan": 4.75,
+                "fiyat_araligi": [
+                  5.61,
+                  10.37
+                ],
+                "platformlar": {
+                  "AliExpress": 10
+                },
+                "markalar_talebe_gore": {
+                  "Tyeso": 943,
+                  "markasız": 454,
+                  "HTMCK": 29
+                }
+              },
+              "premium": {
+                "urun": 9,
+                "talep": 238,
+                "agirlikli_puan": 4.91,
+                "fiyat_araligi": [
+                  12.0,
+                  29.89
+                ],
+                "platformlar": {
+                  "AliExpress": 9
+                },
+                "markalar_talebe_gore": {
+                  "markasız": 206,
+                  "Tyeso": 32,
+                  "Tiger": 0,
+                  "Rilakkuma": 0
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "adim": 2,
+      "dusunce": "",
+      "cagri": "adaylari_getir",
+      "argumanlar": {
+        "pazar": "ana",
+        "segment": "ekonomik"
+      },
+      "sonuc": {
+        "segment": "ekonomik",
+        "pazar": "ana",
+        "aday_sayisi": 34,
+        "adaylar": [
+          {
+            "urun_id": 202,
+            "ad": "Vera Hediye Paslanmaz Çelik Termos Siyah Renk 3 Bardaklı 500 ml Termos Seti Vakumlu Termos",
+            "marka": "Vera Hediye",
+            "platform": "Trendyol",
+            "pazar": "ana",
+            "segment": "ekonomik",
+            "fiyat": 620.0,
+            "para_birimi": "TRY",
+            "puan": 3.7,
+            "degerlendirme": 1752,
+            "kayitli_yorum": 0,
+            "secildi": false
+          },
+          {
+            "urun_id": 60,
+            "ad": "MEG TASARIM DÜNYASI Kişiye Özel Siyah Renk Çelik Termos Mug Bardak Hediyelik",
+            "marka": "MEG TASARIM DÜNYASI",
+            "platform": "Trendyol",
+            "pazar": "ana",
+            "segment": "ekonomik",
+            "fiyat": 341.8,
+            "para_birimi": "TRY",
+            "puan": 4.0,
+            "degerlendirme": 317,
+            "kayitli_yorum": 0,
+            "secildi": false
+          },
+          {
+            "urun_id": 208,
+            "ad": "Karaca Rainbow Orange Paslanmaz Çelik Termos 500 ml (8 SAATE KADAR SICAK/SOĞUK TUTMA)",
+            "marka": "Karaca",
+            "platform": "Trendyol",
+            "pazar": "ana",
+            "segment": "ekonomik",
+            "fiyat": 549.99,
+            "para_birimi": "TRY",
+            "puan": 4.1,
+            "degerlendirme": 236,
+            "kayitli_yorum": 0,
+            "secildi": false
+          },
+          {
+            "urun_id": 233,
+            "ad": "Dynamic 350ml Paslanmaz Çelik Termos, 5 Saat Sıcak 7 Saat Soğuk Saklama, İkili Renk Seçene",
+            "marka": "Dynamic",
+            "platform": "Amazon",
+            "pazar": "ana",
+            "segment": "ekonomik",
+            "fiyat": 449.0,
+            "para_birimi": "TRY",
+            "puan": 3.8,
+            "degerlendirme": 190,
+            "kayitli_yorum": 0,
+            "secildi": false
+          },
+          {
+            "urun_id": 237,
+            "ad": "Dynamıc Paslanmaz Çelik Termos (Krem, 500ml)",
+            "marka": "Dynamic",
+            "platform": "Amazon",
+            "pazar": "ana",
+            "segment": "ekonomik",
+            "fiyat": 499.0,
+            "para_birimi": "TRY",
+            "puan": 3.8,
+            "degerlendirme": 190,
+            "kayitli_yorum": 0,
+            "secildi": false
+          },
+          {
+            "urun_id": 56,
+            "ad": "Genel Markalar Kişiye Özel 280 ML Kulplu Çelik Bardak Termos ANNELER GÜNÜ HEDİYE",
+            "marka": null,
+            "platform": "Trendyol",
+            "pazar": "ana",
+            "segment": "ekonomik",
+            "fiyat": 383.29,
+            "para_birimi": "TRY",
+            "puan": 4.2,
+            "degerlendirme": 190,
+            "kayitli_yorum": 0,
+            "secildi": false
+          },
+          {
+            "urun_id": 74,
+            "ad": "Espressolab Paslanmaz Çelik Beyaz Metal Kupa 360 ml Vakum Kapaklı Isı Yalıtımlı No:90",
+            "marka": "Espressolab",
+            "platform": "Trendyol",
+            "pazar": "ana",
+            "segment": "ekonomik",
+            "fiyat": 632.1,
+            "para_birimi": "TRY",
+            "puan": 4.6,
+            "degerlendirme": 180,
+            "kayitli_yorum": 0,
+            "secildi": false
+          },
+          {
+            "urun_id": 240,
+            "ad": "Contigo Huron Pro Snapseal Termos Bardak 470 ml Kahverengi",
+            "marka": "Contigo",
+            "platform": "Amazon",
+            "pazar": "ana",
+            "segment": "ekonomik",
+            "fiyat": 705.47,
+            "para_birimi": "TRY",
+            "puan": 4.3,
+            "degerlendirme": 125,
+            "kayitli_yorum": 0,
+            "secildi": false
+          },
+          {
+            "urun_id": 232,
+            "ad": "Starbucks Puslu Yeşil Termos 414 ml- 11139686 İçecek Bardağı Modeli - Paslanmaz Çelik Malz",
+            "marka": "Starbucks",
+            "platform": "Hepsiburada",
+            "pazar": "ana",
+            "segment": "ekonomik",
+            "fiyat": 509.0,
+            "para_birimi": "TRY",
+            "puan": 4.6,
+            "degerlendirme": 109,
+            "kayitli_yorum": 0,
+            "secildi": false
+          },
+          {
+            "urun_id": 203,
+            "ad": "Weather Forecast 316 L Çelik Sarı 420 ml Vakumlu Sıcak Soğuk Kahve El Termos Mug cin486sr",
+            "marka": "Weather Forecast",
+            "platform": "Trendyol",
+            "pazar": "ana",
+            "segment": "ekonomik",
+            "fiyat": 555.56,
+            "para_birimi": "TRY",
+            "puan": 4.5,
+            "degerlendirme": 73,
+            "kayitli_yorum": 0,
+            "secildi": false
+          }
+        ]
+      }
+    },
+    {
+      "adim": 3,
+      "dusunce": "",
+      "cagri": "rakip_sec",
+      "argumanlar": {
+        "urun_id": 202,
+        "gerekce": "Ekonomik segmentte yüksek talebe sahip popüler set ürünü, Trendyol."
+      },
+      "sonuc": {
+        "tamam": true,
+        "secilen_sayisi": 1,
+        "urun": {
+          "urun_id": 202,
+          "ad": "Vera Hediye Paslanmaz Çelik Termos Siyah Renk 3 Bardaklı 500 ml Termos Seti Vakumlu Termos",
+          "marka": "Vera Hediye",
+          "platform": "Trendyol",
+          "pazar": "ana",
+          "segment": "ekonomik",
+          "fiyat": 620.0,
+          "para_birimi": "TRY",
+          "puan": 3.7,
+          "degerlendirme": 1752,
+          "kayitli_yorum": 0,
+          "secildi": true
+        }
+      }
+    },
+    {
+      "adim": 4,
+      "dusunce": "",
+      "cagri": "rakip_sec",
+      "argumanlar": {
+        "gerekce": "Ekonomik segmentte Karaca markasını temsil eden popüler model, Trendyol.",
+        "urun_id": 208
+      },
+      "sonuc": {
+        "tamam": true,
+        "secilen_sayisi": 2,
+        "urun": {
+          "urun_id": 208,
+          "ad": "Karaca Rainbow Orange Paslanmaz Çelik Termos 500 ml (8 SAATE KADAR SICAK/SOĞUK TUTMA)",
+          "marka": "Karaca",
+          "platform": "Trendyol",
+          "pazar": "ana",
+          "segment": "ekonomik",
+          "fiyat": 549.99,
+          "para_birimi": "TRY",
+          "puan": 4.1,
+          "degerlendirme": 236,
+          "kayitli_yorum": 0,
+          "secildi": true
+        }
+      }
+    },
+    {
+      "adim": 5,
+      "dusunce": "",
+      "cagri": "rakip_sec",
+      "argumanlar": {
+        "urun_id": 233,
+        "gerekce": "Ekonomik segmentte Amazon platformunu ve Dynamic markasını temsil eden yüksek talepli model."
+      },
+      "sonuc": {
+        "tamam": true,
+        "secilen_sayisi": 3,
+        "urun": {
+          "urun_id": 233,
+          "ad": "Dynamic 350ml Paslanmaz Çelik Termos, 5 Saat Sıcak 7 Saat Soğuk Saklama, İkili Renk Seçene",
+          "marka": "Dynamic",
+          "platform": "Amazon",
+          "pazar": "ana",
+          "segment": "ekonomik",
+          "fiyat": 449.0,
+          "para_birimi": "TRY",
+          "puan": 3.8,
+          "degerlendirme": 190,
+          "kayitli_yorum": 0,
+          "secildi": true
+        }
+      }
+    },
+    {
+      "adim": 6,
+      "dusunce": "",
+      "cagri": "adaylari_getir",
+      "argumanlar": {
+        "pazar": "ana",
+        "segment": "orta"
+      },
+      "sonuc": {
+        "segment": "orta",
+        "pazar": "ana",
+        "aday_sayisi": 34,
+        "adaylar": [
+          {
+            "urun_id": 33,
+            "ad": "Stanley the aerolight transit termos bardak 0 35 lt",
+            "marka": "Stanley",
+            "platform": "Hepsiburada",
+            "pazar": "ana",
+            "segment": "orta",
+            "fiyat": 1230.0,
+            "para_birimi": "TRY",
+            "puan": 4.6,
+            "degerlendirme": 2247,
+            "kayitli_yorum": 14,
+            "secildi": false
+          },
+          {
+            "urun_id": 28,
+            "ad": "Stanley the aerolight transit termos bardak 0 47 lt",
+            "marka": "Stanley",
+            "platform": "Hepsiburada",
+            "pazar": "ana",
+            "segment": "orta",
+            "fiyat": 1000.0,
+            "para_birimi": "TRY",
+            "puan": 3.6,
+            "degerlendirme": 2148,
+            "kayitli_yorum": 15,
+            "secildi": false
+          },
+          {
+            "urun_id": 97,
+            "ad": "Stanley The Aerolight Transit Termos Bardak 0.35 Lt",
+            "marka": "Stanley",
+            "platform": "Hepsiburada",
+            "pazar": "ana",
+            "segment": "orta",
+            "fiyat": 1147.0,
+            "para_birimi": "TRY",
+            "puan": 4.6,
+            "degerlendirme": 1345,
+            "kayitli_yorum": 0,
+            "secildi": false
+          },
+          {
+            "urun_id": 229,
+            "ad": "Stanley The Aerolight Transit Termos Bardak 0.35 Lt",
+            "marka": "Stanley",
+            "platform": "Hepsiburada",
+            "pazar": "ana",
+            "segment": "orta",
+            "fiyat": 1275.0,
+            "para_birimi": "TRY",
+            "puan": 4.7,
+            "degerlendirme": 1097,
+            "kayitli_yorum": 0,
+            "secildi": false
+          },
+          {
+            "urun_id": 235,
+            "ad": "STANLEY Cafe To-Go Travel Mug 8oz Termos Bardak 0.23 Litre - Pembe Kuvars (Rose Quartz) | ",
+            "marka": "Stanley",
+            "platform": "Amazon",
+            "pazar": "ana",
+            "segment": "orta",
+            "fiyat": 1099.99,
+            "para_birimi": "TRY",
+            "puan": 4.3,
+            "degerlendirme": 957,
+            "kayitli_yorum": 0,
+            "secildi": false
+          },
+          {
+            "urun_id": 85,
+            "ad": "Stanley The Aerolıght Transıt Mug 0.47 Lt  16 Oz Hammertone Green 10-10787-202",
+            "marka": "Stanley",
+            "platform": "Hepsiburada",
+            "pazar": "ana",
+            "segment": "orta",
+            "fiyat": 1275.0,
+            "para_birimi": "TRY",
+            "puan": 4.0,
+            "degerlendirme": 661,
+            "kayitli_yorum": 0,
+            "secildi": false
+          },
+          {
+            "urun_id": 57,
+            "ad": "KORKMAZ Termos Bardak 480 Ml (BEYAZ)",
+            "marka": "KORKMAZ",
+            "platform": "Trendyol",
+            "pazar": "ana",
+            "segment": "orta",
+            "fiyat": 752.79,
+            "para_birimi": "TRY",
+            "puan": 4.2,
+            "degerlendirme": 468,
+            "kayitli_yorum": 0,
+            "secildi": false
+          },
+          {
+            "urun_id": 32,
+            "ad": "Freedom plus siyah kahve bardagi a5539",
+            "marka": "KORKMAZ",
+            "platform": "Trendyol",
+            "pazar": "ana",
+            "segment": "orta",
+            "fiyat": 759.0,
+            "para_birimi": "TRY",
+            "puan": 4.3,
+            "degerlendirme": 463,
+            "kayitli_yorum": 14,
+            "secildi": false
+          },
+          {
+            "urun_id": 222,
+            "ad": "Stanley The Aerolight Transit Termos Bardak 0.47 Lt",
+            "marka": "Stanley",
+            "platform": "Hepsiburada",
+            "pazar": "ana",
+            "segment": "orta",
+            "fiyat": 1149.0,
+            "para_birimi": "TRY",
+            "puan": 4.3,
+            "degerlendirme": 316,
+            "kayitli_yorum": 0,
+            "secildi": false
+          },
+          {
+            "urun_id": 223,
+            "ad": "Stanley The AeroLight Transit Termos Bardak 0.47 Lt Siyah Çelik Malzeme ile Hafif ve Taşın",
+            "marka": "Stanley",
+            "platform": "Hepsiburada",
+            "pazar": "ana",
+            "segment": "orta",
+            "fiyat": 999.0,
+            "para_birimi": "TRY",
+            "puan": 4.4,
+            "degerlendirme": 299,
+            "kayitli_yorum": 0,
+            "secildi": false
+          }
+        ]
+      }
+    },
+    {
+      "adim": 7,
+      "dusunce": "",
+      "cagri": "rakip_sec",
+      "argumanlar": {
+        "gerekce": "Orta segmentte en yüksek talebe sahip Stanley Aerolight transit model, Hepsiburada.",
+        "urun_id": 33
+      },
+      "sonuc": {
+        "tamam": true,
+        "secilen_sayisi": 4,
+        "urun": {
+          "urun_id": 33,
+          "ad": "Stanley the aerolight transit termos bardak 0 35 lt",
+          "marka": "Stanley",
+          "platform": "Hepsiburada",
+          "pazar": "ana",
+          "segment": "orta",
+          "fiyat": 1230.0,
+          "para_birimi": "TRY",
+          "puan": 4.6,
+          "degerlendirme": 2247,
+          "kayitli_yorum": 14,
+          "secildi": true
+        }
+      }
+    },
+    {
+      "adim": 8,
+      "dusunce": "",
+      "cagri": "rakip_sec",
+      "argumanlar": {
+        "gerekce": "Orta segmentte farklı bir marka (Korkmaz) ve yüksek talep, Trendyol.",
+        "urun_id": 57
+      },
+      "sonuc": {
+        "tamam": true,
+        "secilen_sayisi": 5,
+        "urun": {
+          "urun_id": 57,
+          "ad": "KORKMAZ Termos Bardak 480 Ml (BEYAZ)",
+          "marka": "KORKMAZ",
+          "platform": "Trendyol",
+          "pazar": "ana",
+          "segment": "orta",
+          "fiyat": 752.79,
+          "para_birimi": "TRY",
+          "puan": 4.2,
+          "degerlendirme": 468,
+          "kayitli_yorum": 0,
+          "secildi": true
+        }
+      }
+    },
+    {
+      "adim": 9,
+      "dusunce": "",
+      "cagri": "rakip_sec",
+      "argumanlar": {
+        "gerekce": "Orta segmentte Amazon platformunu temsil eden Stanley Cafe To-Go Travel Mug, Amazon.",
+        "urun_id": 235
+      },
+      "sonuc": {
+        "tamam": true,
+        "secilen_sayisi": 6,
+        "urun": {
+          "urun_id": 235,
+          "ad": "STANLEY Cafe To-Go Travel Mug 8oz Termos Bardak 0.23 Litre - Pembe Kuvars (Rose Quartz) | ",
+          "marka": "Stanley",
+          "platform": "Amazon",
+          "pazar": "ana",
+          "segment": "orta",
+          "fiyat": 1099.99,
+          "para_birimi": "TRY",
+          "puan": 4.3,
+          "degerlendirme": 957,
+          "kayitli_yorum": 0,
+          "secildi": true
+        }
+      }
+    },
+    {
+      "adim": 10,
+      "dusunce": "",
+      "cagri": "adaylari_getir",
+      "argumanlar": {
+        "segment": "premium",
+        "pazar": "ana"
+      },
+      "sonuc": {
+        "segment": "premium",
+        "pazar": "ana",
+        "aday_sayisi": 34,
+        "adaylar": [
+          {
+            "urun_id": 99,
+            "ad": "Stanley The Iceflow Flip Straw Pipetli Termos Bardak 0,89 Lt",
+            "marka": "Stanley",
+            "platform": "Hepsiburada",
+            "pazar": "ana",
+            "segment": "premium",
+            "fiyat": 1615.0,
+            "para_birimi": "TRY",
+            "puan": 4.1,
+            "degerlendirme": 5173,
+            "kayitli_yorum": 0,
+            "secildi": false
+          },
+          {
+            "urun_id": 90,
+            "ad": "Stanley The Iceflow Flip Straw Pipetli Termos Bardak 0,89 Lt",
+            "marka": "Stanley",
+            "platform": "Hepsiburada",
+            "pazar": "ana",
+            "segment": "premium",
+            "fiyat": 1615.0,
+            "para_birimi": "TRY",
+            "puan": 4.0,
+            "degerlendirme": 2374,
+            "kayitli_yorum": 0,
+            "secildi": false
+          },
+          {
+            "urun_id": 67,
+            "ad": "Stanley The Transit Fliptop Mug 0.47 L Termos Kupa Bardak Matara Pudra",
+            "marka": "Stanley",
+            "platform": "Trendyol",
+            "pazar": "ana",
+            "segment": "premium",
+            "fiyat": 1699.0,
+            "para_birimi": "TRY",
+            "puan": 4.6,
+            "degerlendirme": 1081,
+            "kayitli_yorum": 0,
+            "secildi": false
+          },
+          {
+            "urun_id": 145,
+            "ad": "Stanley Klasik Trigger Action Seyahat Bardağı 0.47 L Yeşil",
+            "marka": "Stanley",
+            "platform": "n11",
+            "pazar": "ana",
+            "segment": "premium",
+            "fiyat": 1520.0,
+            "para_birimi": "TRY",
+            "puan": 4.5,
+            "degerlendirme": 178,
+            "kayitli_yorum": 0,
+            "secildi": false
+          },
+          {
+            "urun_id": 255,
+            "ad": "Stanley The AeroLight Transit 0.47 L Termos Bardak Yeşil",
+            "marka": "Stanley",
+            "platform": "n11",
+            "pazar": "ana",
+            "segment": "premium",
+            "fiyat": 1300.0,
+            "para_birimi": "TRY",
+            "puan": 4.5,
+            "degerlendirme": 89,
+            "kayitli_yorum": 0,
+            "secildi": false
+          },
+          {
+            "urun_id": 245,
+            "ad": "STANLEY The Transit FlipTop Mug12oz Termos 0.35 Litre - Siyah 2.0 | Paslanmaz Çelik",
+            "marka": "Stanley",
+            "platform": "Amazon",
+            "pazar": "ana",
+            "segment": "premium",
+            "fiyat": 1339.99,
+            "para_birimi": "TRY",
+            "puan": 4.2,
+            "degerlendirme": 72,
+            "kayitli_yorum": 0,
+            "secildi": false
+          },
+          {
+            "urun_id": 95,
+            "ad": "Stanley Quencher Pipetli Bardak, 1.18 Litre, Pembe Kuvars ( Quartz)",
+            "marka": "Stanley",
+            "platform": "Hepsiburada",
+            "pazar": "ana",
+            "segment": "premium",
+            "fiyat": 1615.0,
+            "para_birimi": "TRY",
+            "puan": 4.3,
+            "degerlendirme": 62,
+            "kayitli_yorum": 0,
+            "secildi": false
+          },
+          {
+            "urun_id": 239,
+            "ad": "Stanley The Aerolight Transit Mug Termos Bardak",
+            "marka": "Stanley",
+            "platform": "Amazon",
+            "pazar": "ana",
+            "segment": "premium",
+            "fiyat": 1499.0,
+            "para_birimi": "TRY",
+            "puan": 4.4,
+            "degerlendirme": 45,
+            "kayitli_yorum": 0,
+            "secildi": false
+          },
+          {
+            "urun_id": 272,
+            "ad": "Stanley Klasik Trigger Action Seyahat Bardağı 0.47 L Lacivert",
+            "marka": "Stanley",
+            "platform": "n11",
+            "pazar": "ana",
+            "segment": "premium",
+            "fiyat": 1750.0,
+            "para_birimi": "TRY",
+            "puan": 4.0,
+            "degerlendirme": 40,
+            "kayitli_yorum": 0,
+            "secildi": false
+          },
+          {
+            "urun_id": 265,
+            "ad": "Stanley Klasik Trigger-Action Termos Bardak 0.47 L 0.47 Lt",
+            "marka": "Stanley",
+            "platform": "n11",
+            "pazar": "ana",
+            "segment": "premium",
+            "fiyat": 1750.0,
+            "para_birimi": "TRY",
+            "puan": 4.0,
+            "degerlendirme": 30,
+            "kayitli_yorum": 0,
+            "secildi": false
+          }
+        ]
+      }
+    },
+    {
+      "adim": 11,
+      "dusunce": "",
+      "cagri": "rakip_sec",
+      "argumanlar": {
+        "urun_id": 99,
+        "gerekce": "Premium segmentte çok yüksek talebe sahip Stanley Iceflow pipetli termos bardak, Hepsiburada."
+      },
+      "sonuc": {
+        "tamam": true,
+        "secilen_sayisi": 7,
+        "urun": {
+          "urun_id": 99,
+          "ad": "Stanley The Iceflow Flip Straw Pipetli Termos Bardak 0,89 Lt",
+          "marka": "Stanley",
+          "platform": "Hepsiburada",
+          "pazar": "ana",
+          "segment": "premium",
+          "fiyat": 1615.0,
+          "para_birimi": "TRY",
+          "puan": 4.1,
+          "degerlendirme": 5173,
+          "kayitli_yorum": 0,
+          "secildi": true
+        }
+      }
+    },
+    {
+      "adim": 12,
+      "dusunce": "",
+      "cagri": "rakip_sec",
+      "argumanlar": {
+        "gerekce": "Premium segmentte Trendyol'u temsil eden Stanley The Transit Fliptop Mug.",
+        "urun_id": 67
+      },
+      "sonuc": {
+        "tamam": true,
+        "secilen_sayisi": 8,
+        "urun": {
+          "urun_id": 67,
+          "ad": "Stanley The Transit Fliptop Mug 0.47 L Termos Kupa Bardak Matara Pudra",
+          "marka": "Stanley",
+          "platform": "Trendyol",
+          "pazar": "ana",
+          "segment": "premium",
+          "fiyat": 1699.0,
+          "para_birimi": "TRY",
+          "puan": 4.6,
+          "degerlendirme": 1081,
+          "kayitli_yorum": 0,
+          "secildi": true
+        }
+      }
+    },
+    {
+      "adim": 13,
+      "dusunce": "",
+      "cagri": "rakip_sec",
+      "argumanlar": {
+        "gerekce": "Premium segmentte n11 platformunu ve Trigger Action modelini temsil eden yüksek puanlı ürün.",
+        "urun_id": 145
+      },
+      "sonuc": {
+        "tamam": true,
+        "secilen_sayisi": 9,
+        "urun": {
+          "urun_id": 145,
+          "ad": "Stanley Klasik Trigger Action Seyahat Bardağı 0.47 L Yeşil",
+          "marka": "Stanley",
+          "platform": "n11",
+          "pazar": "ana",
+          "segment": "premium",
+          "fiyat": 1520.0,
+          "para_birimi": "TRY",
+          "puan": 4.5,
+          "degerlendirme": 178,
+          "kayitli_yorum": 0,
+          "secildi": true
+        }
+      }
+    },
+    {
+      "adim": 14,
+      "dusunce": "",
+      "cagri": "veri_durumu",
+      "argumanlar": {},
+      "sonuc": {
+        "segmentler": {
+          "ekonomik": {
+            "urunler": [
+              {
+                "urun_id": 202,
+                "ad": "Vera Hediye Paslanmaz Çelik Termos Siyah Renk 3 Bardaklı 500 ml Termos Seti Vakumlu Termos",
+                "marka": "Vera Hediye",
+                "platform": "Trendyol",
+                "kayitli_yorum": 0
+              },
+              {
+                "urun_id": 208,
+                "ad": "Karaca Rainbow Orange Paslanmaz Çelik Termos 500 ml (8 SAATE KADAR SICAK/SOĞUK TUTMA)",
+                "marka": "Karaca",
+                "platform": "Trendyol",
+                "kayitli_yorum": 0
+              },
+              {
+                "urun_id": 233,
+                "ad": "Dynamic 350ml Paslanmaz Çelik Termos, 5 Saat Sıcak 7 Saat Soğuk Saklama, İkili Renk Seçene",
+                "marka": "Dynamic",
+                "platform": "Amazon",
+                "kayitli_yorum": 0
+              }
+            ],
+            "toplam_yorum": 0,
+            "marka_sayisi": 3
+          },
+          "orta": {
+            "urunler": [
+              {
+                "urun_id": 33,
+                "ad": "Stanley the aerolight transit termos bardak 0 35 lt",
+                "marka": "Stanley",
+                "platform": "Hepsiburada",
+                "kayitli_yorum": 14
+              },
+              {
+                "urun_id": 57,
+                "ad": "KORKMAZ Termos Bardak 480 Ml (BEYAZ)",
+                "marka": "KORKMAZ",
+                "platform": "Trendyol",
+                "kayitli_yorum": 0
+              },
+              {
+                "urun_id": 235,
+                "ad": "STANLEY Cafe To-Go Travel Mug 8oz Termos Bardak 0.23 Litre - Pembe Kuvars (Rose Quartz) | ",
+                "marka": "Stanley",
+                "platform": "Amazon",
+                "kayitli_yorum": 0
+              }
+            ],
+            "toplam_yorum": 14,
+            "marka_sayisi": 2
+          },
+          "premium": {
+            "urunler": [
+              {
+                "urun_id": 99,
+                "ad": "Stanley The Iceflow Flip Straw Pipetli Termos Bardak 0,89 Lt",
+                "marka": "Stanley",
+                "platform": "Hepsiburada",
+                "kayitli_yorum": 0
+              },
+              {
+                "urun_id": 67,
+                "ad": "Stanley The Transit Fliptop Mug 0.47 L Termos Kupa Bardak Matara Pudra",
+                "marka": "Stanley",
+                "platform": "Trendyol",
+                "kayitli_yorum": 0
+              },
+              {
+                "urun_id": 145,
+                "ad": "Stanley Klasik Trigger Action Seyahat Bardağı 0.47 L Yeşil",
+                "marka": "Stanley",
+                "platform": "n11",
+                "kayitli_yorum": 0
+              }
+            ],
+            "toplam_yorum": 0,
+            "marka_sayisi": 1
+          }
+        },
+        "toplam_urun": 9,
+        "platformlar": [
+          "Amazon",
+          "Hepsiburada",
+          "Trendyol",
+          "n11"
+        ],
+        "eksikler": [
+          "yok"
+        ]
+      }
+    },
+    {
+      "adim": 15,
+      "dusunce": "",
+      "cagri": "bitir",
+      "argumanlar": {
+        "ozet": "Termos bardak kategorisinde ana pazardan ekonomik, orta ve premium segmentlerin her birinden 3'er adet olmak üzere toplam 9 temsili rakip ürün (Vera Hediye, Karaca, Dynamic, Stanley, Korkmaz markalarıyla; Trendyol, Amazon, Hepsiburada ve n11 platformlarından) başarıyla seçilmiştir. Örneklem, talep (değerlendirme sayısı) ve platform çeşitliliği gözetilerek dengeli bir şekilde oluşturulmuştur."
+      },
+      "sonuc": {
+        "tamam": true
+      }
+    }
+  ],
+  "bitis_ozeti": "Termos bardak kategorisinde ana pazardan ekonomik, orta ve premium segmentlerin her birinden 3'er adet olmak üzere toplam 9 temsili rakip ürün (Vera Hediye, Karaca, Dynamic, Stanley, Korkmaz markalarıyla; Trendyol, Amazon, Hepsiburada ve n11 platformlarından) başarıyla seçilmiştir. Örneklem, talep (değerlendirme sayısı) ve platform çeşitliliği gözetilerek dengeli bir şekilde oluşturulmuştur.",
+  "adim_sayisi": 15,
+  "sure_sn": 46,
+  "veri_durumu": {
+    "segmentler": {
+      "ekonomik": {
+        "urunler": [
+          {
+            "urun_id": 202,
+            "ad": "Vera Hediye Paslanmaz Çelik Termos Siyah Renk 3 Bardaklı 500 ml Termos Seti Vakumlu Termos",
+            "marka": "Vera Hediye",
+            "platform": "Trendyol",
+            "kayitli_yorum": 0
+          },
+          {
+            "urun_id": 208,
+            "ad": "Karaca Rainbow Orange Paslanmaz Çelik Termos 500 ml (8 SAATE KADAR SICAK/SOĞUK TUTMA)",
+            "marka": "Karaca",
+            "platform": "Trendyol",
+            "kayitli_yorum": 0
+          },
+          {
+            "urun_id": 233,
+            "ad": "Dynamic 350ml Paslanmaz Çelik Termos, 5 Saat Sıcak 7 Saat Soğuk Saklama, İkili Renk Seçene",
+            "marka": "Dynamic",
+            "platform": "Amazon",
+            "kayitli_yorum": 0
+          }
+        ],
+        "toplam_yorum": 0,
+        "marka_sayisi": 3
+      },
+      "orta": {
+        "urunler": [
+          {
+            "urun_id": 33,
+            "ad": "Stanley the aerolight transit termos bardak 0 35 lt",
+            "marka": "Stanley",
+            "platform": "Hepsiburada",
+            "kayitli_yorum": 14
+          },
+          {
+            "urun_id": 57,
+            "ad": "KORKMAZ Termos Bardak 480 Ml (BEYAZ)",
+            "marka": "KORKMAZ",
+            "platform": "Trendyol",
+            "kayitli_yorum": 0
+          },
+          {
+            "urun_id": 235,
+            "ad": "STANLEY Cafe To-Go Travel Mug 8oz Termos Bardak 0.23 Litre - Pembe Kuvars (Rose Quartz) | ",
+            "marka": "Stanley",
+            "platform": "Amazon",
+            "kayitli_yorum": 0
+          }
+        ],
+        "toplam_yorum": 14,
+        "marka_sayisi": 2
+      },
+      "premium": {
+        "urunler": [
+          {
+            "urun_id": 99,
+            "ad": "Stanley The Iceflow Flip Straw Pipetli Termos Bardak 0,89 Lt",
+            "marka": "Stanley",
+            "platform": "Hepsiburada",
+            "kayitli_yorum": 0
+          },
+          {
+            "urun_id": 67,
+            "ad": "Stanley The Transit Fliptop Mug 0.47 L Termos Kupa Bardak Matara Pudra",
+            "marka": "Stanley",
+            "platform": "Trendyol",
+            "kayitli_yorum": 0
+          },
+          {
+            "urun_id": 145,
+            "ad": "Stanley Klasik Trigger Action Seyahat Bardağı 0.47 L Yeşil",
+            "marka": "Stanley",
+            "platform": "n11",
+            "kayitli_yorum": 0
+          }
+        ],
+        "toplam_yorum": 0,
+        "marka_sayisi": 1
+      }
+    },
+    "toplam_urun": 9,
+    "platformlar": [
+      "Amazon",
+      "Hepsiburada",
+      "Trendyol",
+      "n11"
+    ],
+    "eksikler": [
+      "yok"
+    ]
+  }
+}

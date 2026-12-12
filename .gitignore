@@ -1,0 +1,8 @@
+.env
+venv/
+__pycache__/
+*.pyc
+bot_profil/
+data/amazon_profil/
+data/is_gunlukleri/
+.claudian/

@@ -1,0 +1,3649 @@
+{
+ "liste_id": 2,
+ "etiketler": [
+  {
+   "yorum_id": 569,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [
+    "kargo"
+   ],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 570,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 866,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": false,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 928,
+   "dil": "pt",
+   "ceviri": "Süreden önce geldi; uygulamadaki siparişle aynı; rahat ve yumuşak; nefes alabilen saya ve oldukça dayanıklı görünüyor; SÜPER HAFİF; basit ambalaj.",
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 929,
+   "dil": "pt",
+   "ceviri": "Çok rahat ve hafif tenis. Ayakta hiçbir şey yokmuş gibi. Plakanın itişi oldukça hissediliyor. Bir numara büyük aldım ve süper rahat oldu.",
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 568,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 571,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 572,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 573,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 574,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [
+    "kargo"
+   ],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 575,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 576,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 577,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 578,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 579,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 580,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [
+    "kargo"
+   ],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 581,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 582,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 598,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 599,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 600,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 601,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 602,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [
+    "ürün"
+   ],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 603,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 604,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [
+    "ürün"
+   ],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 605,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 606,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 607,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 608,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [
+    "ürün"
+   ],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 609,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [
+    "ürün"
+   ],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 611,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [
+    "ürün"
+   ],
+   "acik_istek": null,
+   "puan_celiskisi": true,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 612,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [
+    "ürün"
+   ],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 841,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [
+    "ürün"
+   ],
+   "acik_istek": null,
+   "puan_celiskisi": true,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 842,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 843,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 844,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 845,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 846,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 847,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 848,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 849,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 850,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 851,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 852,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 853,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 854,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 855,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 810,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 811,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 812,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 813,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 814,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 815,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 816,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 817,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 819,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 820,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 821,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 822,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 823,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 824,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 886,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 887,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 888,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [
+    "kargo"
+   ],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 889,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 891,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 892,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 893,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 894,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 895,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 896,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 897,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 898,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": false,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 899,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 900,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 856,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 857,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [
+    "satıcı",
+    "ürün"
+   ],
+   "acik_istek": null,
+   "puan_celiskisi": true,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 858,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 859,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [
+    "ürün"
+   ],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 860,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 861,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [
+    "ürün"
+   ],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 862,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 863,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [
+    "ürün"
+   ],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 864,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [
+    "ürün"
+   ],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 865,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [
+    "ürün"
+   ],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 867,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 868,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [
+    "ürün"
+   ],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 869,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [
+    "satıcı",
+    "ürün"
+   ],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 870,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 901,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 902,
+   "dil": "ar",
+   "ceviri": "Orijinal Vietnam yapımı, hafif, giydiğinizi hissettirmiyor, parmak kısmı geniş ve indirim fiyatı çok harika. Renk çok mükemmel, koşu için olduğu için tabanında biraz sertlik var",
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 903,
+   "dil": "en",
+   "ceviri": "Kesinlikle önceki nesilden bir adım önde, her gün için çok rahat",
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 904,
+   "dil": "en",
+   "ceviri": "Tam istediğim gibi. Güzel renk, mükemmel uyum ve çok rahat.",
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 905,
+   "dil": "fr",
+   "ceviri": "İyi fiyat ve kaliteli, tavsiye ederim.",
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 906,
+   "dil": "fr",
+   "ceviri": "Rahat ve kaliteli.",
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 907,
+   "dil": "sv",
+   "ceviri": "İyi. Antrenman için rahat. Ayağa iyi oturuyor.",
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 908,
+   "dil": "fr",
+   "ceviri": "İyi ürün",
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 909,
+   "dil": "en",
+   "ceviri": "Kalıbı dar. Diğer Asics'lerden daha kötü. Parmaklarım ezilmeden giyemedim.",
+   "urunle_ilgili": true,
+   "sikayet_turu": [
+    "ürün"
+   ],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 910,
+   "dil": "ar",
+   "ceviri": "İyi ama uzun saatler çalışma için rahat değil",
+   "urunle_ilgili": true,
+   "sikayet_turu": [
+    "ürün"
+   ],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 911,
+   "dil": "it",
+   "ceviri": "Geçerli ürün, fiyat kalite oran mükemmel",
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 912,
+   "dil": "en",
+   "ceviri": "Bu rahat ve fiyatına göre iyi bir ayakkabıydı. Bulduğum tek kusur, ayakkabının üst kısmının selefi gibi deri yerine kumaş olması nedeniyle kısa sürede delinmesiydi. Belki de sadece bendim ya da büyük baş parmağım, ama bulduğum tek kusur buuydu.",
+   "urunle_ilgili": true,
+   "sikayet_turu": [
+    "ürün"
+   ],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 913,
+   "dil": "en",
+   "ceviri": "Ayakkabılar mükemmel ve çok rahat. Eşim bayıldı.",
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 914,
+   "dil": "es",
+   "ceviri": "İnanılmaz bir fiyata süper havalı.",
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 915,
+   "dil": "en",
+   "ceviri": "Fiyatına göre iyi",
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 826,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [
+    "ürün"
+   ],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 827,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": false,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 828,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 829,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [
+    "ürün"
+   ],
+   "acik_istek": "1 numara büyük alın",
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 830,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 831,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 832,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 833,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 834,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 835,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [
+    "ürün"
+   ],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 836,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 837,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [
+    "ürün"
+   ],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 838,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 839,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 840,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 871,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [
+    "satıcı",
+    "ürün"
+   ],
+   "acik_istek": null,
+   "puan_celiskisi": true,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 872,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": false,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 873,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 875,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [
+    "ürün"
+   ],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 876,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [
+    "ürün"
+   ],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 877,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 878,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 879,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [
+    "ürün"
+   ],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 880,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [
+    "satıcı",
+    "ürün"
+   ],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 881,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 882,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 883,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 884,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 885,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [
+    "kargo"
+   ],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 917,
+   "dil": "pt",
+   "ceviri": "Tenisi çok beğendim, fotoğraftaki gibi geldi, teniste Chunta ismi var, rengi güzel, yumuşak, hızlı kargo.",
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 918,
+   "dil": "pt",
+   "ceviri": "Mükemmel fiyat-performans, 41 BR giyiyorum 43 Çin aldım ve mükemmel oldu. Standart kalıp, geniş kalıp değil. Çok rahat, bütün gün ayakta kaldım ve rahatsız etmedi.",
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 919,
+   "dil": "pt",
+   "ceviri": "Tam zamanında, oldukça hızlı ve orijinal geldi. Casual ayakkabımdan bir numara büyük aldım fakat geniş oldu.",
+   "urunle_ilgili": true,
+   "sikayet_turu": [
+    "ürün"
+   ],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 920,
+   "dil": "pt",
+   "ceviri": "Ayakkabı yorumlarda ve YouTube incelemelerinde söylenen her şey. Çooook hafif ve çooook yumuşak.",
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 921,
+   "dil": "pt",
+   "ceviri": "Hafif, rahat, nefes alabilir tenis. Yeni başlayanlar için iyi, geniş ayaklar için 1-2 numara büyük almayı tavsiye ederim.",
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 922,
+   "dil": "pt",
+   "ceviri": "Çok hafif ve rahat. Ayağı iyi sarıyor, beden mükemmel oldu (42 istedim, 40 BR giyiyorum). Fiyata göre çok ama çok değdi.",
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 923,
+   "dil": "pt",
+   "ceviri": "Üründen çok memnun kaldım, sadece 11 günde geldi. Kutuda gelmiyor, ambalajı plastik torba. Fiyata göre çok değerli.",
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 924,
+   "dil": "pt",
+   "ceviri": "Tenis iyi paketlenmiş, sorunsuz, güzel, hafif ve kusursuz geldi! 45 numara aldım (Brezilya'da 43), tam oldu.",
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 925,
+   "dil": "pt",
+   "ceviri": "Tenis güzel ve çok rahat, mükemmel kalite. Brezilya 42 giyiyorum, Çin 45 aldım, parmakların önünde boşluk kaldı ki bu koşu için harika.",
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 930,
+   "dil": "pt",
+   "ceviri": "Mükemmel, çok hafif. 36 numarada 184gr ağırlığında. Mükemmel. Uzun mesafe koşuları için onaylandı.",
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 931,
+   "dil": "pt",
+   "ceviri": "Harika tenis, hafif, tam oturdu, Brezilya numaranızdan iki numara büyük isteyin, 41 giyiyorum 43 istedim, iyi işçilik, mükemmel yastıklama, her şey sorunsuz geldi, Pará'ya 15 günde ulaştı.",
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 610,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 818,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 890,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 874,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [
+    "ürün"
+   ],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 926,
+   "dil": "pt",
+   "ceviri": "ürün kusursuz koşullarda geldi, fotoğraftaki gibi. 44 numara satın aldım, Brezilya'da 41 giyiyorum ve tam oldu. Koşarken çok iyi, yumuşak, kararlı ve konforlu. Ödenen değere çok değer.",
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 927,
+   "dil": "pt",
+   "ceviri": "Mükemmel tenis ayakkabısı, aldığım üçüncü oldu, çok yumuşak, nefes alabilen üst kısım ve ayrıca çok güzel, gönderildi ve oldukça hızlı geldi, ürünü ve satıcıyı tavsiye ederim.",
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  }
+ ],
+ "konular": [
+  {
+   "yorum_id": 879,
+   "konu_id": 12,
+   "duygu": "olumsuz",
+   "kanit": "büyük geldi iade"
+  },
+  {
+   "yorum_id": 568,
+   "konu_id": 21,
+   "duygu": "olumlu",
+   "kanit": "Cok beğendim harikaa"
+  },
+  {
+   "yorum_id": 569,
+   "konu_id": 17,
+   "duygu": "olumlu",
+   "kanit": "Ürün güzel hoşuma gitti"
+  },
+  {
+   "yorum_id": 569,
+   "konu_id": 18,
+   "duygu": "olumsuz",
+   "kanit": "kargo açılmış poşeti yırtıldı"
+  },
+  {
+   "yorum_id": 570,
+   "konu_id": 15,
+   "duygu": "olumlu",
+   "kanit": "Fiyat performans ürünü, çok memnun kaldım"
+  },
+  {
+   "yorum_id": 571,
+   "konu_id": 17,
+   "duygu": "olumlu",
+   "kanit": "Fotodaki Gibi Düzgün Ve Güzel"
+  },
+  {
+   "yorum_id": 571,
+   "konu_id": 15,
+   "duygu": "olumlu",
+   "kanit": "Fiyat Performans İçin Tavsiye Ederim"
+  },
+  {
+   "yorum_id": 571,
+   "konu_id": 12,
+   "duygu": "olumlu",
+   "kanit": "Kendi bedeninizi alın derim tam uyuyo"
+  },
+  {
+   "yorum_id": 572,
+   "konu_id": 17,
+   "duygu": "olumlu",
+   "kanit": "Gayet güzel ayakkabı"
+  },
+  {
+   "yorum_id": 572,
+   "konu_id": 13,
+   "duygu": "olumlu",
+   "kanit": "rahat"
+  },
+  {
+   "yorum_id": 573,
+   "konu_id": 20,
+   "duygu": "olumlu",
+   "kanit": "yeni sezon ürünü yani satıcıya teşekkür ederim"
+  },
+  {
+   "yorum_id": 573,
+   "konu_id": 12,
+   "duygu": "nötr",
+   "kanit": "normal numara alabilirsiniz"
+  },
+  {
+   "yorum_id": 574,
+   "konu_id": 13,
+   "duygu": "olumlu",
+   "kanit": "Günlük kullanım için uygundur"
+  },
+  {
+   "yorum_id": 574,
+   "konu_id": 18,
+   "duygu": "olumsuz",
+   "kanit": "sürat kargo ile gönderim yapmışlar kutu press"
+  },
+  {
+   "yorum_id": 575,
+   "konu_id": 15,
+   "duygu": "olumlu",
+   "kanit": "Ayakkabı cok iyi fiyatına göre"
+  },
+  {
+   "yorum_id": 575,
+   "konu_id": 18,
+   "duygu": "olumlu",
+   "kanit": "kargo cok hızlıydı pazar günü gelmesi şasirti"
+  },
+  {
+   "yorum_id": 576,
+   "konu_id": 14,
+   "duygu": "olumlu",
+   "kanit": "Ürün güzel ve kaliteli"
+  },
+  {
+   "yorum_id": 577,
+   "konu_id": 15,
+   "duygu": "olumlu",
+   "kanit": "Fiyatına göre iyi"
+  },
+  {
+   "yorum_id": 577,
+   "konu_id": 16,
+   "duygu": "nötr",
+   "kanit": "orjinal mi bilemedim"
+  },
+  {
+   "yorum_id": 577,
+   "konu_id": 12,
+   "duygu": "olumlu",
+   "kanit": "ayağıma oturdu"
+  },
+  {
+   "yorum_id": 578,
+   "konu_id": 21,
+   "duygu": "olumlu",
+   "kanit": "Eşime aldık çok beğendi"
+  },
+  {
+   "yorum_id": 579,
+   "konu_id": 14,
+   "duygu": "olumlu",
+   "kanit": "ürün kalitesi gerçekten çok güzel"
+  },
+  {
+   "yorum_id": 579,
+   "konu_id": 17,
+   "duygu": "olumlu",
+   "kanit": "tam görseldeki gibi"
+  },
+  {
+   "yorum_id": 580,
+   "konu_id": 14,
+   "duygu": "olumlu",
+   "kanit": "Ürün gayet kaliteli ve güzel"
+  },
+  {
+   "yorum_id": 580,
+   "konu_id": 15,
+   "duygu": "olumlu",
+   "kanit": "fiyatı da uygun bence"
+  },
+  {
+   "yorum_id": 580,
+   "konu_id": 18,
+   "duygu": "olumsuz",
+   "kanit": "kargosu sadece biraz geç geldi"
+  },
+  {
+   "yorum_id": 581,
+   "konu_id": 18,
+   "duygu": "olumlu",
+   "kanit": "Hızlıca elimize ulaştı"
+  },
+  {
+   "yorum_id": 581,
+   "konu_id": 19,
+   "duygu": "olumlu",
+   "kanit": "paketleme güzeldi"
+  },
+  {
+   "yorum_id": 581,
+   "konu_id": 12,
+   "duygu": "olumlu",
+   "kanit": "tam kalıp"
+  },
+  {
+   "yorum_id": 582,
+   "konu_id": 21,
+   "duygu": "olumlu",
+   "kanit": "İki farklı rengini daha aldık"
+  },
+  {
+   "yorum_id": 598,
+   "konu_id": 12,
+   "duygu": "nötr",
+   "kanit": "Kendi numaranızı alabilirsiniz kalıbı bir tık dar"
+  },
+  {
+   "yorum_id": 598,
+   "konu_id": 13,
+   "duygu": "olumlu",
+   "kanit": "ayakkabı çok rahat giydikçe rahatsız etmeyecek"
+  },
+  {
+   "yorum_id": 599,
+   "konu_id": 17,
+   "duygu": "olumlu",
+   "kanit": "Güzel ürün"
+  },
+  {
+   "yorum_id": 600,
+   "konu_id": 21,
+   "duygu": "olumlu",
+   "kanit": "ürünü beğendim"
+  },
+  {
+   "yorum_id": 601,
+   "konu_id": 14,
+   "duygu": "olumlu",
+   "kanit": "kaliteli klasik samba"
+  },
+  {
+   "yorum_id": 602,
+   "konu_id": 14,
+   "duygu": "olumsuz",
+   "kanit": "Ürün defolu, derisi kırışık buruşuk"
+  },
+  {
+   "yorum_id": 603,
+   "konu_id": 12,
+   "duygu": "olumsuz",
+   "kanit": "1 numara büyüm alın"
+  },
+  {
+   "yorum_id": 603,
+   "konu_id": 16,
+   "duygu": "olumlu",
+   "kanit": "orijinal"
+  },
+  {
+   "yorum_id": 604,
+   "konu_id": 12,
+   "duygu": "olumsuz",
+   "kanit": "Kalıbı dar"
+  },
+  {
+   "yorum_id": 605,
+   "konu_id": 17,
+   "duygu": "olumlu",
+   "kanit": "Gğzeln ürün"
+  },
+  {
+   "yorum_id": 605,
+   "konu_id": 12,
+   "duygu": "nötr",
+   "kanit": "bi numara büyük aldım"
+  },
+  {
+   "yorum_id": 606,
+   "konu_id": 18,
+   "duygu": "olumlu",
+   "kanit": "hızlı teslimat"
+  },
+  {
+   "yorum_id": 607,
+   "konu_id": 12,
+   "duygu": "olumlu",
+   "kanit": "kendi numaranızı alın"
+  },
+  {
+   "yorum_id": 607,
+   "konu_id": 13,
+   "duygu": "olumlu",
+   "kanit": "çok rahat bir ayakkabı"
+  },
+  {
+   "yorum_id": 608,
+   "konu_id": 13,
+   "duygu": "olumlu",
+   "kanit": "Ayakkabı rahat ama arkadan vuruyor"
+  },
+  {
+   "yorum_id": 608,
+   "konu_id": 12,
+   "duygu": "olumsuz",
+   "kanit": "küçük kalıbı"
+  },
+  {
+   "yorum_id": 609,
+   "konu_id": 17,
+   "duygu": "olumlu",
+   "kanit": "Güzel ürün"
+  },
+  {
+   "yorum_id": 609,
+   "konu_id": 12,
+   "duygu": "olumsuz",
+   "kanit": "kalıp biraz dar biz 1 numara büyük aldık"
+  },
+  {
+   "yorum_id": 611,
+   "konu_id": 14,
+   "duygu": "olumsuz",
+   "kanit": "iki kere aldım ikiside defoluydu sürekli deformasyon var"
+  },
+  {
+   "yorum_id": 612,
+   "konu_id": 12,
+   "duygu": "olumsuz",
+   "kanit": "Yarim numara büyük aldım yine olmadi"
+  },
+  {
+   "yorum_id": 841,
+   "konu_id": 12,
+   "duygu": "olumlu",
+   "kanit": "Harika tam kalıp çok çok rahat"
+  },
+  {
+   "yorum_id": 841,
+   "konu_id": 17,
+   "duygu": "olumlu",
+   "kanit": "görüntüsü harika rengi de öyle"
+  },
+  {
+   "yorum_id": 841,
+   "konu_id": 14,
+   "duygu": "olumsuz",
+   "kanit": "6. giyiste alttan yırtıldı krem yerleri sarardı"
+  },
+  {
+   "yorum_id": 842,
+   "konu_id": 12,
+   "duygu": "olumlu",
+   "kanit": "38 giyiyorum 38 aldım tam oldu"
+  },
+  {
+   "yorum_id": 842,
+   "konu_id": 17,
+   "duygu": "olumlu",
+   "kanit": "Gerçekten çok güzel oldu"
+  },
+  {
+   "yorum_id": 843,
+   "konu_id": 17,
+   "duygu": "olumlu",
+   "kanit": "Harika bayıldım hem çok yakışıyor"
+  },
+  {
+   "yorum_id": 843,
+   "konu_id": 13,
+   "duygu": "olumlu",
+   "kanit": "hemde çok rahat ayağında yokmuş gibi"
+  },
+  {
+   "yorum_id": 844,
+   "konu_id": 13,
+   "duygu": "olumlu",
+   "kanit": "COKK rahat oldu"
+  },
+  {
+   "yorum_id": 844,
+   "konu_id": 12,
+   "duygu": "olumlu",
+   "kanit": "numaramdan bır numara büyük aldım iyiki de öyle yaptım"
+  },
+  {
+   "yorum_id": 845,
+   "konu_id": 17,
+   "duygu": "olumlu",
+   "kanit": "gayet şık kaliteli bir ayakkabı"
+  },
+  {
+   "yorum_id": 845,
+   "konu_id": 14,
+   "duygu": "olumlu",
+   "kanit": "gayet şık kaliteli bir ayakkabı"
+  },
+  {
+   "yorum_id": 846,
+   "konu_id": 21,
+   "duygu": "olumlu",
+   "kanit": "daha önce kızım için aldim çok beğendi şimdi hem kendime hem kızıma aldik"
+  },
+  {
+   "yorum_id": 847,
+   "konu_id": 12,
+   "duygu": "olumlu",
+   "kanit": "Numarası tam iyi"
+  },
+  {
+   "yorum_id": 847,
+   "konu_id": 13,
+   "duygu": "olumlu",
+   "kanit": "çok rahat ve hafif bir ayakkabı"
+  },
+  {
+   "yorum_id": 848,
+   "konu_id": 13,
+   "duygu": "olumlu",
+   "kanit": "Çok rahat çok güzel bir ayakkabı"
+  },
+  {
+   "yorum_id": 848,
+   "konu_id": 12,
+   "duygu": "nötr",
+   "kanit": "kalıp bol bir numara küçük alabilirsiniz hatta"
+  },
+  {
+   "yorum_id": 849,
+   "konu_id": 13,
+   "duygu": "olumlu",
+   "kanit": "hayatımda giydiğim en rahat ayakkabı"
+  },
+  {
+   "yorum_id": 850,
+   "konu_id": 14,
+   "duygu": "olumlu",
+   "kanit": "Çok kaliteli"
+  },
+  {
+   "yorum_id": 850,
+   "konu_id": 13,
+   "duygu": "olumlu",
+   "kanit": "çok rahat"
+  },
+  {
+   "yorum_id": 850,
+   "konu_id": 12,
+   "duygu": "olumlu",
+   "kanit": "tam beden alabilirsiniz"
+  },
+  {
+   "yorum_id": 851,
+   "konu_id": 13,
+   "duygu": "olumlu",
+   "kanit": "Çok güzel ve çok rahat bir ayakkabı"
+  },
+  {
+   "yorum_id": 852,
+   "konu_id": 15,
+   "duygu": "olumlu",
+   "kanit": "Fiyat performans olarak çok iyi"
+  },
+  {
+   "yorum_id": 852,
+   "konu_id": 12,
+   "duygu": "olumlu",
+   "kanit": "Kendi ayakkabı numaranız neyse o numarayı sipariş edin"
+  },
+  {
+   "yorum_id": 853,
+   "konu_id": 17,
+   "duygu": "olumlu",
+   "kanit": "ayaktaki duruşu muhteşem"
+  },
+  {
+   "yorum_id": 853,
+   "konu_id": 13,
+   "duygu": "olumlu",
+   "kanit": "ayaktaki rahatlığını hissedince bu rengini de almak istedim"
+  },
+  {
+   "yorum_id": 853,
+   "konu_id": 18,
+   "duygu": "olumlu",
+   "kanit": "Hızlı gönderim ve kargolama"
+  },
+  {
+   "yorum_id": 854,
+   "konu_id": 17,
+   "duygu": "olumlu",
+   "kanit": "Fotoğraftakinden bile daha güzel"
+  },
+  {
+   "yorum_id": 854,
+   "konu_id": 13,
+   "duygu": "olumlu",
+   "kanit": "aşırı rahat"
+  },
+  {
+   "yorum_id": 854,
+   "konu_id": 12,
+   "duygu": "olumlu",
+   "kanit": "kendi numaranızı alabilirsiniz benimki tam oldu"
+  },
+  {
+   "yorum_id": 855,
+   "konu_id": 17,
+   "duygu": "olumlu",
+   "kanit": "Okadar şık"
+  },
+  {
+   "yorum_id": 855,
+   "konu_id": 13,
+   "duygu": "olumlu",
+   "kanit": "ve rahat ki"
+  },
+  {
+   "yorum_id": 855,
+   "konu_id": 12,
+   "duygu": "olumlu",
+   "kanit": "kendi numaranızın bir numara küçüğünü alınız"
+  },
+  {
+   "yorum_id": 810,
+   "konu_id": 17,
+   "duygu": "olumlu",
+   "kanit": "duruşu harikaa"
+  },
+  {
+   "yorum_id": 810,
+   "konu_id": 12,
+   "duygu": "olumlu",
+   "kanit": "gercekten tam kalip"
+  },
+  {
+   "yorum_id": 811,
+   "konu_id": 12,
+   "duygu": "olumlu",
+   "kanit": "kendi numaranızı alın"
+  },
+  {
+   "yorum_id": 811,
+   "konu_id": 13,
+   "duygu": "olumlu",
+   "kanit": "çoook rahat gelinliğimin altına çokta rahat edicem"
+  },
+  {
+   "yorum_id": 812,
+   "konu_id": 21,
+   "duygu": "olumlu",
+   "kanit": "Gerçekten harika bir ayakkabı. İyi ki almışım."
+  },
+  {
+   "yorum_id": 813,
+   "konu_id": 14,
+   "duygu": "olumlu",
+   "kanit": "kaliteli"
+  },
+  {
+   "yorum_id": 813,
+   "konu_id": 17,
+   "duygu": "olumlu",
+   "kanit": "güzel sik"
+  },
+  {
+   "yorum_id": 813,
+   "konu_id": 13,
+   "duygu": "olumlu",
+   "kanit": "rahat"
+  },
+  {
+   "yorum_id": 814,
+   "konu_id": 17,
+   "duygu": "olumlu",
+   "kanit": "ayakkabı çok şık"
+  },
+  {
+   "yorum_id": 814,
+   "konu_id": 12,
+   "duygu": "olumlu",
+   "kanit": "tam oldu kendi numaranızı alın"
+  },
+  {
+   "yorum_id": 815,
+   "konu_id": 12,
+   "duygu": "olumlu",
+   "kanit": "tam numaranızı almanızı tavsiye ederim"
+  },
+  {
+   "yorum_id": 815,
+   "konu_id": 17,
+   "duygu": "olumlu",
+   "kanit": "cok şık"
+  },
+  {
+   "yorum_id": 815,
+   "konu_id": 13,
+   "duygu": "olumlu",
+   "kanit": "çok rahat"
+  },
+  {
+   "yorum_id": 816,
+   "konu_id": 21,
+   "duygu": "olumlu",
+   "kanit": "ürünü çok beğendim herkese tavsiye ederim"
+  },
+  {
+   "yorum_id": 817,
+   "konu_id": 18,
+   "duygu": "olumlu",
+   "kanit": "çok hızlı geldi"
+  },
+  {
+   "yorum_id": 817,
+   "konu_id": 12,
+   "duygu": "olumlu",
+   "kanit": "tam numara"
+  },
+  {
+   "yorum_id": 817,
+   "konu_id": 13,
+   "duygu": "olumlu",
+   "kanit": "çok rahat"
+  },
+  {
+   "yorum_id": 819,
+   "konu_id": 14,
+   "duygu": "olumlu",
+   "kanit": "kaliteli bu fiyata böyle kaliteli beklemiyordum"
+  },
+  {
+   "yorum_id": 819,
+   "konu_id": 15,
+   "duygu": "olumlu",
+   "kanit": "bu fiyata böyle kaliteli beklemiyordum"
+  },
+  {
+   "yorum_id": 819,
+   "konu_id": 12,
+   "duygu": "olumlu",
+   "kanit": "tam kalıp alın"
+  },
+  {
+   "yorum_id": 820,
+   "konu_id": 12,
+   "duygu": "olumlu",
+   "kanit": "tam numarasını alsınlar"
+  },
+  {
+   "yorum_id": 820,
+   "konu_id": 18,
+   "duygu": "olumlu",
+   "kanit": "kargo da hızlı geldi"
+  },
+  {
+   "yorum_id": 821,
+   "konu_id": 12,
+   "duygu": "olumlu",
+   "kanit": "tam ayak numaranızı alın"
+  },
+  {
+   "yorum_id": 821,
+   "konu_id": 13,
+   "duygu": "olumlu",
+   "kanit": "çok rahat"
+  },
+  {
+   "yorum_id": 822,
+   "konu_id": 12,
+   "duygu": "olumlu",
+   "kanit": "tam kalip"
+  },
+  {
+   "yorum_id": 822,
+   "konu_id": 21,
+   "duygu": "olumlu",
+   "kanit": "güzel kızlarim için aldım çok beğendiler"
+  },
+  {
+   "yorum_id": 823,
+   "konu_id": 14,
+   "duygu": "olumlu",
+   "kanit": "çok çok kaliteli"
+  },
+  {
+   "yorum_id": 823,
+   "konu_id": 18,
+   "duygu": "olumlu",
+   "kanit": "kargo çok hızlı"
+  },
+  {
+   "yorum_id": 823,
+   "konu_id": 20,
+   "duygu": "olumlu",
+   "kanit": "satıcıya tşk ederim"
+  },
+  {
+   "yorum_id": 824,
+   "konu_id": 12,
+   "duygu": "olumlu",
+   "kanit": "kendi bedenimi aldım"
+  },
+  {
+   "yorum_id": 824,
+   "konu_id": 13,
+   "duygu": "olumlu",
+   "kanit": "ćok rahat oldu"
+  },
+  {
+   "yorum_id": 886,
+   "konu_id": 13,
+   "duygu": "olumlu",
+   "kanit": "İnanılmaz yumuşak ve rahat bir ayakkabı."
+  },
+  {
+   "yorum_id": 886,
+   "konu_id": 16,
+   "duygu": "olumlu",
+   "kanit": "Buçuklu numaralar satılması orijinal olduğunu gösteriyor."
+  },
+  {
+   "yorum_id": 886,
+   "konu_id": 17,
+   "duygu": "olumlu",
+   "kanit": "Bu renk de nadir bulunan bir renk."
+  },
+  {
+   "yorum_id": 886,
+   "konu_id": 12,
+   "duygu": "nötr",
+   "kanit": "Yarım numara büyük alınabilir."
+  },
+  {
+   "yorum_id": 887,
+   "konu_id": 13,
+   "duygu": "olumlu",
+   "kanit": "Böyle rahat şık bir ayakkabı görmedim."
+  },
+  {
+   "yorum_id": 887,
+   "konu_id": 17,
+   "duygu": "olumlu",
+   "kanit": "Çok şık bir ayakkabı."
+  },
+  {
+   "yorum_id": 887,
+   "konu_id": 12,
+   "duygu": "olumlu",
+   "kanit": "Tam beden, 40 giyiyorum 40 tam oldu."
+  },
+  {
+   "yorum_id": 888,
+   "konu_id": 16,
+   "duygu": "olumlu",
+   "kanit": "Orijinal ürün."
+  },
+  {
+   "yorum_id": 888,
+   "konu_id": 19,
+   "duygu": "olumsuz",
+   "kanit": "Kutusu biraz kötü geldi."
+  },
+  {
+   "yorum_id": 888,
+   "konu_id": 14,
+   "duygu": "olumlu",
+   "kanit": "Ürün çok güzeldi."
+  },
+  {
+   "yorum_id": 889,
+   "konu_id": 13,
+   "duygu": "olumlu",
+   "kanit": "Çok rahat."
+  },
+  {
+   "yorum_id": 889,
+   "konu_id": 12,
+   "duygu": "olumlu",
+   "kanit": "Tam numara alabilirsiniz."
+  },
+  {
+   "yorum_id": 891,
+   "konu_id": 14,
+   "duygu": "olumlu",
+   "kanit": "Çok kaliteli."
+  },
+  {
+   "yorum_id": 891,
+   "konu_id": 13,
+   "duygu": "olumlu",
+   "kanit": "Çok rahat."
+  },
+  {
+   "yorum_id": 891,
+   "konu_id": 12,
+   "duygu": "olumlu",
+   "kanit": "Tam numaram oldu 38 aldım."
+  },
+  {
+   "yorum_id": 892,
+   "konu_id": 17,
+   "duygu": "olumlu",
+   "kanit": "Rengi tam göründüğü gibi muhteşem duruşu var."
+  },
+  {
+   "yorum_id": 892,
+   "konu_id": 14,
+   "duygu": "olumlu",
+   "kanit": "Kalitesi var."
+  },
+  {
+   "yorum_id": 893,
+   "konu_id": 16,
+   "duygu": "olumlu",
+   "kanit": "Satıcı kesinlikle orijinal ürün gönderiyor."
+  },
+  {
+   "yorum_id": 893,
+   "konu_id": 20,
+   "duygu": "olumlu",
+   "kanit": "Her konuda çok yardımcı oldular."
+  },
+  {
+   "yorum_id": 894,
+   "konu_id": 12,
+   "duygu": "olumlu",
+   "kanit": "Tam numara alabilirsiniz."
+  },
+  {
+   "yorum_id": 894,
+   "konu_id": 17,
+   "duygu": "olumlu",
+   "kanit": "Rengi çok tatlı duruyo."
+  },
+  {
+   "yorum_id": 895,
+   "konu_id": 16,
+   "duygu": "olumlu",
+   "kanit": "Orijinal ürün."
+  },
+  {
+   "yorum_id": 896,
+   "konu_id": 14,
+   "duygu": "olumlu",
+   "kanit": "Harika ürün."
+  },
+  {
+   "yorum_id": 896,
+   "konu_id": 20,
+   "duygu": "olumlu",
+   "kanit": "Harika satıcı."
+  },
+  {
+   "yorum_id": 897,
+   "konu_id": 13,
+   "duygu": "olumlu",
+   "kanit": "Çok rahat bir ayakkabı."
+  },
+  {
+   "yorum_id": 897,
+   "konu_id": 12,
+   "duygu": "olumlu",
+   "kanit": "Tam beden aldım oldu."
+  },
+  {
+   "yorum_id": 898,
+   "konu_id": 18,
+   "duygu": "olumlu",
+   "kanit": "Hızlıca kargoya verildi ve hemen elime ulaştı."
+  },
+  {
+   "yorum_id": 898,
+   "konu_id": 20,
+   "duygu": "olumlu",
+   "kanit": "Diğer satıcı yanlış ürün gönderdiği için buradan aldım."
+  },
+  {
+   "yorum_id": 899,
+   "konu_id": 21,
+   "duygu": "olumlu",
+   "kanit": "Harika ayakkabı."
+  },
+  {
+   "yorum_id": 900,
+   "konu_id": 17,
+   "duygu": "olumlu",
+   "kanit": "En sevilen renk ve modeli oldu."
+  },
+  {
+   "yorum_id": 900,
+   "konu_id": 13,
+   "duygu": "olumlu",
+   "kanit": "Rahat."
+  },
+  {
+   "yorum_id": 900,
+   "konu_id": 12,
+   "duygu": "olumlu",
+   "kanit": "37 1/3 aldım tam oldu."
+  },
+  {
+   "yorum_id": 900,
+   "konu_id": 18,
+   "duygu": "olumlu",
+   "kanit": "Hızlı kargo."
+  },
+  {
+   "yorum_id": 856,
+   "konu_id": 16,
+   "duygu": "olumlu",
+   "kanit": "Orijinal ürün."
+  },
+  {
+   "yorum_id": 856,
+   "konu_id": 18,
+   "duygu": "olumlu",
+   "kanit": "Kargo çok hızlı."
+  },
+  {
+   "yorum_id": 857,
+   "konu_id": 14,
+   "duygu": "olumsuz",
+   "kanit": "2 ay içerisinde üstlerinden yırtıldı."
+  },
+  {
+   "yorum_id": 857,
+   "konu_id": 20,
+   "duygu": "olumsuz",
+   "kanit": "Amazon ve Adidas sorumluluk almadı."
+  },
+  {
+   "yorum_id": 858,
+   "konu_id": 13,
+   "duygu": "olumlu",
+   "kanit": "Ürün güzel rahat."
+  },
+  {
+   "yorum_id": 859,
+   "konu_id": 14,
+   "duygu": "olumsuz",
+   "kanit": "1 ayı dolduktan sonra ayakkabı yırtıldı."
+  },
+  {
+   "yorum_id": 860,
+   "konu_id": 17,
+   "duygu": "olumlu",
+   "kanit": "Çok şık."
+  },
+  {
+   "yorum_id": 860,
+   "konu_id": 13,
+   "duygu": "olumlu",
+   "kanit": "Çok rahat."
+  },
+  {
+   "yorum_id": 861,
+   "konu_id": 12,
+   "duygu": "olumsuz",
+   "kanit": "Ucu daralan şekilde."
+  },
+  {
+   "yorum_id": 861,
+   "konu_id": 14,
+   "duygu": "olumsuz",
+   "kanit": "Çok da dayanıklı görünmedi."
+  },
+  {
+   "yorum_id": 862,
+   "konu_id": 17,
+   "duygu": "olumlu",
+   "kanit": "Çok tarz."
+  },
+  {
+   "yorum_id": 862,
+   "konu_id": 13,
+   "duygu": "olumlu",
+   "kanit": "Acayip rahat."
+  },
+  {
+   "yorum_id": 862,
+   "konu_id": 14,
+   "duygu": "olumlu",
+   "kanit": "Kaliteli."
+  },
+  {
+   "yorum_id": 862,
+   "konu_id": 15,
+   "duygu": "olumlu",
+   "kanit": "Uygun."
+  },
+  {
+   "yorum_id": 863,
+   "konu_id": 12,
+   "duygu": "olumsuz",
+   "kanit": "Numarası küçük geldi, kalıbı dar."
+  },
+  {
+   "yorum_id": 864,
+   "konu_id": 12,
+   "duygu": "olumsuz",
+   "kanit": "Dar, bir numara büyük alın."
+  },
+  {
+   "yorum_id": 865,
+   "konu_id": 13,
+   "duygu": "olumsuz",
+   "kanit": "Yürüyüşe uygun değil, tabanı sert, rahat değil."
+  },
+  {
+   "yorum_id": 866,
+   "konu_id": 18,
+   "duygu": "olumlu",
+   "kanit": "Hızlı kargoyla 3 günde geldi."
+  },
+  {
+   "yorum_id": 866,
+   "konu_id": 21,
+   "duygu": "olumlu",
+   "kanit": "Gayet memnunum her açıdan."
+  },
+  {
+   "yorum_id": 867,
+   "konu_id": 15,
+   "duygu": "olumlu",
+   "kanit": "Fiyat performans olarak çok iyi."
+  },
+  {
+   "yorum_id": 867,
+   "konu_id": 13,
+   "duygu": "olumlu",
+   "kanit": "Gayet rahat."
+  },
+  {
+   "yorum_id": 868,
+   "konu_id": 12,
+   "duygu": "olumsuz",
+   "kanit": "Kalıp olarak çok küçük."
+  },
+  {
+   "yorum_id": 869,
+   "konu_id": 14,
+   "duygu": "olumlu",
+   "kanit": "Kaliteli ama yanlış numara."
+  },
+  {
+   "yorum_id": 869,
+   "konu_id": 12,
+   "duygu": "olumsuz",
+   "kanit": "44 söyledim 43.5 geldi, çok kısa ayakkabı."
+  },
+  {
+   "yorum_id": 870,
+   "konu_id": 14,
+   "duygu": "olumlu",
+   "kanit": "Adidas kalitesi."
+  },
+  {
+   "yorum_id": 901,
+   "konu_id": 14,
+   "duygu": "olumlu",
+   "kanit": "Kalitr on numara"
+  },
+  {
+   "yorum_id": 902,
+   "konu_id": 16,
+   "duygu": "olumlu",
+   "kanit": "Orijinal Vietnam yapımı"
+  },
+  {
+   "yorum_id": 902,
+   "konu_id": 13,
+   "duygu": "olumlu",
+   "kanit": "Hafif, giydiğinizi hissettirmiyor"
+  },
+  {
+   "yorum_id": 902,
+   "konu_id": 12,
+   "duygu": "olumlu",
+   "kanit": "Parmak kısmı geniş"
+  },
+  {
+   "yorum_id": 902,
+   "konu_id": 15,
+   "duygu": "olumlu",
+   "kanit": "İndirim fiyatı çok harika"
+  },
+  {
+   "yorum_id": 902,
+   "konu_id": 17,
+   "duygu": "olumlu",
+   "kanit": "Renk çok mükemmel"
+  },
+  {
+   "yorum_id": 902,
+   "konu_id": 14,
+   "duygu": "nötr",
+   "kanit": "Koşu için olduğu için tabanında biraz sertlik var"
+  },
+  {
+   "yorum_id": 903,
+   "konu_id": 13,
+   "duygu": "olumlu",
+   "kanit": "Her gün için çok rahat"
+  },
+  {
+   "yorum_id": 904,
+   "konu_id": 17,
+   "duygu": "olumlu",
+   "kanit": "Güzel renk"
+  },
+  {
+   "yorum_id": 904,
+   "konu_id": 12,
+   "duygu": "olumlu",
+   "kanit": "Mükemmel uyum"
+  },
+  {
+   "yorum_id": 904,
+   "konu_id": 13,
+   "duygu": "olumlu",
+   "kanit": "Çok rahat"
+  },
+  {
+   "yorum_id": 905,
+   "konu_id": 15,
+   "duygu": "olumlu",
+   "kanit": "İyi fiyat"
+  },
+  {
+   "yorum_id": 905,
+   "konu_id": 14,
+   "duygu": "olumlu",
+   "kanit": "Kaliteli"
+  },
+  {
+   "yorum_id": 906,
+   "konu_id": 13,
+   "duygu": "olumlu",
+   "kanit": "Rahat"
+  },
+  {
+   "yorum_id": 906,
+   "konu_id": 14,
+   "duygu": "olumlu",
+   "kanit": "Kaliteli"
+  },
+  {
+   "yorum_id": 907,
+   "konu_id": 13,
+   "duygu": "olumlu",
+   "kanit": "Antrenman için rahat"
+  },
+  {
+   "yorum_id": 907,
+   "konu_id": 12,
+   "duygu": "olumlu",
+   "kanit": "Ayağa iyi oturuyor"
+  },
+  {
+   "yorum_id": 908,
+   "konu_id": 21,
+   "duygu": "olumlu",
+   "kanit": "İyi ürün"
+  },
+  {
+   "yorum_id": 909,
+   "konu_id": 12,
+   "duygu": "olumsuz",
+   "kanit": "Kalıbı dar, parmaklarım ezildi"
+  },
+  {
+   "yorum_id": 909,
+   "konu_id": 14,
+   "duygu": "olumsuz",
+   "kanit": "Diğer Asics'lerden daha kötü"
+  },
+  {
+   "yorum_id": 910,
+   "konu_id": 13,
+   "duygu": "olumsuz",
+   "kanit": "Uzun saatler çalışma için rahat değil"
+  },
+  {
+   "yorum_id": 911,
+   "konu_id": 15,
+   "duygu": "olumlu",
+   "kanit": "Fiyat kalite oranı mükemmel"
+  },
+  {
+   "yorum_id": 912,
+   "konu_id": 13,
+   "duygu": "olumlu",
+   "kanit": "Rahat bir ayakkabıydı"
+  },
+  {
+   "yorum_id": 912,
+   "konu_id": 15,
+   "duygu": "olumlu",
+   "kanit": "Fiyatına göre iyi bir ayakkabıydı"
+  },
+  {
+   "yorum_id": 912,
+   "konu_id": 14,
+   "duygu": "olumsuz",
+   "kanit": "Kısa sürede kumaşı delindi"
+  },
+  {
+   "yorum_id": 913,
+   "konu_id": 21,
+   "duygu": "olumlu",
+   "kanit": "Ayakkabılar mükemmel"
+  },
+  {
+   "yorum_id": 913,
+   "konu_id": 13,
+   "duygu": "olumlu",
+   "kanit": "Çok rahat"
+  },
+  {
+   "yorum_id": 914,
+   "konu_id": 17,
+   "duygu": "olumlu",
+   "kanit": "Süper havalı"
+  },
+  {
+   "yorum_id": 914,
+   "konu_id": 15,
+   "duygu": "olumlu",
+   "kanit": "İnanılmaz bir fiyat"
+  },
+  {
+   "yorum_id": 915,
+   "konu_id": 15,
+   "duygu": "olumlu",
+   "kanit": "Fiyatına göre iyi"
+  },
+  {
+   "yorum_id": 826,
+   "konu_id": 12,
+   "duygu": "olumsuz",
+   "kanit": "43 numara olmasına rağmen ayağıma olmadı"
+  },
+  {
+   "yorum_id": 827,
+   "konu_id": 20,
+   "duygu": "olumlu",
+   "kanit": "Mağazaya çok teşekkür ederim"
+  },
+  {
+   "yorum_id": 828,
+   "konu_id": 21,
+   "duygu": "olumlu",
+   "kanit": "Urun guzel"
+  },
+  {
+   "yorum_id": 829,
+   "konu_id": 13,
+   "duygu": "olumlu",
+   "kanit": "Hafif ve rahat bir ayakkabı"
+  },
+  {
+   "yorum_id": 829,
+   "konu_id": 12,
+   "duygu": "olumsuz",
+   "kanit": "Kalıbı küçük"
+  },
+  {
+   "yorum_id": 830,
+   "konu_id": 15,
+   "duygu": "olumlu",
+   "kanit": "Pf ürünü"
+  },
+  {
+   "yorum_id": 831,
+   "konu_id": 21,
+   "duygu": "olumlu",
+   "kanit": "Ürün gayet güzel"
+  },
+  {
+   "yorum_id": 832,
+   "konu_id": 15,
+   "duygu": "olumlu",
+   "kanit": "Fiyat performans tam"
+  },
+  {
+   "yorum_id": 832,
+   "konu_id": 12,
+   "duygu": "olumlu",
+   "kanit": "Ayağıma tam oturmuştu"
+  },
+  {
+   "yorum_id": 832,
+   "konu_id": 13,
+   "duygu": "olumlu",
+   "kanit": "Rahattı"
+  },
+  {
+   "yorum_id": 833,
+   "konu_id": 12,
+   "duygu": "olumlu",
+   "kanit": "Ayağıma tam oturdu"
+  },
+  {
+   "yorum_id": 833,
+   "konu_id": 13,
+   "duygu": "olumlu",
+   "kanit": "Rahattı"
+  },
+  {
+   "yorum_id": 833,
+   "konu_id": 15,
+   "duygu": "olumlu",
+   "kanit": "Fiyat performans olarak iyi"
+  },
+  {
+   "yorum_id": 834,
+   "konu_id": 15,
+   "duygu": "nötr",
+   "kanit": "Bu paraya normal"
+  },
+  {
+   "yorum_id": 835,
+   "konu_id": 12,
+   "duygu": "olumsuz",
+   "kanit": "Kalıp olarak dar ayak sıkıyor"
+  },
+  {
+   "yorum_id": 836,
+   "konu_id": 21,
+   "duygu": "olumlu",
+   "kanit": "Çok güzel"
+  },
+  {
+   "yorum_id": 836,
+   "konu_id": 13,
+   "duygu": "olumlu",
+   "kanit": "Giyişi rahat"
+  },
+  {
+   "yorum_id": 836,
+   "konu_id": 15,
+   "duygu": "olumlu",
+   "kanit": "Fiyatı mükemmel kaçırılmaz"
+  },
+  {
+   "yorum_id": 837,
+   "konu_id": 14,
+   "duygu": "olumsuz",
+   "kanit": "Ürünün kalitesini beğenmedim"
+  },
+  {
+   "yorum_id": 838,
+   "konu_id": 14,
+   "duygu": "nötr",
+   "kanit": "Çok kaliteli olmasa da idare eder"
+  },
+  {
+   "yorum_id": 838,
+   "konu_id": 15,
+   "duygu": "olumlu",
+   "kanit": "F/p ürünü"
+  },
+  {
+   "yorum_id": 839,
+   "konu_id": 14,
+   "duygu": "olumlu",
+   "kanit": "Kaliteli beğendim"
+  },
+  {
+   "yorum_id": 840,
+   "konu_id": 17,
+   "duygu": "olumlu",
+   "kanit": "İyi görünüyor"
+  },
+  {
+   "yorum_id": 840,
+   "konu_id": 15,
+   "duygu": "olumlu",
+   "kanit": "Bu fiyata iyi"
+  },
+  {
+   "yorum_id": 871,
+   "konu_id": 17,
+   "duygu": "olumlu",
+   "kanit": "ayakkabı güzel gayet rahat"
+  },
+  {
+   "yorum_id": 871,
+   "konu_id": 12,
+   "duygu": "olumlu",
+   "kanit": "yarim beden büyük alınabilir"
+  },
+  {
+   "yorum_id": 871,
+   "konu_id": 14,
+   "duygu": "olumsuz",
+   "kanit": "defolu çıktığı için iade ettim"
+  },
+  {
+   "yorum_id": 871,
+   "konu_id": 20,
+   "duygu": "olumsuz",
+   "kanit": "hatalı ürünle ilgili çözüm sunulmadi"
+  },
+  {
+   "yorum_id": 873,
+   "konu_id": 21,
+   "duygu": "olumlu",
+   "kanit": "Güzel ürün"
+  },
+  {
+   "yorum_id": 875,
+   "konu_id": 12,
+   "duygu": "olumsuz",
+   "kanit": "ayagımı sıktı kalıbı dar"
+  },
+  {
+   "yorum_id": 876,
+   "konu_id": 17,
+   "duygu": "olumsuz",
+   "kanit": "renk ton farkı harici bir sıkıntı yok"
+  },
+  {
+   "yorum_id": 877,
+   "konu_id": 12,
+   "duygu": "olumlu",
+   "kanit": "Normalde 44 giyiyorum 44.5 tam oldu"
+  },
+  {
+   "yorum_id": 878,
+   "konu_id": 14,
+   "duygu": "olumlu",
+   "kanit": "kaliteli ürün"
+  },
+  {
+   "yorum_id": 880,
+   "konu_id": 14,
+   "duygu": "olumsuz",
+   "kanit": "ürün gordeldeki gibi defolu çıktı"
+  },
+  {
+   "yorum_id": 880,
+   "konu_id": 20,
+   "duygu": "olumsuz",
+   "kanit": "hicbir şekilde sattiklari ürünün arkasinda durmuyorlar"
+  },
+  {
+   "yorum_id": 881,
+   "konu_id": 12,
+   "duygu": "olumlu",
+   "kanit": "tam numaranızı tercih edebilirsiniz"
+  },
+  {
+   "yorum_id": 881,
+   "konu_id": 14,
+   "duygu": "olumlu",
+   "kanit": "ürün çok kaliteli"
+  },
+  {
+   "yorum_id": 881,
+   "konu_id": 17,
+   "duygu": "olumlu",
+   "kanit": "göründüğü gibi geldi"
+  },
+  {
+   "yorum_id": 881,
+   "konu_id": 20,
+   "duygu": "olumlu",
+   "kanit": "satıcıya ilgisinden dolayı teşekkür ederiz"
+  },
+  {
+   "yorum_id": 882,
+   "konu_id": 12,
+   "duygu": "olumlu",
+   "kanit": "44 aldım tam oldu"
+  },
+  {
+   "yorum_id": 882,
+   "konu_id": 21,
+   "duygu": "olumlu",
+   "kanit": "çok memnunum"
+  },
+  {
+   "yorum_id": 882,
+   "konu_id": 19,
+   "duygu": "olumlu",
+   "kanit": "paket güzel"
+  },
+  {
+   "yorum_id": 882,
+   "konu_id": 18,
+   "duygu": "olumlu",
+   "kanit": "kargo hızlı"
+  },
+  {
+   "yorum_id": 883,
+   "konu_id": 17,
+   "duygu": "olumlu",
+   "kanit": "güzel görünüyor"
+  },
+  {
+   "yorum_id": 884,
+   "konu_id": 15,
+   "duygu": "olumlu",
+   "kanit": "Ürün parasını göre çok iyi"
+  },
+  {
+   "yorum_id": 885,
+   "konu_id": 19,
+   "duygu": "olumsuz",
+   "kanit": "kutu ezilmiş halde geldi"
+  },
+  {
+   "yorum_id": 885,
+   "konu_id": 17,
+   "duygu": "olumlu",
+   "kanit": "ayakkabı güzel"
+  },
+  {
+   "yorum_id": 917,
+   "konu_id": 21,
+   "duygu": "olumlu",
+   "kanit": "Tenisi çok beğendim"
+  },
+  {
+   "yorum_id": 917,
+   "konu_id": 17,
+   "duygu": "olumlu",
+   "kanit": "fotoğraftaki gibi geldi, rengi güzel"
+  },
+  {
+   "yorum_id": 917,
+   "konu_id": 13,
+   "duygu": "olumlu",
+   "kanit": "yumuşak"
+  },
+  {
+   "yorum_id": 917,
+   "konu_id": 18,
+   "duygu": "olumlu",
+   "kanit": "hızlı kargo"
+  },
+  {
+   "yorum_id": 918,
+   "konu_id": 15,
+   "duygu": "olumlu",
+   "kanit": "Mükemmel fiyat-performans"
+  },
+  {
+   "yorum_id": 918,
+   "konu_id": 12,
+   "duygu": "olumlu",
+   "kanit": "41 BR giyiyorum 43 Çin aldım ve mükemmel oldu"
+  },
+  {
+   "yorum_id": 918,
+   "konu_id": 13,
+   "duygu": "olumlu",
+   "kanit": "Çok rahat, bütün gün ayakta kaldım rahatsız etmedi"
+  },
+  {
+   "yorum_id": 919,
+   "konu_id": 18,
+   "duygu": "olumlu",
+   "kanit": "Tam zamanında, oldukça hızlı geldi"
+  },
+  {
+   "yorum_id": 919,
+   "konu_id": 16,
+   "duygu": "olumlu",
+   "kanit": "orijinal"
+  },
+  {
+   "yorum_id": 919,
+   "konu_id": 12,
+   "duygu": "olumsuz",
+   "kanit": "bir numara büyük aldım fakat geniş oldu"
+  },
+  {
+   "yorum_id": 920,
+   "konu_id": 13,
+   "duygu": "olumlu",
+   "kanit": "Çooook hafif ve çooook yumuşak"
+  },
+  {
+   "yorum_id": 920,
+   "konu_id": 12,
+   "duygu": "olumlu",
+   "kanit": "Calço 40 ve o 42 é perfeito"
+  },
+  {
+   "yorum_id": 920,
+   "konu_id": 18,
+   "duygu": "olumlu",
+   "kanit": "Chegou em 11 dias corridos"
+  },
+  {
+   "yorum_id": 921,
+   "konu_id": 13,
+   "duygu": "olumlu",
+   "kanit": "tenis leve, confortável, respiravel"
+  },
+  {
+   "yorum_id": 921,
+   "konu_id": 12,
+   "duygu": "olumlu",
+   "kanit": "pegar 1 a 2 números maior pra quem tem pé largo"
+  },
+  {
+   "yorum_id": 922,
+   "konu_id": 13,
+   "duygu": "olumlu",
+   "kanit": "Çok hafif ve rahat, amortecimento"
+  },
+  {
+   "yorum_id": 922,
+   "konu_id": 12,
+   "duygu": "olumlu",
+   "kanit": "beden mükemmel oldu (42 istedim, 40 BR giyiyorum)"
+  },
+  {
+   "yorum_id": 922,
+   "konu_id": 15,
+   "duygu": "olumlu",
+   "kanit": "Pelo preço, acho que valeu MUITO a pena"
+  },
+  {
+   "yorum_id": 923,
+   "konu_id": 21,
+   "duygu": "olumlu",
+   "kanit": "Çok memnun kaldım"
+  },
+  {
+   "yorum_id": 923,
+   "konu_id": 18,
+   "duygu": "olumlu",
+   "kanit": "sadece 11 günde geldi"
+  },
+  {
+   "yorum_id": 923,
+   "konu_id": 19,
+   "duygu": "nötr",
+   "kanit": "Kutuda gelmiyor, ambalajı plastik torba"
+  },
+  {
+   "yorum_id": 923,
+   "konu_id": 12,
+   "duygu": "olumlu",
+   "kanit": "Calço 42 e pedi o 44 deu certinho"
+  },
+  {
+   "yorum_id": 923,
+   "konu_id": 20,
+   "duygu": "olumlu",
+   "kanit": "Recomendo o vendedor"
+  },
+  {
+   "yorum_id": 923,
+   "konu_id": 15,
+   "duygu": "olumlu",
+   "kanit": "pelo valor vale muito a pena"
+  },
+  {
+   "yorum_id": 924,
+   "konu_id": 19,
+   "duygu": "olumlu",
+   "kanit": "bem embalado"
+  },
+  {
+   "yorum_id": 924,
+   "konu_id": 17,
+   "duygu": "olumlu",
+   "kanit": "bonito"
+  },
+  {
+   "yorum_id": 924,
+   "konu_id": 13,
+   "duygu": "olumlu",
+   "kanit": "levinho"
+  },
+  {
+   "yorum_id": 924,
+   "konu_id": 14,
+   "duygu": "olumlu",
+   "kanit": "sem defeitos"
+  },
+  {
+   "yorum_id": 924,
+   "konu_id": 12,
+   "duygu": "olumlu",
+   "kanit": "deu certinho"
+  },
+  {
+   "yorum_id": 925,
+   "konu_id": 17,
+   "duygu": "olumlu",
+   "kanit": "O tênis é lindo"
+  },
+  {
+   "yorum_id": 925,
+   "konu_id": 13,
+   "duygu": "olumlu",
+   "kanit": "çok rahat"
+  },
+  {
+   "yorum_id": 925,
+   "konu_id": 14,
+   "duygu": "olumlu",
+   "kanit": "mükemmel kalite"
+  },
+  {
+   "yorum_id": 925,
+   "konu_id": 12,
+   "duygu": "olumlu",
+   "kanit": "Calço 42 BR, peguei o tamanho 45... ficou com folga"
+  },
+  {
+   "yorum_id": 925,
+   "konu_id": 18,
+   "duygu": "olumlu",
+   "kanit": "O envio é rápido"
+  },
+  {
+   "yorum_id": 928,
+   "konu_id": 18,
+   "duygu": "olumlu",
+   "kanit": "Chegou antes do prazo"
+  },
+  {
+   "yorum_id": 928,
+   "konu_id": 17,
+   "duygu": "olumlu",
+   "kanit": "idêntico ao pedido no app"
+  },
+  {
+   "yorum_id": 928,
+   "konu_id": 13,
+   "duygu": "olumlu",
+   "kanit": "confortável e macio, SUPER HAFİF"
+  },
+  {
+   "yorum_id": 928,
+   "konu_id": 14,
+   "duygu": "olumlu",
+   "kanit": "parece bem resistente"
+  },
+  {
+   "yorum_id": 928,
+   "konu_id": 19,
+   "duygu": "nötr",
+   "kanit": "embalagem simples"
+  },
+  {
+   "yorum_id": 928,
+   "konu_id": 12,
+   "duygu": "olumlu",
+   "kanit": "genelde 40 giyerim, 42 istedim, ayakta harika"
+  },
+  {
+   "yorum_id": 929,
+   "konu_id": 13,
+   "duygu": "olumlu",
+   "kanit": "Tênis muito confortável e leve"
+  },
+  {
+   "yorum_id": 929,
+   "konu_id": 12,
+   "duygu": "olumlu",
+   "kanit": "Comprei com número acima e ficou super confortável"
+  },
+  {
+   "yorum_id": 930,
+   "konu_id": 21,
+   "duygu": "olumlu",
+   "kanit": "perfeito, aprovado"
+  },
+  {
+   "yorum_id": 930,
+   "konu_id": 13,
+   "duygu": "olumlu",
+   "kanit": "çok hafif"
+  },
+  {
+   "yorum_id": 931,
+   "konu_id": 21,
+   "duygu": "olumlu",
+   "kanit": "Tênis top"
+  },
+  {
+   "yorum_id": 931,
+   "konu_id": 13,
+   "duygu": "olumlu",
+   "kanit": "leve, amortecimento excelente"
+  },
+  {
+   "yorum_id": 931,
+   "konu_id": 12,
+   "duygu": "olumlu",
+   "kanit": "encaixa certinho, peça dois números acima"
+  },
+  {
+   "yorum_id": 931,
+   "konu_id": 14,
+   "duygu": "olumlu",
+   "kanit": "acabamento bom"
+  },
+  {
+   "yorum_id": 931,
+   "konu_id": 18,
+   "duygu": "olumlu",
+   "kanit": "15 günde ulaştı"
+  },
+  {
+   "yorum_id": 610,
+   "konu_id": 13,
+   "duygu": "olumlu",
+   "kanit": "Rahat"
+  },
+  {
+   "yorum_id": 610,
+   "konu_id": 17,
+   "duygu": "olumlu",
+   "kanit": "Şık"
+  },
+  {
+   "yorum_id": 610,
+   "konu_id": 21,
+   "duygu": "olumlu",
+   "kanit": "Memnun Kaldık"
+  },
+  {
+   "yorum_id": 818,
+   "konu_id": 13,
+   "duygu": "olumlu",
+   "kanit": "oldukça rahat"
+  },
+  {
+   "yorum_id": 818,
+   "konu_id": 17,
+   "duygu": "olumlu",
+   "kanit": "şık"
+  },
+  {
+   "yorum_id": 818,
+   "konu_id": 14,
+   "duygu": "olumlu",
+   "kanit": "kaliteli"
+  },
+  {
+   "yorum_id": 818,
+   "konu_id": 12,
+   "duygu": "olumlu",
+   "kanit": "kendi numaramı aldım tam geldi"
+  },
+  {
+   "yorum_id": 890,
+   "konu_id": 13,
+   "duygu": "olumlu",
+   "kanit": "Çok rahat"
+  },
+  {
+   "yorum_id": 890,
+   "konu_id": 12,
+   "duygu": "olumlu",
+   "kanit": "tam beden 36 numara giyiyorum 36 aldım tam oldu"
+  },
+  {
+   "yorum_id": 874,
+   "konu_id": 14,
+   "duygu": "olumsuz",
+   "kanit": "iç topuk destek kısmı sunî deriden yapılmış"
+  },
+  {
+   "yorum_id": 874,
+   "konu_id": 13,
+   "duygu": "olumsuz",
+   "kanit": "Ben rahat bulmadım"
+  },
+  {
+   "yorum_id": 874,
+   "konu_id": 20,
+   "duygu": "olumlu",
+   "kanit": "Mağaza ilgili"
+  },
+  {
+   "yorum_id": 926,
+   "konu_id": 19,
+   "duygu": "olumlu",
+   "kanit": "kusursuz koşullarda geldi"
+  },
+  {
+   "yorum_id": 926,
+   "konu_id": 17,
+   "duygu": "olumlu",
+   "kanit": "fotoğraftaki gibi"
+  },
+  {
+   "yorum_id": 926,
+   "konu_id": 12,
+   "duygu": "olumlu",
+   "kanit": "44 numara satın aldım, tam oldu"
+  },
+  {
+   "yorum_id": 926,
+   "konu_id": 13,
+   "duygu": "olumlu",
+   "kanit": "yumuşak, kararlı ve konforlu"
+  },
+  {
+   "yorum_id": 926,
+   "konu_id": 15,
+   "duygu": "olumlu",
+   "kanit": "ödenen değere çok değer"
+  },
+  {
+   "yorum_id": 927,
+   "konu_id": 21,
+   "duygu": "olumlu",
+   "kanit": "Mükemmel tenis ayakkabısı"
+  },
+  {
+   "yorum_id": 927,
+   "konu_id": 13,
+   "duygu": "olumlu",
+   "kanit": "çok yumuşak"
+  },
+  {
+   "yorum_id": 927,
+   "konu_id": 14,
+   "duygu": "olumlu",
+   "kanit": "nefes alabilen üst kısım"
+  },
+  {
+   "yorum_id": 927,
+   "konu_id": 17,
+   "duygu": "olumlu",
+   "kanit": "çok güzel"
+  },
+  {
+   "yorum_id": 927,
+   "konu_id": 18,
+   "duygu": "olumlu",
+   "kanit": "oldukça hızlı geldi"
+  },
+  {
+   "yorum_id": 927,
+   "konu_id": 20,
+   "duygu": "olumlu",
+   "kanit": "satıcıyı tavsiye ederim"
+  }
+ ]
+}

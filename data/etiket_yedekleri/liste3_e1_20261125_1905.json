@@ -1,0 +1,3322 @@
+{
+ "liste_id": 3,
+ "etiketler": [
+  {
+   "yorum_id": 689,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [
+    "kargo",
+    "satıcı",
+    "ürün"
+   ],
+   "acik_istek": null,
+   "puan_celiskisi": true,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 690,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [
+    "satıcı",
+    "ürün"
+   ],
+   "acik_istek": null,
+   "puan_celiskisi": true,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 691,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [
+    "satıcı",
+    "ürün"
+   ],
+   "acik_istek": null,
+   "puan_celiskisi": true,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 692,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [
+    "kargo"
+   ],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 693,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [
+    "satıcı",
+    "ürün"
+   ],
+   "acik_istek": null,
+   "puan_celiskisi": true,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 694,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 695,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 696,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [
+    "ürün"
+   ],
+   "acik_istek": null,
+   "puan_celiskisi": true,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 697,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [
+    "kargo"
+   ],
+   "acik_istek": null,
+   "puan_celiskisi": true,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 698,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [
+    "satıcı",
+    "ürün"
+   ],
+   "acik_istek": null,
+   "puan_celiskisi": true,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 699,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 700,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 701,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [
+    "satıcı",
+    "ürün"
+   ],
+   "acik_istek": null,
+   "puan_celiskisi": true,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 702,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 703,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [
+    "kargo"
+   ],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 764,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 765,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 766,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 767,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 768,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 769,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 770,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [
+    "ürün"
+   ],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 771,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 772,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 773,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 774,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 775,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 776,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 777,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 778,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 749,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 315,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.6-flash",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 316,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.6-flash",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 317,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.6-flash",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 318,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.6-flash",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 319,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.6-flash",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 321,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.6-flash",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 322,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.6-flash",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 323,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [
+    "satıcı",
+    "ürün"
+   ],
+   "acik_istek": null,
+   "puan_celiskisi": true,
+   "model": "gemini-3.6-flash",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 324,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [
+    "kargo"
+   ],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.6-flash",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 325,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [
+    "ürün"
+   ],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.6-flash",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 326,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.6-flash",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 327,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.6-flash",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 328,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": "basmalı kapak olması",
+   "puan_celiskisi": false,
+   "model": "gemini-3.6-flash",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 329,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [
+    "ürün"
+   ],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.6-flash",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 673,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.6-flash",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 674,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.6-flash",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 675,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.6-flash",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 676,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.6-flash",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 677,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.6-flash",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 678,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.6-flash",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 679,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.6-flash",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 680,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.6-flash",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 681,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.6-flash",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 682,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.6-flash",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 683,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.6-flash",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 684,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.6-flash",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 685,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.6-flash",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 686,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.6-flash",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 687,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.6-flash",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 688,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.6-flash",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 658,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 659,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 660,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 661,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 662,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 663,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 664,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 665,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 666,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 667,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 668,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 669,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 670,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 671,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 672,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 704,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 705,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 706,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 707,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": false,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 708,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": false,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 709,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 710,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": false,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 711,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 712,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 713,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 714,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 715,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 716,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 717,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 718,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 750,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [
+    "ürün"
+   ],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 751,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": "Elde yıkanabilir veya daha dayanıklı kaplama",
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 752,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [
+    "ürün"
+   ],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 753,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 754,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 755,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 756,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [
+    "ürün"
+   ],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 757,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 758,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [
+    "ürün"
+   ],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 759,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [
+    "ürün"
+   ],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 760,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [
+    "kargo"
+   ],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 761,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 762,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [
+    "ürün"
+   ],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 763,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 734,
+   "dil": "he",
+   "ceviri": "Sahip olduğum en iyi şişe, zaten bundan vardı ve bir tane daha aldım, mükemmel, kaliteli, suyun soğukluğunu koruyor ve ayrıca gerçekten güzel ve rahat.",
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 735,
+   "dil": "uk",
+   "ceviri": "Süper, her şey çok hoş, kaliteli. Çok hızlı teslimat. Zaten denedim. Isıyı ve soğukluğu fena tutmuyor. Genel olarak fiyatı için süper. Kolaylık için pipet var. Modern tasarım. Farklı içecekler yanına almayı sevenlere tavsiye ederim.",
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 736,
+   "dil": "he",
+   "ceviri": "Harika şişeler, soğuk/sıcak tutma özellikleri gerçekten çok çok iyi. Buz çok sıcak bir günde bile erimiyor. Malzeme kalitesi mükemmel ve çocuklarda dayanıklı, bunları üçüncü kez sipariş edişim. Tavsiye ederim.",
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 737,
+   "dil": "pt",
+   "ceviri": "Matarayı beğendim. İçine gece buz koydum ve sabah taşlar hâlâ neredeyse hiç erimemişti (7 saat sonra). Sadece kulpunu biraz abartılı buldum ama onun dışında oldukça işlevsel buldum, kazara sızıntıları önlemek için bir kilidi var.",
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 738,
+   "dil": "he",
+   "ceviri": "İkinci kez sipariş edişim, gördüğüm en iyi soğuk tutma performansına sahip, ayrıca çanta gibi olması çok rahat, her yere onunla gidiyorum, eşi benzeri yok",
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 739,
+   "dil": "he",
+   "ceviri": "Mükemmel. Çok fazla ve her renkten sipariş ettim, soğuk ve sıcak tutan güçlü ve harika bir şişe, hızlı kargo, eve teslimatla bir buçuk haftada geldi",
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 740,
+   "dil": "uk",
+   "ceviri": "Çok havalı termos! 12 saate kadar ısıyı koruyor. Zaten ikinci kez alıyorum! Bu termosu içtenlikle tavsiye edebilirim!!!!",
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 741,
+   "dil": "nl",
+   "ceviri": "Su şişesinden çok memnunum. Sağlam hissediliyor, iyi kapanıyor ve sızdırmıyor.",
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 742,
+   "dil": "es",
+   "ceviri": "Suyumun soğukluğunu koruyor, suyumun en az 8 saat boyunca soğuk kaldığını doğruladım",
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 743,
+   "dil": "en",
+   "ceviri": "BAYILDIM. İçmesi çok kolay ve daha fazla su içmek istemenizi sağlıyor. Silikon ağızlığı resmen ÇİĞNİYORUM ve hiçbir şekilde zarar görmüyor. İçtiğinizde son damlasına kadar içiyorsunuz, dipte hiçbir şey kalmıyor. Dün gece saat 21:00'de içine birkaç buz küpü KOYDUM. Sabah 6'da uykudan uyandım ve hâlâ içindeydiler. Çok iyi ve içerideki sıcaklığı çok iyi koruyor. Gelip herhangi bir ürün için ilk defa yorum yapmam gerekiyordu. ÇOK DEĞER DESİR!!!!!!",
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 744,
+   "dil": "en",
+   "ceviri": "Bunu beğendim. Cam yalıtımlı olmadığı için sandığımdan daha hafif. İyi yapılmış ve iyi çalışıyor. Başka birinin belirttiği gibi, kırmızı satın aldım ve kesinlikle garip bir pembe. 750ml bisiklet için çok büyük - bir dahaki sefere farklı renkte daha küçüğünü sipariş edeceğim",
+   "urunle_ilgili": true,
+   "sikayet_turu": [
+    "ürün"
+   ],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 745,
+   "dil": "en",
+   "ceviri": "Harika görünüyor, içini açıp temizledim ve içeceğimle mükemmel çalışıyor, sızıntı veya başka bir şey yok kesinlikle tavsiye ederim",
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 746,
+   "dil": "en",
+   "ceviri": "Harika su şişesi ve taşıma çantası, satıcı baloncuklu ambalajla paketlemiş, nakliyede sorun yok. Kapağın kullanımı kolay, taşıma çantası askısı ayarlanabilir. Tavsiye edilir, kargo 6 günde geldi-hızlı.",
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 747,
+   "dil": "he",
+   "ceviri": "Mükemmel, sipariş ettiğim 2. kez, saatlerce soğuk ve ayrıca sıcak tutuyor",
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 748,
+   "dil": "it",
+   "ceviri": "2 tane aldım Çok memnunum sandığımdan da iyi.. soğuk ve sıcak tutmada çok iyiler.",
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 643,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 644,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 645,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 646,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 647,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 648,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 649,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 650,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 651,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 652,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 653,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 654,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 655,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 656,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  },
+  {
+   "yorum_id": 657,
+   "dil": "tr",
+   "ceviri": null,
+   "urunle_ilgili": true,
+   "sikayet_turu": [],
+   "acik_istek": null,
+   "puan_celiskisi": false,
+   "model": "gemini-3.5-flash-lite",
+   "etiket_surumu": "e1"
+  }
+ ],
+ "konular": [
+  {
+   "yorum_id": 315,
+   "konu_id": 26,
+   "duygu": "olumlu",
+   "kanit": "simli simli bi yapısı var daha çok hoşuma gitti"
+  },
+  {
+   "yorum_id": 316,
+   "konu_id": 23,
+   "duygu": "olumlu",
+   "kanit": "saat 10 a kadar sıcak kalıyor kahvemi rahatlıkla içiyorum"
+  },
+  {
+   "yorum_id": 317,
+   "konu_id": 29,
+   "duygu": "olumlu",
+   "kanit": "Kupon ve hepsipay bakiyemi kullandım indirimli almış oldum"
+  },
+  {
+   "yorum_id": 317,
+   "konu_id": 26,
+   "duygu": "olumlu",
+   "kanit": "Kahve makinesine sığıyor sığması için küçük boyunu tercih ettim"
+  },
+  {
+   "yorum_id": 317,
+   "konu_id": 23,
+   "duygu": "olumlu",
+   "kanit": "en az 4 saat sıcak tuttu"
+  },
+  {
+   "yorum_id": 317,
+   "konu_id": 30,
+   "duygu": "nötr",
+   "kanit": "baloncuklu malzeme kullanılmamış ama sağlam geldi"
+  },
+  {
+   "yorum_id": 317,
+   "konu_id": 25,
+   "duygu": "olumlu",
+   "kanit": "Barkodu her şeyi vardı kaydını yaptım"
+  },
+  {
+   "yorum_id": 317,
+   "konu_id": 31,
+   "duygu": "olumlu",
+   "kanit": "siparişler çok hızlı bir şekilde gönderiliyor çabuk ulaşıyor"
+  },
+  {
+   "yorum_id": 318,
+   "konu_id": 33,
+   "duygu": "olumlu",
+   "kanit": "Çok beğendim"
+  },
+  {
+   "yorum_id": 318,
+   "konu_id": 24,
+   "duygu": "olumlu",
+   "kanit": "sıfır akıtma"
+  },
+  {
+   "yorum_id": 318,
+   "konu_id": 28,
+   "duygu": "olumlu",
+   "kanit": "sıfır el yakma"
+  },
+  {
+   "yorum_id": 318,
+   "konu_id": 26,
+   "duygu": "olumlu",
+   "kanit": "çantama sığıyor hafif"
+  },
+  {
+   "yorum_id": 319,
+   "konu_id": 31,
+   "duygu": "olumlu",
+   "kanit": "sabah kargo kapıda"
+  },
+  {
+   "yorum_id": 319,
+   "konu_id": 30,
+   "duygu": "olumlu",
+   "kanit": "sağlam paketleme"
+  },
+  {
+   "yorum_id": 319,
+   "konu_id": 26,
+   "duygu": "olumlu",
+   "kanit": "çantada çok rahat taşınabilir boyutta"
+  },
+  {
+   "yorum_id": 319,
+   "konu_id": 23,
+   "duygu": "olumlu",
+   "kanit": "6 saat sıcaklığı muhafaza etti"
+  },
+  {
+   "yorum_id": 319,
+   "konu_id": 24,
+   "duygu": "olumlu",
+   "kanit": "kapağından su akıtmıyor"
+  },
+  {
+   "yorum_id": 319,
+   "konu_id": 32,
+   "duygu": "olumlu",
+   "kanit": "Satıcıya teşekkür ediyor"
+  },
+  {
+   "yorum_id": 319,
+   "konu_id": 33,
+   "duygu": "olumlu",
+   "kanit": "herkese tavsiye ediyorum"
+  },
+  {
+   "yorum_id": 321,
+   "konu_id": 33,
+   "duygu": "olumlu",
+   "kanit": "çok memnun kalarak kullanıyorum"
+  },
+  {
+   "yorum_id": 322,
+   "konu_id": 26,
+   "duygu": "olumlu",
+   "kanit": "Rengi dokusu boyutu ağırlığı mükemmel ötesi"
+  },
+  {
+   "yorum_id": 322,
+   "konu_id": 28,
+   "duygu": "olumlu",
+   "kanit": "kapağının sağlamlık hissi içinin tertemiz kokusuz gelmesi"
+  },
+  {
+   "yorum_id": 322,
+   "konu_id": 29,
+   "duygu": "olumlu",
+   "kanit": "10 americano almadığınızda parasını çıkarmış olacak"
+  },
+  {
+   "yorum_id": 322,
+   "konu_id": 33,
+   "duygu": "olumlu",
+   "kanit": "Kesinlikle tavsiye ederim"
+  },
+  {
+   "yorum_id": 323,
+   "konu_id": 28,
+   "duygu": "olumsuz",
+   "kanit": "3 tane söyledim hepsi çizik büyükleri"
+  },
+  {
+   "yorum_id": 323,
+   "konu_id": 32,
+   "duygu": "olumsuz",
+   "kanit": "değişim yapamıyorum iade diyor çizilmiş ürünleri göndermek yakışmadı"
+  },
+  {
+   "yorum_id": 324,
+   "konu_id": 30,
+   "duygu": "olumsuz",
+   "kanit": "Paket ezilmiş hâlde geldi"
+  },
+  {
+   "yorum_id": 324,
+   "konu_id": 31,
+   "duygu": "olumsuz",
+   "kanit": "kargo özensizdi"
+  },
+  {
+   "yorum_id": 324,
+   "konu_id": 25,
+   "duygu": "olumlu",
+   "kanit": "orijinal ürün"
+  },
+  {
+   "yorum_id": 324,
+   "konu_id": 26,
+   "duygu": "olumlu",
+   "kanit": "Rengi duruşu çok hoş"
+  },
+  {
+   "yorum_id": 325,
+   "konu_id": 33,
+   "duygu": "olumlu",
+   "kanit": "Genel olarak iyi gibi"
+  },
+  {
+   "yorum_id": 325,
+   "konu_id": 24,
+   "duygu": "olumsuz",
+   "kanit": "sızdırma yapıyor"
+  },
+  {
+   "yorum_id": 326,
+   "konu_id": 31,
+   "duygu": "olumlu",
+   "kanit": "Ertesi gun elimde oldu"
+  },
+  {
+   "yorum_id": 326,
+   "konu_id": 28,
+   "duygu": "olumlu",
+   "kanit": "stanley kaliyesi ömürlük"
+  },
+  {
+   "yorum_id": 327,
+   "konu_id": 28,
+   "duygu": "olumlu",
+   "kanit": "Süper kalite"
+  },
+  {
+   "yorum_id": 327,
+   "konu_id": 24,
+   "duygu": "olumlu",
+   "kanit": "Kesinlikle sızdırmıyor"
+  },
+  {
+   "yorum_id": 327,
+   "konu_id": 23,
+   "duygu": "olumlu",
+   "kanit": "Sıcağı da soğuğu da saatlerce koruyor"
+  },
+  {
+   "yorum_id": 328,
+   "konu_id": 31,
+   "duygu": "olumlu",
+   "kanit": "Ürün 1 günde elime ulaştı"
+  },
+  {
+   "yorum_id": 328,
+   "konu_id": 30,
+   "duygu": "olumlu",
+   "kanit": "kutu içerisinde kağıda sarılı şekilde geldi ve hasarsız teslim edildi"
+  },
+  {
+   "yorum_id": 328,
+   "konu_id": 23,
+   "duygu": "olumlu",
+   "kanit": "sıcak suyu 4 saatten fazla sürede sıcaklığını korudu"
+  },
+  {
+   "yorum_id": 328,
+   "konu_id": 26,
+   "duygu": "olumsuz",
+   "kanit": "basmalı kapak olmadığı için kontrolsüz bir şekilde sıvı geliyor"
+  },
+  {
+   "yorum_id": 328,
+   "konu_id": 28,
+   "duygu": "olumlu",
+   "kanit": "Ürün kalitesi belli zaten tavsiye ederim"
+  },
+  {
+   "yorum_id": 329,
+   "konu_id": 25,
+   "duygu": "nötr",
+   "kanit": "orjinal olduğunu düşünmüyorum ama barkod okutup garanti başlatabildim"
+  },
+  {
+   "yorum_id": 673,
+   "konu_id": 25,
+   "duygu": "nötr",
+   "kanit": "Orjinal değil ama benim işimi görecek kadar orjinal"
+  },
+  {
+   "yorum_id": 673,
+   "konu_id": 23,
+   "duygu": "olumlu",
+   "kanit": "5 saat boyunca çok sıcak şekilde kahvem kalıyor"
+  },
+  {
+   "yorum_id": 673,
+   "konu_id": 24,
+   "duygu": "olumlu",
+   "kanit": "sızdırma yok"
+  },
+  {
+   "yorum_id": 674,
+   "konu_id": 31,
+   "duygu": "olumlu",
+   "kanit": "Kargo beklediğimden hızlıydı"
+  },
+  {
+   "yorum_id": 674,
+   "konu_id": 28,
+   "duygu": "olumlu",
+   "kanit": "Çok kaliteli cidden"
+  },
+  {
+   "yorum_id": 674,
+   "konu_id": 23,
+   "duygu": "olumlu",
+   "kanit": "gayet güzel bir sıcaklığı var ben beğendim"
+  },
+  {
+   "yorum_id": 675,
+   "konu_id": 24,
+   "duygu": "olumlu",
+   "kanit": "Akıtma yapmıyor"
+  },
+  {
+   "yorum_id": 675,
+   "konu_id": 26,
+   "duygu": "olumlu",
+   "kanit": "aşırı kullanışlı görünüşü de çok güzel"
+  },
+  {
+   "yorum_id": 675,
+   "konu_id": 33,
+   "duygu": "olumlu",
+   "kanit": "tavsiye ederim"
+  },
+  {
+   "yorum_id": 676,
+   "konu_id": 30,
+   "duygu": "olumlu",
+   "kanit": "gzuel paketlemesinden dolayı teşekkür ederim"
+  },
+  {
+   "yorum_id": 676,
+   "konu_id": 32,
+   "duygu": "olumlu",
+   "kanit": "satıcıya teşekkür ederim"
+  },
+  {
+   "yorum_id": 676,
+   "konu_id": 26,
+   "duygu": "olumlu",
+   "kanit": "Rengi modeli içimi aşırı rahat ve güzel"
+  },
+  {
+   "yorum_id": 676,
+   "konu_id": 23,
+   "duygu": "olumlu",
+   "kanit": "4 saate kadar sıcak 5 ve 6. saatte ılık oluyo gayet iyi"
+  },
+  {
+   "yorum_id": 676,
+   "konu_id": 33,
+   "duygu": "olumlu",
+   "kanit": "Tavsiye ediyorum"
+  },
+  {
+   "yorum_id": 677,
+   "konu_id": 28,
+   "duygu": "olumlu",
+   "kanit": "çok kaliteli bir ürün"
+  },
+  {
+   "yorum_id": 677,
+   "konu_id": 32,
+   "duygu": "olumlu",
+   "kanit": "hediye içim teşekkürler"
+  },
+  {
+   "yorum_id": 678,
+   "konu_id": 30,
+   "duygu": "olumlu",
+   "kanit": "herhangi bir hasarı yoktu"
+  },
+  {
+   "yorum_id": 678,
+   "konu_id": 33,
+   "duygu": "olumlu",
+   "kanit": "çok güzel tavsiye ederim"
+  },
+  {
+   "yorum_id": 679,
+   "konu_id": 30,
+   "duygu": "olumlu",
+   "kanit": "Paketleme hızlıydı"
+  },
+  {
+   "yorum_id": 679,
+   "konu_id": 33,
+   "duygu": "olumlu",
+   "kanit": "arkadaşıma hediye olarak aldım çok beğendi"
+  },
+  {
+   "yorum_id": 680,
+   "konu_id": 33,
+   "duygu": "olumlu",
+   "kanit": "Arkadaşıma hediye almıştım çok beğendi ben de beğendim"
+  },
+  {
+   "yorum_id": 680,
+   "konu_id": 28,
+   "duygu": "olumlu",
+   "kanit": "Çok kaliteli duruyor"
+  },
+  {
+   "yorum_id": 680,
+   "konu_id": 31,
+   "duygu": "olumlu",
+   "kanit": "Sorunsuz teslim edildiği için teşekkür ederim"
+  },
+  {
+   "yorum_id": 681,
+   "konu_id": 23,
+   "duygu": "olumlu",
+   "kanit": "4 saat boyunca koyduğum gibi durdu"
+  },
+  {
+   "yorum_id": 681,
+   "konu_id": 26,
+   "duygu": "olumlu",
+   "kanit": "tasarımı da gayet şık"
+  },
+  {
+   "yorum_id": 681,
+   "konu_id": 24,
+   "duygu": "olumlu",
+   "kanit": "akıtma yapmadı"
+  },
+  {
+   "yorum_id": 681,
+   "konu_id": 28,
+   "duygu": "olumlu",
+   "kanit": "üstündeki silikonda kayma yapmıyor"
+  },
+  {
+   "yorum_id": 681,
+   "konu_id": 31,
+   "duygu": "olumlu",
+   "kanit": "elime bir gün içinde ulaştı kargo cok hızlı"
+  },
+  {
+   "yorum_id": 682,
+   "konu_id": 28,
+   "duygu": "olumlu",
+   "kanit": "Fotoğrafta göründüğü gibi çok kaliteli"
+  },
+  {
+   "yorum_id": 682,
+   "konu_id": 24,
+   "duygu": "olumlu",
+   "kanit": "akıtma damlatma yapmıyor"
+  },
+  {
+   "yorum_id": 682,
+   "konu_id": 31,
+   "duygu": "olumlu",
+   "kanit": "2 günde teslim edildi"
+  },
+  {
+   "yorum_id": 683,
+   "konu_id": 33,
+   "duygu": "olumlu",
+   "kanit": "termosumu çok seviyorum çok güzel"
+  },
+  {
+   "yorum_id": 683,
+   "konu_id": 23,
+   "duygu": "olumlu",
+   "kanit": "sıcak tutuyor"
+  },
+  {
+   "yorum_id": 684,
+   "konu_id": 23,
+   "duygu": "olumlu",
+   "kanit": "hem sıcak hem soğuk ikisinde süresi 4.5 saat sürüyor"
+  },
+  {
+   "yorum_id": 684,
+   "konu_id": 29,
+   "duygu": "olumlu",
+   "kanit": "parasını sonuna kadar hak ediyor"
+  },
+  {
+   "yorum_id": 684,
+   "konu_id": 33,
+   "duygu": "olumlu",
+   "kanit": "alın önerin kesinlikle"
+  },
+  {
+   "yorum_id": 684,
+   "konu_id": 32,
+   "duygu": "olumlu",
+   "kanit": "satıcıya teşekkürler"
+  },
+  {
+   "yorum_id": 685,
+   "konu_id": 33,
+   "duygu": "olumlu",
+   "kanit": "Malum markalar kadar guzel kendisi"
+  },
+  {
+   "yorum_id": 685,
+   "konu_id": 26,
+   "duygu": "olumlu",
+   "kanit": "cok cok begendim tonunu"
+  },
+  {
+   "yorum_id": 685,
+   "konu_id": 30,
+   "duygu": "olumlu",
+   "kanit": "paketlemesini beğendim"
+  },
+  {
+   "yorum_id": 686,
+   "konu_id": 33,
+   "duygu": "olumlu",
+   "kanit": "gayet güzel kullanisli"
+  },
+  {
+   "yorum_id": 687,
+   "konu_id": 23,
+   "duygu": "olumlu",
+   "kanit": "Ürün çok sıcak tutuyor içindeki su halâ sıcaktı"
+  },
+  {
+   "yorum_id": 687,
+   "konu_id": 24,
+   "duygu": "olumlu",
+   "kanit": "kesinlikle akıtma yapmadı"
+  },
+  {
+   "yorum_id": 687,
+   "konu_id": 33,
+   "duygu": "olumlu",
+   "kanit": "mükemmel şimdi bir tane daha alacağım"
+  },
+  {
+   "yorum_id": 688,
+   "konu_id": 31,
+   "duygu": "olumlu",
+   "kanit": "Kargo hızlı"
+  },
+  {
+   "yorum_id": 688,
+   "konu_id": 30,
+   "duygu": "olumlu",
+   "kanit": "saglam geldi"
+  },
+  {
+   "yorum_id": 688,
+   "konu_id": 33,
+   "duygu": "olumlu",
+   "kanit": "bşz çok begendik"
+  },
+  {
+   "yorum_id": 658,
+   "konu_id": 28,
+   "duygu": "olumlu",
+   "kanit": "kaliteli ürün"
+  },
+  {
+   "yorum_id": 658,
+   "konu_id": 27,
+   "duygu": "olumlu",
+   "kanit": "yazı tam istediğim gibi olmuş"
+  },
+  {
+   "yorum_id": 659,
+   "konu_id": 33,
+   "duygu": "olumlu",
+   "kanit": "Çok güzel olmuş aşırı beğendik"
+  },
+  {
+   "yorum_id": 660,
+   "konu_id": 27,
+   "duygu": "olumlu",
+   "kanit": "yazı çok itinalı yazılmış"
+  },
+  {
+   "yorum_id": 661,
+   "konu_id": 24,
+   "duygu": "olumlu",
+   "kanit": "herhangi bir akıtma da olmadığını söyledi"
+  },
+  {
+   "yorum_id": 661,
+   "konu_id": 30,
+   "duygu": "olumlu",
+   "kanit": "özenle geldi"
+  },
+  {
+   "yorum_id": 661,
+   "konu_id": 32,
+   "duygu": "olumlu",
+   "kanit": "Saticiya tesekkur ederim"
+  },
+  {
+   "yorum_id": 662,
+   "konu_id": 28,
+   "duygu": "olumlu",
+   "kanit": "ürün çok güzel ve sağlam"
+  },
+  {
+   "yorum_id": 662,
+   "konu_id": 30,
+   "duygu": "olumlu",
+   "kanit": "sağlam paketlenmiş"
+  },
+  {
+   "yorum_id": 662,
+   "konu_id": 32,
+   "duygu": "olumlu",
+   "kanit": "küçük hediye içinde teşekkür ler"
+  },
+  {
+   "yorum_id": 663,
+   "konu_id": 27,
+   "duygu": "olumlu",
+   "kanit": "isim gerçekten yazılarak geldi"
+  },
+  {
+   "yorum_id": 663,
+   "konu_id": 30,
+   "duygu": "olumlu",
+   "kanit": "paketlemeside güzel"
+  },
+  {
+   "yorum_id": 663,
+   "konu_id": 31,
+   "duygu": "olumlu",
+   "kanit": "çabuk elime ulaştı"
+  },
+  {
+   "yorum_id": 664,
+   "konu_id": 30,
+   "duygu": "olumlu",
+   "kanit": "hediye paketi ve not kartıyla beraber özenle hazırlanmış"
+  },
+  {
+   "yorum_id": 664,
+   "konu_id": 32,
+   "duygu": "olumlu",
+   "kanit": "ilgili satıcıya teşekkürler"
+  },
+  {
+   "yorum_id": 665,
+   "konu_id": 28,
+   "duygu": "olumlu",
+   "kanit": "kaliteli"
+  },
+  {
+   "yorum_id": 665,
+   "konu_id": 27,
+   "duygu": "olumlu",
+   "kanit": "yazı stili mükemmel"
+  },
+  {
+   "yorum_id": 665,
+   "konu_id": 32,
+   "duygu": "olumlu",
+   "kanit": "zarif hediyeniz için sonsuz teşekkürler"
+  },
+  {
+   "yorum_id": 666,
+   "konu_id": 33,
+   "duygu": "olumlu",
+   "kanit": "mükemmel bekledıgımdende ıyı"
+  },
+  {
+   "yorum_id": 667,
+   "konu_id": 31,
+   "duygu": "olumlu",
+   "kanit": "kargoya hızlıca verdiler hemen elime ulaştı"
+  },
+  {
+   "yorum_id": 668,
+   "konu_id": 26,
+   "duygu": "olumlu",
+   "kanit": "görselle birebir aynıydı çok kibar ve şık"
+  },
+  {
+   "yorum_id": 668,
+   "konu_id": 31,
+   "duygu": "olumlu",
+   "kanit": "hızlı teslimattı"
+  },
+  {
+   "yorum_id": 669,
+   "konu_id": 26,
+   "duygu": "olumlu",
+   "kanit": "Çok güzel şık bir ürün"
+  },
+  {
+   "yorum_id": 669,
+   "konu_id": 27,
+   "duygu": "olumlu",
+   "kanit": "yazı tam istediğim gibiydi"
+  },
+  {
+   "yorum_id": 669,
+   "konu_id": 30,
+   "duygu": "olumlu",
+   "kanit": "kargo çok özenliydi kat kat paketlenmişti"
+  },
+  {
+   "yorum_id": 670,
+   "konu_id": 26,
+   "duygu": "olumlu",
+   "kanit": "gerek kulpu gerek üst kapağı işlevi yerini getiriyor"
+  },
+  {
+   "yorum_id": 671,
+   "konu_id": 33,
+   "duygu": "olumlu",
+   "kanit": "çok memnun, severek kullanıyor"
+  },
+  {
+   "yorum_id": 672,
+   "konu_id": 27,
+   "duygu": "olumlu",
+   "kanit": "yazısı cok guzel yazılmış"
+  },
+  {
+   "yorum_id": 672,
+   "konu_id": 30,
+   "duygu": "olumlu",
+   "kanit": "güzel paketlenmıs"
+  },
+  {
+   "yorum_id": 704,
+   "konu_id": 24,
+   "duygu": "olumlu",
+   "kanit": "Hiç akıtmıyor"
+  },
+  {
+   "yorum_id": 704,
+   "konu_id": 26,
+   "duygu": "olumlu",
+   "kanit": "rengi de çok güzel"
+  },
+  {
+   "yorum_id": 705,
+   "konu_id": 24,
+   "duygu": "olumlu",
+   "kanit": "sızdırmıyor"
+  },
+  {
+   "yorum_id": 706,
+   "konu_id": 33,
+   "duygu": "olumlu",
+   "kanit": "Çok iyiii muhteşem"
+  },
+  {
+   "yorum_id": 707,
+   "konu_id": 33,
+   "duygu": "olumlu",
+   "kanit": "Güvenle alabilirsiniz"
+  },
+  {
+   "yorum_id": 708,
+   "konu_id": 33,
+   "duygu": "olumlu",
+   "kanit": "bayıldım çok iyi kesinlikle alınmalı"
+  },
+  {
+   "yorum_id": 709,
+   "konu_id": 26,
+   "duygu": "olumlu",
+   "kanit": "bence çok kullanışlı"
+  },
+  {
+   "yorum_id": 710,
+   "konu_id": 33,
+   "duygu": "olumlu",
+   "kanit": "Çook güzel"
+  },
+  {
+   "yorum_id": 711,
+   "konu_id": 30,
+   "duygu": "olumlu",
+   "kanit": "Patpata sarılı korumalı bir şekilde geldi"
+  },
+  {
+   "yorum_id": 711,
+   "konu_id": 23,
+   "duygu": "olumlu",
+   "kanit": "sıcak ve soğuk tutma özelliği çok güzel"
+  },
+  {
+   "yorum_id": 712,
+   "konu_id": 26,
+   "duygu": "olumlu",
+   "kanit": "Harika rengi var. Çok kullanışlı"
+  },
+  {
+   "yorum_id": 713,
+   "konu_id": 33,
+   "duygu": "olumlu",
+   "kanit": "10 numara bir ürün"
+  },
+  {
+   "yorum_id": 714,
+   "konu_id": 23,
+   "duygu": "olumlu",
+   "kanit": "ısıyı uzun vadeli koruyor"
+  },
+  {
+   "yorum_id": 715,
+   "konu_id": 25,
+   "duygu": "olumlu",
+   "kanit": "orijinal"
+  },
+  {
+   "yorum_id": 715,
+   "konu_id": 26,
+   "duygu": "olumlu",
+   "kanit": "rengi çok tatlı"
+  },
+  {
+   "yorum_id": 716,
+   "konu_id": 26,
+   "duygu": "olumlu",
+   "kanit": "Rengi falan çok hoş"
+  },
+  {
+   "yorum_id": 716,
+   "konu_id": 30,
+   "duygu": "olumlu",
+   "kanit": "paketleme de iyidi"
+  },
+  {
+   "yorum_id": 717,
+   "konu_id": 26,
+   "duygu": "olumlu",
+   "kanit": "çok hoştu"
+  },
+  {
+   "yorum_id": 718,
+   "konu_id": 26,
+   "duygu": "olumlu",
+   "kanit": "Rengi çok güzelll"
+  },
+  {
+   "yorum_id": 718,
+   "konu_id": 23,
+   "duygu": "olumlu",
+   "kanit": "Sıcak soğuk ikisini de uzun süre tutuyor"
+  },
+  {
+   "yorum_id": 689,
+   "konu_id": 28,
+   "duygu": "olumsuz",
+   "kanit": "Her yeri hasar içinde, tutma yeri yamuk ve çizik"
+  },
+  {
+   "yorum_id": 689,
+   "konu_id": 30,
+   "duygu": "olumsuz",
+   "kanit": "Kargolama çok kötü, poşete bile konmadan paketlenmiş"
+  },
+  {
+   "yorum_id": 690,
+   "konu_id": 31,
+   "duygu": "olumlu",
+   "kanit": "Kargolama iyiydi"
+  },
+  {
+   "yorum_id": 690,
+   "konu_id": 32,
+   "duygu": "olumlu",
+   "kanit": "Satıcının isim yazılı kalem hediyesi güzel"
+  },
+  {
+   "yorum_id": 690,
+   "konu_id": 28,
+   "duygu": "olumsuz",
+   "kanit": "Üründe üretim hatası vardı, pipetinden su değil hava geliyor"
+  },
+  {
+   "yorum_id": 691,
+   "konu_id": 25,
+   "duygu": "olumsuz",
+   "kanit": "Ürün kesinlikle sahte, karekod sahte siteye yönlendiriyor"
+  },
+  {
+   "yorum_id": 691,
+   "konu_id": 28,
+   "duygu": "olumsuz",
+   "kanit": "Üzerinde yazım yanlışları var"
+  },
+  {
+   "yorum_id": 692,
+   "konu_id": 26,
+   "duygu": "olumlu",
+   "kanit": "Güzel, kullanışlı ve sağlam bir ürün"
+  },
+  {
+   "yorum_id": 692,
+   "konu_id": 30,
+   "duygu": "olumsuz",
+   "kanit": "Kendi kutusu yerine pıt pıtlı ve kağıda sarılı geldi"
+  },
+  {
+   "yorum_id": 693,
+   "konu_id": 25,
+   "duygu": "olumsuz",
+   "kanit": "Ürün sahte, görsellerle alakası yok"
+  },
+  {
+   "yorum_id": 694,
+   "konu_id": 25,
+   "duygu": "olumlu",
+   "kanit": "Ürün orijinal, kaydını yaptırdım"
+  },
+  {
+   "yorum_id": 694,
+   "konu_id": 31,
+   "duygu": "olumlu",
+   "kanit": "Sorunsuz elime ulaştı"
+  },
+  {
+   "yorum_id": 694,
+   "konu_id": 29,
+   "duygu": "olumlu",
+   "kanit": "Bu fiyata alınabilecek en iyi fiyat performans ürünü"
+  },
+  {
+   "yorum_id": 695,
+   "konu_id": 25,
+   "duygu": "olumlu",
+   "kanit": "Ürün orijinal, kutupayısını arayıp teyit ettim"
+  },
+  {
+   "yorum_id": 695,
+   "konu_id": 30,
+   "duygu": "olumlu",
+   "kanit": "Çok güzel kargolamış"
+  },
+  {
+   "yorum_id": 695,
+   "konu_id": 28,
+   "duygu": "olumsuz",
+   "kanit": "Alt kısımda önceden meydana gelmiş ufak bir çizik var"
+  },
+  {
+   "yorum_id": 695,
+   "konu_id": 24,
+   "duygu": "olumlu",
+   "kanit": "Hiç akıtma sızdırma sorunu yaşamadım"
+  },
+  {
+   "yorum_id": 695,
+   "konu_id": 23,
+   "duygu": "olumlu",
+   "kanit": "Min 8-10 saat soğuk tutuyor"
+  },
+  {
+   "yorum_id": 696,
+   "konu_id": 28,
+   "duygu": "olumsuz",
+   "kanit": "Kapağı oturmuyor, kusurlu çıktı"
+  },
+  {
+   "yorum_id": 697,
+   "konu_id": 25,
+   "duygu": "olumlu",
+   "kanit": "Orjinal"
+  },
+  {
+   "yorum_id": 697,
+   "konu_id": 30,
+   "duygu": "olumsuz",
+   "kanit": "Kendi kutusu olmadığı gibi kargo paketlemesi yırtık geldi"
+  },
+  {
+   "yorum_id": 698,
+   "konu_id": 25,
+   "duygu": "olumsuz",
+   "kanit": "Dışarıdan orijinal gibi ama kapağını açınca karşılaştığım manzara bu"
+  },
+  {
+   "yorum_id": 699,
+   "konu_id": 30,
+   "duygu": "olumlu",
+   "kanit": "Ürün sağlam kutusunda geldi"
+  },
+  {
+   "yorum_id": 699,
+   "konu_id": 25,
+   "duygu": "olumlu",
+   "kanit": "Barkod okutup garantisini onaylattım, orijinal"
+  },
+  {
+   "yorum_id": 699,
+   "konu_id": 29,
+   "duygu": "olumlu",
+   "kanit": "Bu fiyat başka bir yerde yok"
+  },
+  {
+   "yorum_id": 700,
+   "konu_id": 25,
+   "duygu": "olumlu",
+   "kanit": "Hatasız orjinal, hemen garanti kaydını yaptırdım"
+  },
+  {
+   "yorum_id": 700,
+   "konu_id": 30,
+   "duygu": "olumlu",
+   "kanit": "5 kat balonlu naylon üzerine karton kutu, mermi atsala işlemez"
+  },
+  {
+   "yorum_id": 701,
+   "konu_id": 25,
+   "duygu": "olumsuz",
+   "kanit": "Ürün orijinal değil, karekodlar haritalara yönlendiriyor"
+  },
+  {
+   "yorum_id": 701,
+   "konu_id": 28,
+   "duygu": "olumsuz",
+   "kanit": "Pipetin kesiminden ve üst kulp köşelerindeki kusurlardan belli"
+  },
+  {
+   "yorum_id": 702,
+   "konu_id": 28,
+   "duygu": "olumlu",
+   "kanit": "Ürün ağır kaliteli"
+  },
+  {
+   "yorum_id": 702,
+   "konu_id": 25,
+   "duygu": "olumlu",
+   "kanit": "Sorgulamasını yaptım orijinal stanley"
+  },
+  {
+   "yorum_id": 702,
+   "konu_id": 23,
+   "duygu": "olumlu",
+   "kanit": "Ertesi gün saat 10'da bile normal seviye soğuklukta idi"
+  },
+  {
+   "yorum_id": 702,
+   "konu_id": 32,
+   "duygu": "olumlu",
+   "kanit": "Orijinal ürün gönderdi"
+  },
+  {
+   "yorum_id": 702,
+   "konu_id": 30,
+   "duygu": "olumlu",
+   "kanit": "Korunaklı kutusunda idi"
+  },
+  {
+   "yorum_id": 703,
+   "konu_id": 30,
+   "duygu": "olumsuz",
+   "kanit": "Kutunun içinde kağıda sarılı geldi, darbe almaya müsaitti"
+  },
+  {
+   "yorum_id": 703,
+   "konu_id": 28,
+   "duygu": "olumsuz",
+   "kanit": "Kargo sürecinde oluşmadığını düşündüğüm birkaç çizik yeri var"
+  },
+  {
+   "yorum_id": 703,
+   "konu_id": 25,
+   "duygu": "olumlu",
+   "kanit": "Garantisini yaptırabildiğim için sahte olduğunu düşünmüyorum"
+  },
+  {
+   "yorum_id": 764,
+   "konu_id": 33,
+   "duygu": "olumlu",
+   "kanit": "Ürün çok güzel"
+  },
+  {
+   "yorum_id": 765,
+   "konu_id": 26,
+   "duygu": "olumlu",
+   "kanit": "Çok kullanışlı"
+  },
+  {
+   "yorum_id": 766,
+   "konu_id": 33,
+   "duygu": "olumlu",
+   "kanit": "Çok iyi alınır"
+  },
+  {
+   "yorum_id": 767,
+   "konu_id": 26,
+   "duygu": "olumlu",
+   "kanit": "Çok güzel duruyo"
+  },
+  {
+   "yorum_id": 768,
+   "konu_id": 28,
+   "duygu": "olumlu",
+   "kanit": "Marka zaten çok kaliteli"
+  },
+  {
+   "yorum_id": 768,
+   "konu_id": 32,
+   "duygu": "olumlu",
+   "kanit": "Satıcı da bir o kadar kaliteli bir esnaf"
+  },
+  {
+   "yorum_id": 769,
+   "konu_id": 32,
+   "duygu": "olumlu",
+   "kanit": "Başarılı kapak değişimi yapıldı"
+  },
+  {
+   "yorum_id": 770,
+   "konu_id": 24,
+   "duygu": "olumsuz",
+   "kanit": "Çeşme suyu koyup çevirdiğimde çok rahat akıntı yaptı"
+  },
+  {
+   "yorum_id": 770,
+   "konu_id": 23,
+   "duygu": "olumsuz",
+   "kanit": "Sıcak su ile denedim resmen basınçtan fışkırıyor"
+  },
+  {
+   "yorum_id": 771,
+   "konu_id": 33,
+   "duygu": "olumlu",
+   "kanit": "Uzun zamandır kullanıyorum çok memnunum"
+  },
+  {
+   "yorum_id": 772,
+   "konu_id": 25,
+   "duygu": "olumlu",
+   "kanit": "Orijinal ürün"
+  },
+  {
+   "yorum_id": 773,
+   "konu_id": 26,
+   "duygu": "olumlu",
+   "kanit": "Seyahatlerimin vazgeçilmezi ideal boyut"
+  },
+  {
+   "yorum_id": 774,
+   "konu_id": 28,
+   "duygu": "olumlu",
+   "kanit": "Stanley kalitesi"
+  },
+  {
+   "yorum_id": 775,
+   "konu_id": 23,
+   "duygu": "olumlu",
+   "kanit": "En az 8 saat içeceği doldurduğum gibi koruyor"
+  },
+  {
+   "yorum_id": 776,
+   "konu_id": 33,
+   "duygu": "olumlu",
+   "kanit": "Memnun kaldım tavsiye ederim"
+  },
+  {
+   "yorum_id": 777,
+   "konu_id": 33,
+   "duygu": "olumlu",
+   "kanit": "Ürün çok iyi"
+  },
+  {
+   "yorum_id": 778,
+   "konu_id": 30,
+   "duygu": "olumlu",
+   "kanit": "Paketleme muhteşemdi"
+  },
+  {
+   "yorum_id": 778,
+   "konu_id": 25,
+   "duygu": "olumlu",
+   "kanit": "Ürün orijinal"
+  },
+  {
+   "yorum_id": 734,
+   "konu_id": 23,
+   "duygu": "olumlu",
+   "kanit": "suyun soğukluğunu koruyor"
+  },
+  {
+   "yorum_id": 734,
+   "konu_id": 26,
+   "duygu": "olumlu",
+   "kanit": "gerçekten güzel ve rahat"
+  },
+  {
+   "yorum_id": 734,
+   "konu_id": 33,
+   "duygu": "olumlu",
+   "kanit": "Sahip olduğum en iyi şişe"
+  },
+  {
+   "yorum_id": 735,
+   "konu_id": 28,
+   "duygu": "olumlu",
+   "kanit": "kaliteli"
+  },
+  {
+   "yorum_id": 735,
+   "konu_id": 31,
+   "duygu": "olumlu",
+   "kanit": "Çok hızlı teslimat"
+  },
+  {
+   "yorum_id": 735,
+   "konu_id": 23,
+   "duygu": "olumlu",
+   "kanit": "Isıyı ve soğukluğu fena tutmuyor"
+  },
+  {
+   "yorum_id": 735,
+   "konu_id": 29,
+   "duygu": "olumlu",
+   "kanit": "fiyatı için süper"
+  },
+  {
+   "yorum_id": 735,
+   "konu_id": 26,
+   "duygu": "olumlu",
+   "kanit": "Kolaylık için pipet var, modern tasarım"
+  },
+  {
+   "yorum_id": 736,
+   "konu_id": 23,
+   "duygu": "olumlu",
+   "kanit": "soğuk sıcak tutma özellikleri gerçekten çok çok iyi"
+  },
+  {
+   "yorum_id": 736,
+   "konu_id": 28,
+   "duygu": "olumlu",
+   "kanit": "Malzeme kalitesi mükemmel ve dayanıklı"
+  },
+  {
+   "yorum_id": 736,
+   "konu_id": 33,
+   "duygu": "olumlu",
+   "kanit": "üçüncü kez sipariş edişim, tavsiye ederim"
+  },
+  {
+   "yorum_id": 737,
+   "konu_id": 23,
+   "duygu": "olumlu",
+   "kanit": "buzlar 7 saat sonra hâlâ erimemişti"
+  },
+  {
+   "yorum_id": 737,
+   "konu_id": 26,
+   "duygu": "olumlu",
+   "kanit": "kulpu biraz abartılı ama oldukça işlevsel"
+  },
+  {
+   "yorum_id": 737,
+   "konu_id": 24,
+   "duygu": "olumlu",
+   "kanit": "kazara sızıntıları önlemek için bir kilidi var"
+  },
+  {
+   "yorum_id": 738,
+   "konu_id": 23,
+   "duygu": "olumlu",
+   "kanit": "gördüğüm en iyi soğuk tutma performansı"
+  },
+  {
+   "yorum_id": 738,
+   "konu_id": 26,
+   "duygu": "olumlu",
+   "kanit": "çanta gibi olması çok rahat, her yere gidiyorum"
+  },
+  {
+   "yorum_id": 739,
+   "konu_id": 23,
+   "duygu": "olumlu",
+   "kanit": "soğuk ve sıcak tutan güçlü ve harika"
+  },
+  {
+   "yorum_id": 739,
+   "konu_id": 31,
+   "duygu": "olumlu",
+   "kanit": "hızlı kargo, bir buçuk haftada geldi"
+  },
+  {
+   "yorum_id": 739,
+   "konu_id": 33,
+   "duygu": "olumlu",
+   "kanit": "Mükemmel, çok fazla renk sipariş ettim"
+  },
+  {
+   "yorum_id": 740,
+   "konu_id": 23,
+   "duygu": "olumlu",
+   "kanit": "12 saate kadar ısıyı koruyor"
+  },
+  {
+   "yorum_id": 740,
+   "konu_id": 33,
+   "duygu": "olumlu",
+   "kanit": "Çok havalı termos, ikinci kez alıyorum"
+  },
+  {
+   "yorum_id": 741,
+   "konu_id": 28,
+   "duygu": "olumlu",
+   "kanit": "Sağlam hissediliyor"
+  },
+  {
+   "yorum_id": 741,
+   "konu_id": 24,
+   "duygu": "olumlu",
+   "kanit": "iyi kapanıyor ve sızdırmıyor"
+  },
+  {
+   "yorum_id": 741,
+   "konu_id": 33,
+   "duygu": "olumlu",
+   "kanit": "Heel tevreden met de drinkfles"
+  },
+  {
+   "yorum_id": 742,
+   "konu_id": 23,
+   "duygu": "olumlu",
+   "kanit": "en az 8 saat boyunca soğuk kaldığını doğruladım"
+  },
+  {
+   "yorum_id": 743,
+   "konu_id": 26,
+   "duygu": "olumlu",
+   "kanit": "İçmesi çok kolay, silikon ağızlığı dayanıklı"
+  },
+  {
+   "yorum_id": 743,
+   "konu_id": 23,
+   "duygu": "olumlu",
+   "kanit": "Buzlar sabaha kadar erimedi, sıcaklığı çok iyi koruyor"
+  },
+  {
+   "yorum_id": 743,
+   "konu_id": 33,
+   "duygu": "olumlu",
+   "kanit": "İlk defa yorum yapmama neden oldu, çok değerli"
+  },
+  {
+   "yorum_id": 744,
+   "konu_id": 28,
+   "duygu": "olumlu",
+   "kanit": "İyi yapılmış, sandığımdan daha hafif"
+  },
+  {
+   "yorum_id": 744,
+   "konu_id": 26,
+   "duygu": "olumsuz",
+   "kanit": "Kırmızı renk kesinlikle garip bir pembe, bisiklet için çok büyük"
+  },
+  {
+   "yorum_id": 745,
+   "konu_id": 26,
+   "duygu": "olumlu",
+   "kanit": "Harika görünüyor"
+  },
+  {
+   "yorum_id": 745,
+   "konu_id": 24,
+   "duygu": "olumlu",
+   "kanit": "sızıntı veya başka bir şey yok"
+  },
+  {
+   "yorum_id": 745,
+   "konu_id": 33,
+   "duygu": "olumlu",
+   "kanit": "kesinlikle tavsiye ederim"
+  },
+  {
+   "yorum_id": 746,
+   "konu_id": 26,
+   "duygu": "olumlu",
+   "kanit": "Kapağın kullanımı kolay, askısı ayarlanabilir"
+  },
+  {
+   "yorum_id": 746,
+   "konu_id": 30,
+   "duygu": "olumlu",
+   "kanit": "baloncuklu ambalajla paketlemiş, nakliyede sorun yok"
+  },
+  {
+   "yorum_id": 746,
+   "konu_id": 31,
+   "duygu": "olumlu",
+   "kanit": "kargo 6 günde geldi, hızlı"
+  },
+  {
+   "yorum_id": 747,
+   "konu_id": 23,
+   "duygu": "olumlu",
+   "kanit": "saatlerce soğuk ve ayrıca sıcak tutuyor"
+  },
+  {
+   "yorum_id": 747,
+   "konu_id": 33,
+   "duygu": "olumlu",
+   "kanit": "Mükemmel, 2. kez sipariş ediyorum"
+  },
+  {
+   "yorum_id": 748,
+   "konu_id": 23,
+   "duygu": "olumlu",
+   "kanit": "soğuk ve sıcak tutmada çok iyiler"
+  },
+  {
+   "yorum_id": 748,
+   "konu_id": 33,
+   "duygu": "olumlu",
+   "kanit": "Çok memnunum sandığımdan da iyi"
+  },
+  {
+   "yorum_id": 643,
+   "konu_id": 26,
+   "duygu": "olumlu",
+   "kanit": "Fotoğraflardaki gibi çok güzel"
+  },
+  {
+   "yorum_id": 643,
+   "konu_id": 30,
+   "duygu": "olumlu",
+   "kanit": "paketleme süper"
+  },
+  {
+   "yorum_id": 643,
+   "konu_id": 31,
+   "duygu": "olumlu",
+   "kanit": "hemen elime ulaştı"
+  },
+  {
+   "yorum_id": 643,
+   "konu_id": 32,
+   "duygu": "olumlu",
+   "kanit": "kargocu arkadaş çok ilgili ve nazikti"
+  },
+  {
+   "yorum_id": 644,
+   "konu_id": 33,
+   "duygu": "olumlu",
+   "kanit": "mükemmel bir ürün kesinlikle tavsiye ederim"
+  },
+  {
+   "yorum_id": 645,
+   "konu_id": 23,
+   "duygu": "olumlu",
+   "kanit": "akşam 7 de koydum 12 de baktım hala sıcacıktı"
+  },
+  {
+   "yorum_id": 645,
+   "konu_id": 29,
+   "duygu": "olumlu",
+   "kanit": "fiyat performans ürünü"
+  },
+  {
+   "yorum_id": 645,
+   "konu_id": 30,
+   "duygu": "olumlu",
+   "kanit": "kargolaması da güzeldi"
+  },
+  {
+   "yorum_id": 645,
+   "konu_id": 33,
+   "duygu": "olumlu",
+   "kanit": "çok memnunum"
+  },
+  {
+   "yorum_id": 646,
+   "konu_id": 28,
+   "duygu": "olumlu",
+   "kanit": "ürün sorunsuz elime ulaştı"
+  },
+  {
+   "yorum_id": 646,
+   "konu_id": 29,
+   "duygu": "olumlu",
+   "kanit": "fiyatıda cok iyi"
+  },
+  {
+   "yorum_id": 646,
+   "konu_id": 32,
+   "duygu": "olumlu",
+   "kanit": "satıcıya teşekkürler"
+  },
+  {
+   "yorum_id": 647,
+   "konu_id": 26,
+   "duygu": "olumlu",
+   "kanit": "tamda istediğim gibi geldi"
+  },
+  {
+   "yorum_id": 647,
+   "konu_id": 30,
+   "duygu": "olumlu",
+   "kanit": "kargolama gayet güzeldi"
+  },
+  {
+   "yorum_id": 648,
+   "konu_id": 31,
+   "duygu": "olumlu",
+   "kanit": "Kargo hızlı"
+  },
+  {
+   "yorum_id": 648,
+   "konu_id": 23,
+   "duygu": "olumlu",
+   "kanit": "8 saate kadar sıcak tutuyor"
+  },
+  {
+   "yorum_id": 648,
+   "konu_id": 33,
+   "duygu": "olumlu",
+   "kanit": "Harika çok beğendim"
+  },
+  {
+   "yorum_id": 649,
+   "konu_id": 28,
+   "duygu": "olumlu",
+   "kanit": "Ürün kalite"
+  },
+  {
+   "yorum_id": 649,
+   "konu_id": 31,
+   "duygu": "olumlu",
+   "kanit": "hızlı teslimat oldu"
+  },
+  {
+   "yorum_id": 649,
+   "konu_id": 30,
+   "duygu": "olumlu",
+   "kanit": "kargo koşulları sağlam ve iyiydi"
+  },
+  {
+   "yorum_id": 650,
+   "konu_id": 26,
+   "duygu": "olumlu",
+   "kanit": "Ürün çok güzel"
+  },
+  {
+   "yorum_id": 650,
+   "konu_id": 32,
+   "duygu": "olumlu",
+   "kanit": "satıcının ilgiside çok güzel"
+  },
+  {
+   "yorum_id": 651,
+   "konu_id": 23,
+   "duygu": "olumlu",
+   "kanit": "akşam kaynar su koydum sabah su hala sıcak"
+  },
+  {
+   "yorum_id": 652,
+   "konu_id": 23,
+   "duygu": "olumlu",
+   "kanit": "sabah koyuyorum çayımı öğlen içiyorum sıcak sıcak"
+  },
+  {
+   "yorum_id": 652,
+   "konu_id": 33,
+   "duygu": "olumlu",
+   "kanit": "çok güzel ürün"
+  },
+  {
+   "yorum_id": 653,
+   "konu_id": 31,
+   "duygu": "olumlu",
+   "kanit": "beklediğimden de hızlı geldi"
+  },
+  {
+   "yorum_id": 653,
+   "konu_id": 33,
+   "duygu": "olumlu",
+   "kanit": "Yılbaşı hediyesi olarak aldım bayıldımmmmm"
+  },
+  {
+   "yorum_id": 654,
+   "konu_id": 28,
+   "duygu": "olumlu",
+   "kanit": "cok kaliteli"
+  },
+  {
+   "yorum_id": 654,
+   "konu_id": 31,
+   "duygu": "olumlu",
+   "kanit": "hızlı teslimat"
+  },
+  {
+   "yorum_id": 654,
+   "konu_id": 32,
+   "duygu": "olumlu",
+   "kanit": "hediye icinde cok tesekkurlerr"
+  },
+  {
+   "yorum_id": 655,
+   "konu_id": 23,
+   "duygu": "olumlu",
+   "kanit": "6 saat denedim su hala sıcacıktı"
+  },
+  {
+   "yorum_id": 655,
+   "konu_id": 29,
+   "duygu": "olumlu",
+   "kanit": "uygun olduğu için aldım harika bir termos"
+  },
+  {
+   "yorum_id": 656,
+   "konu_id": 26,
+   "duygu": "olumlu",
+   "kanit": "temiz ve sağlam istediğim renk"
+  },
+  {
+   "yorum_id": 657,
+   "konu_id": 31,
+   "duygu": "olumlu",
+   "kanit": "hızlı bir şekilde elime ulaştı"
+  },
+  {
+   "yorum_id": 657,
+   "konu_id": 26,
+   "duygu": "olumlu",
+   "kanit": "gayet kullanışlı"
+  },
+  {
+   "yorum_id": 749,
+   "konu_id": 29,
+   "duygu": "olumlu",
+   "kanit": "Tam bir fiyat performans ürünü bu fiyata çok güzel"
+  },
+  {
+   "yorum_id": 750,
+   "konu_id": 23,
+   "duygu": "olumlu",
+   "kanit": "Sonuç meşhur marka ile neredeyse aynı ısıda çıktı"
+  },
+  {
+   "yorum_id": 750,
+   "konu_id": 24,
+   "duygu": "olumsuz",
+   "kanit": "Basınç ile kapağı yerinden fırlattı ve sıcak kahve döküldü"
+  },
+  {
+   "yorum_id": 751,
+   "konu_id": 28,
+   "duygu": "olumlu",
+   "kanit": "Makinede yıkarken soyuldu elde yıkamak lazım"
+  },
+  {
+   "yorum_id": 751,
+   "konu_id": 33,
+   "duygu": "olumlu",
+   "kanit": "Mükemmel bi termos, severek kullanıyorum"
+  },
+  {
+   "yorum_id": 752,
+   "konu_id": 29,
+   "duygu": "olumlu",
+   "kanit": "Fiyat performans ürünü"
+  },
+  {
+   "yorum_id": 752,
+   "konu_id": 24,
+   "duygu": "olumsuz",
+   "kanit": "Bir kaç ay sonra kapak kısmından su sızdırmaya başladı"
+  },
+  {
+   "yorum_id": 753,
+   "konu_id": 33,
+   "duygu": "olumlu",
+   "kanit": "Günlük kullanım için yeterli"
+  },
+  {
+   "yorum_id": 754,
+   "konu_id": 29,
+   "duygu": "olumlu",
+   "kanit": "Tam fiyat performans ürünü aldığı paranın hakkını veriyor"
+  },
+  {
+   "yorum_id": 755,
+   "konu_id": 24,
+   "duygu": "olumlu",
+   "kanit": "Gayet güzel sıkınca damlatmafı"
+  },
+  {
+   "yorum_id": 756,
+   "konu_id": 29,
+   "duygu": "olumlu",
+   "kanit": "Ürün fiyat olarak uygun"
+  },
+  {
+   "yorum_id": 756,
+   "konu_id": 23,
+   "duygu": "olumsuz",
+   "kanit": "7 saat sıcak tutma özelliği yok, yaklaşık 1 saat sıcak kalıyor"
+  },
+  {
+   "yorum_id": 757,
+   "konu_id": 26,
+   "duygu": "olumlu",
+   "kanit": "Hem çok şık"
+  },
+  {
+   "yorum_id": 757,
+   "konu_id": 23,
+   "duygu": "olumlu",
+   "kanit": "Sıcağı muhafaza ediyor"
+  },
+  {
+   "yorum_id": 757,
+   "konu_id": 24,
+   "duygu": "olumlu",
+   "kanit": "Sızıntı yapıp yapmadığını kontrol ettim"
+  },
+  {
+   "yorum_id": 758,
+   "konu_id": 23,
+   "duygu": "olumlu",
+   "kanit": "Soğuk kullanım yapıyorum gayet başarılı, uzun süreli soğuk kalması"
+  },
+  {
+   "yorum_id": 758,
+   "konu_id": 28,
+   "duygu": "olumsuz",
+   "kanit": "Değişik adeta deodorant kokusuna benzer bir koku alıyorum"
+  },
+  {
+   "yorum_id": 758,
+   "konu_id": 26,
+   "duygu": "olumlu",
+   "kanit": "Taşıma kolaylığı estetik görünüşü"
+  },
+  {
+   "yorum_id": 759,
+   "konu_id": 23,
+   "duygu": "olumsuz",
+   "kanit": "Sıcak ürünler için uygun değil akış çok fazla oluyor"
+  },
+  {
+   "yorum_id": 759,
+   "konu_id": 23,
+   "duygu": "olumlu",
+   "kanit": "Soğuk için tavsiye ederim"
+  },
+  {
+   "yorum_id": 760,
+   "konu_id": 29,
+   "duygu": "olumlu",
+   "kanit": "Ürün fiyat performans"
+  },
+  {
+   "yorum_id": 760,
+   "konu_id": 30,
+   "duygu": "olumsuz",
+   "kanit": "Kargoyu açınca kendi kutusu kir toz içindeydi"
+  },
+  {
+   "yorum_id": 761,
+   "konu_id": 29,
+   "duygu": "olumlu",
+   "kanit": "Fiyat performans ürünü"
+  },
+  {
+   "yorum_id": 761,
+   "konu_id": 23,
+   "duygu": "olumlu",
+   "kanit": "Yeteri kadar soğuk ve sıcak tutuyor, dışarıya ısı transferi yok"
+  },
+  {
+   "yorum_id": 761,
+   "konu_id": 24,
+   "duygu": "olumlu",
+   "kanit": "Sızdırma yok"
+  },
+  {
+   "yorum_id": 762,
+   "konu_id": 28,
+   "duygu": "olumsuz",
+   "kanit": "Plastik kokuyor biraz"
+  },
+  {
+   "yorum_id": 763,
+   "konu_id": 26,
+   "duygu": "nötr",
+   "kanit": "Ben çay kahve için aldım ama su için daha uygun"
+  }
+ ]
+}

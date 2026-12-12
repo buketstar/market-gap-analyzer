@@ -1,0 +1,16 @@
+playwright
+beautifulsoup4
+pandas
+sqlalchemy
+langchain
+langchain-google-genai
+streamlit
+python-dotenv
+playwright-stealth
+# PostgreSQL (2026-11-23) ve projede kullanılan ama listede olmayan bağımlılıklar
+psycopg[binary]
+google-genai
+curl_cffi
+pydantic
+plotly==5.24.1
+flask==3.0.3
