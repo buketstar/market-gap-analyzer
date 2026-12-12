@@ -169,3 +169,12 @@ tarih: 2026-11-25
 - **Filtre çubuğu**: açılır listeler (seçenek yanında yorum sayısı), "Filtreleri temizle", filtreli yorum sayısı. Filtre adreste: `#/sirket/<k>/<sekme>?seg=premium&pl=Trendyol` → sekme değişince korunur, yenilenince/paylaşınca aynı görünüm.
 - **Grafiğe tıklama**: sunucu tıklanabilir öğelere `customdata` "seg:…/pl:…/marka:…" koyar — segment halkası dilimi, marka ağaç haritası kutusu, konumlandırma kabarcığı (marka), segment ısı haritası sütunu, satıcı %100 yığılmış satırı (platform/segment). Aynı öğeye tekrar tıklamak filtreyi kaldırır.
 - Yeni uç: `/api/sirket/filtreler`. Test: termos (liste, sekme geçişi, temizle, halka tıklama, az veri uyarısı) + 5 pazar × 4 sekme `?seg=ekonomik`, JS hatası yok.
+
+## 2026-12-12 — Kayıt noktası + premium "Genel bakış" (1. adım)
+- **Kayıt noktası**: proje yerel git deposu yapıldı (`.gitignore`: .env, venv, tarayıcı profilleri, iş günlükleri). Etiket `tasarim-oncesi` = tasarım değişikliklerinden önceki çalışan sürüm. Geri dönmek için: `git checkout tasarim-oncesi -- web/` (veritabanı PostgreSQL'de, tasarım onu etkilemiyor).
+- Kullanıcı bir tasarım promptu verdi (Linear/Stripe tarzı, koyu tema öncelikli, tek vurgu rengi, sidebar + üst bar, KPI + sıralı fırsat listesi + pazar haritası + analist notu). Önce yalnızca Overview uygulandı.
+- Bilinçli sapmalar: Next.js/Tailwind yerine mevcut Python + 3 dosyalı HTML/CSS/JS (kullanıcının önceki şartı); **sahte veri yok** (prompt mock data diyordu) — tümü gerçek analizden; tarihsel seri olmadığı için KPI'da zaman çizgisi/değişim yüzdesi yok (mini çubuklar pazarlara göre dağılım); "marj potansiyeli" verisi olmadığı için KPI olarak yok; analist notu LLM değil kurallı (her cümle kanıt linkli).
+- Uygulama: `#/sirket` artık Genel bakış (tam ekran uygulama kabuğu: daraltılabilir kenar çubuğu, üst bar: Ctrl+K arama → hazırsa rapor, değilse "Analizi başlat", platform süzgeci, son tarama, Yeni analiz, TR/EN, koyu/açık tema). Eski arama sayfası `#/yeni`. Pazar raporu sayfaları şimdilik eski tasarımda.
+- Belirteçler `.uyg` kapsamında (style.css sonu): zemin #0B0D10 / yüzey #12151A / yükseltilmiş #1A1E24, çizgi rgba(255,255,255,.07), vurgu zümrüt #2FBF8F (açık temada #13805F, AA), kötü #E5534B; Inter + tablo rakamları, başlıklar Instrument Serif; yazı ölçeği 12/14/16/20/28/40; 8 px ızgara; köşe 8/12 px; gölge yok, ince çizgi.
+- "Güçlü fırsat" kuralı (rozet + KPI aynı): ≥%30 memnuniyetsizlik, ≥5 şikâyet, rakiplerin ≥1/3'ünde.
+- API `/api/genel?pl=&tema=` (60 sn önbellek). Test: koyu, açık, 390 px (taşma yok), JS hatası yok.

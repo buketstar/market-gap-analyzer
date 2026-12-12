@@ -734,6 +734,143 @@ def api_karsilastirma():
         T("Düşük puanlarda satıcı payı", "Seller share in low ratings"), bicim="{:.0%}", etiketli=len(pay))) if pay else None})
 
 
+# ---------------------------------------------------------------- Genel bakış (şirket ana sayfası), 2026-12-12
+import time as _zaman
+_GENEL_ONBELLEK = {}
+
+
+def guclu_firsat(x):
+    """Genel bakıştaki "Güçlü fırsat" kuralı (rozet ve KPI aynı): bahsedenlerin en az %30'u memnun değil, en az 5 şikâyet
+    ve sorun incelenen rakiplerin en az üçte birinde görülüyor."""
+    return x["olumsuzluk"] >= .3 and x["olumsuz"] >= 5 and x["etkilenen"] * 3 >= x["rakip"]
+
+
+def _genel_hesapla(pl):
+    F = veri.filtre_yap(pl=pl) if pl else None
+    pazarlar, firsatlar = [], []
+    for kat in veri.kategoriler():
+        k = kat["ad"]
+        f = veri.firsat(k, F)
+        if not f:
+            continue
+        s, r = veri.satici(k, F), veri.pazar_raporu(k, F)
+        ilk = [x for x in f["genel"] if x["olumsuz"]]
+        yildiz = (r or {}).get("yildiz") or [0] * 5
+        duygu = (r or {}).get("duygu") or {}
+        pazarlar.append({"ad": k, "goster": V(k), "son_tarama": kat["son_tarama"], "yorum": f["yorum"], "urun": f["rakip"],
+                         "talep": r and r["toplam_talep"], "marka": r and r["marka_sayisi"], "lider": r and r["lider"],
+                         "lider_payi": r and r["lider_payi"], "kanal": s and s["dusuk_satici_payi"],
+                         "memnun": (yildiz[3] + yildiz[4]) / sum(yildiz) if sum(yildiz) else None, "yildiz_n": sum(yildiz),
+                         "guclu": sum(1 for x in ilk if guclu_firsat(x)),
+                         "ilk": ilk[0] if ilk else None})
+        for x in ilk[:2]:
+            d = duygu.get(x["konu"], {})
+            firsatlar.append({"pazar": k, "pazar_goster": V(k), "konu": V(x["konu"]), "skor": x["skor"],
+                              "endeks": x["endeks"], "olumsuzluk": x["olumsuzluk"], "etkilenen": x["etkilenen"],
+                              "rakip": x["rakip"], "olumsuz": x["olumsuz"], "bahseden": x["bahseden"],
+                              "memnun_say": d.get("olumlu", 0), "memnun_degil_say": d.get("olumsuz", 0),
+                              "guclu": guclu_firsat(x)})
+    return pazarlar, firsatlar
+
+
+@app.get("/api/genel")
+def api_genel():
+    """Şirket ana sayfası (Genel bakış): tüm analiz edilmiş pazarların özeti. ?pl= platform süzgeci, ?tema=acik."""
+    pl = " ".join((request.args.get("pl") or "").split())[:40] or None
+    koyu = request.args.get("tema") != "acik"
+    anahtar = (pl, ingilizce_mi())
+    if anahtar not in _GENEL_ONBELLEK or _zaman.time() - _GENEL_ONBELLEK[anahtar][0] > 60:
+        _GENEL_ONBELLEK[anahtar] = (_zaman.time(), _genel_hesapla(pl))
+    pazarlar, firsatlar = _GENEL_ONBELLEK[anahtar][1]
+    if not pazarlar:
+        return cevap({"var": False, "isler": veri.aktif_isler()})
+    firsatlar = sorted(firsatlar, key=lambda x: -x["skor"])[:8]
+    toplam_yorum = sum(p["yorum"] for p in pazarlar)
+    yildiz_n = sum(p["yildiz_n"] for p in pazarlar)
+    memnun = sum((p["memnun"] or 0) * p["yildiz_n"] for p in pazarlar) / yildiz_n if yildiz_n else None
+    ust = [p for p in pazarlar if p["ilk"]]
+    ort_olumsuz = sum(p["ilk"]["olumsuzluk"] for p in ust) / len(ust) if ust else None
+    mini = lambda alan: [{"ad": p["goster"], "deger": p[alan] or 0} for p in pazarlar]  # noqa: E731
+    kpi = [
+        {"anahtar": "firsat", "baslik": T("Güçlü fırsat", "Strong opportunities"), "deger": sum(p["guclu"] for p in pazarlar),
+         "bicim": "sayi", "alt": T(f"{len(pazarlar)} pazarda · ≥%30 memnuniyetsizlik, ≥5 şikâyet",
+                                    f"across {len(pazarlar)} markets · ≥30% dissatisfied, ≥5 complaints"),
+         "mini": mini("guclu")},
+        {"anahtar": "olumsuz", "baslik": T("En büyük fırsatlarda memnuniyetsizlik", "Dissatisfaction in top opportunities"),
+         "deger": round(100 * ort_olumsuz) if ort_olumsuz is not None else None, "bicim": "yuzde",
+         "alt": T("her pazarın 1 numaralı fırsatı, ortalama", "each market's #1 opportunity, average"),
+         "mini": [{"ad": p["goster"], "deger": round(100 * p["ilk"]["olumsuzluk"])} for p in ust]},
+        {"anahtar": "memnun", "baslik": T("Memnun müşteri", "Satisfied customers"),
+         "deger": round(100 * memnun) if memnun is not None else None, "bicim": "yuzde",
+         "alt": T(f"{yildiz_n} yorumda 4–5★ payı", f"share of 4–5★ in {yildiz_n} reviews"),
+         "mini": [{"ad": p["goster"], "deger": round(100 * (p["memnun"] or 0))} for p in pazarlar]},
+        {"anahtar": "pazar", "baslik": T("Analiz edilen pazar", "Markets analysed"), "deger": len(pazarlar), "bicim": "sayi",
+         "alt": T(f"{sum(p['urun'] for p in pazarlar)} ürün · {toplam_yorum} yorum", f"{sum(p['urun'] for p in pazarlar)} products · {toplam_yorum} reviews"),
+         "mini": mini("yorum")},
+    ]
+    liste = [{**x, "olumsuzluk": round(100 * x["olumsuzluk"]),
+              "karar": T("Güçlü fırsat", "Strong opportunity") if x["guclu"] else T("İzle", "Watch"),
+              "ozet": T(f"Bahsedenlerin %{round(100 * x['olumsuzluk'])}'i memnun değil; sorun {x['etkilenen']}/{x['rakip']} rakipte tekrarlanıyor.",
+                        f"{round(100 * x['olumsuzluk'])}% of those who mention it are dissatisfied; the problem recurs in "
+                        f"{x['etkilenen']}/{x['rakip']} competitors.")} for x in firsatlar]
+    # Pazar konum haritası
+    nokta = [p for p in pazarlar if p["talep"] and p["marka"] is not None]
+    harita = None
+    if nokta:
+        harita = fig(g.pazar_konum_haritasi([{
+            "ad": p["goster"], "talep": p["talep"], "marka": p["marka"], "yorum": p["yorum"],
+            "guc": p["ilk"]["olumsuzluk"] if p["ilk"] else 0, "anahtar": p["ad"],
+            "hover": T(f"<b>{p['goster']}</b><br>{tl(p['talep'])} değerlendirme · {p['marka']} marka<br>"
+                       f"En büyük fırsat: {V(p['ilk']['konu']) if p['ilk'] else '—'}",
+                       f"<b>{p['goster']}</b><br>{tl(p['talep'])} ratings · {p['marka']} brands<br>"
+                       f"Top opportunity: {V(p['ilk']['konu']) if p['ilk'] else '—'}")} for p in nokta], koyu))
+    en_talep = max(nokta, key=lambda p: p["talep"]) if nokta else None
+    en_dagnik = max(nokta, key=lambda p: p["marka"]) if nokta else None
+    harita_baslik = (T(f"En büyük talep {en_talep['goster']} pazarında; rekabet en dağınık {en_dagnik['goster']} pazarında",
+                       f"Demand is largest in {en_talep['goster']}; competition is most fragmented in {en_dagnik['goster']}")
+                     if en_talep else "")
+    # Analist notu (kurallı, verilerden; LLM yok)
+    not_ = []
+    if firsatlar:
+        x = firsatlar[0]
+        not_.append({"metin": T(f"Bugünün en güçlü fırsatı {x['pazar_goster']} pazarında: “{x['konu']}” konusundan bahseden "
+                                f"müşterilerin %{round(100 * x['olumsuzluk'])}'i memnun değil ve sorun incelenen {x['rakip']} "
+                                f"rakibin {x['etkilenen']}'inde tekrarlanıyor.",
+                                f"Today's strongest opportunity is in {x['pazar_goster']}: {round(100 * x['olumsuzluk'])}% of "
+                                f"customers who mention “{x['konu']}” are dissatisfied, and the problem recurs in "
+                                f"{x['etkilenen']} of the {x['rakip']} competitors studied."),
+                     "pazar": x["pazar"], "sekme": "firsat"})
+    riskli = max((p for p in pazarlar if p["kanal"] is not None), key=lambda p: p["kanal"], default=None)
+    if riskli and riskli["kanal"] >= .25:
+        not_.append({"metin": T(f"Satış kanalı en riskli pazar {riskli['goster']}: düşük puanların %{round(100 * riskli['kanal'])}'i "
+                                f"üründen değil satıcı ve gönderimden geliyor. Güvenilir kanal burada tek başına bir avantaj.",
+                                f"The riskiest sales channel is {riskli['goster']}: {round(100 * riskli['kanal'])}% of low ratings "
+                                f"come from the seller and delivery, not the product. A reliable channel is an advantage on its own."),
+                     "pazar": riskli["ad"], "sekme": "satici"})
+    yogun = max((p for p in pazarlar if p["lider_payi"] is not None), key=lambda p: p["lider_payi"], default=None)
+    if yogun and yogun["lider_payi"] >= .5:
+        not_.append({"metin": T(f"{yogun['goster']} pazarında {yogun['lider'][0]} talebin %{round(100 * yogun['lider_payi'])}'ini "
+                                f"tutuyor. Liderle aynı ürünü değil, liderin zayıf kaldığı konuyu hedefleyin.",
+                                f"In {yogun['goster']}, {yogun['lider'][0]} holds {round(100 * yogun['lider_payi'])}% of demand. "
+                                f"Target the leader's weak spot rather than copying its product."),
+                     "pazar": yogun["ad"], "sekme": "pazar"})
+    memnun_p = max((p for p in pazarlar if p["memnun"] is not None), key=lambda p: p["memnun"], default=None)
+    if memnun_p:
+        not_.append({"metin": T(f"En memnun müşteriler {memnun_p['goster']} pazarında (%{round(100 * memnun_p['memnun'])} 4–5★). "
+                                f"Burada fark yaratmak daha zor; fırsat ürün yerine fiyat ya da hizmette olabilir.",
+                                f"The most satisfied customers are in {memnun_p['goster']} ({round(100 * memnun_p['memnun'])}% 4–5★). "
+                                f"Standing out is harder here; the opening may be price or service rather than the product."),
+                     "pazar": memnun_p["ad"], "sekme": "ozet"})
+    son = max(p["son_tarama"] for p in pazarlar)
+    return cevap({"var": True, "kpi": kpi, "firsatlar": liste, "harita": harita, "harita_baslik": harita_baslik,
+                  "not": not_, "son_tarama": son, "isler": [{**i, "goster": V(i["kategori"])} for i in veri.aktif_isler()],
+                  "pazarlar": [{"ad": p["ad"], "goster": p["goster"], "son_tarama": p["son_tarama"], "urun": p["urun"],
+                                "yorum": p["yorum"], "firsat": V(p["ilk"]["konu"]) if p["ilk"] else None,
+                                "kanal": None if p["kanal"] is None else round(100 * p["kanal"]),
+                                "memnun": None if p["memnun"] is None else round(100 * p["memnun"])} for p in pazarlar],
+                  "platformlar": ["Trendyol", "Hepsiburada", "Amazon", "n11", "AliExpress"], "pl": pl})
+
+
 if __name__ == "__main__":
     n = veri.yarim_isleri_kurtar()
     if n:
