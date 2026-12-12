@@ -168,12 +168,12 @@ function kapsamBilgiKutusu() {
     h("p", {}, h("b", {}, t("Kapsam nedir? ", "What is scope? ")),
       t("Hangi ürünlere bakılacağını siz söylersiniz.", "You decide which products are analysed.")),
     h("p", {}, h("b", {}, t("Örnek: ", "Example: ")), t("“kulaklık” ararken kapsama ", "searching “headphones” with the scope "),
-      h("i", {}, t("“Sadece kablosuz kulak içi kulaklıklar”", "“Only wireless in-ear headphones”")), t(" yazarsanız:", ":")),
+      h("span", { class: "alinti" }, t("“Sadece kablosuz kulak içi kulaklıklar”", "“Only wireless in-ear headphones”")), t(" yazarsanız:", ":")),
     h("p", { class: "bilgi-ornekler" },
-      h("span", { class: "etiket-girer" }, "✓ AirPods"),
-      h("span", { class: "etiket-girmez" }, t("✕ kulak üstü kulaklık", "✕ over-ear headphones")),
-      h("span", { class: "etiket-girmez" }, t("✕ kablolu kulaklık", "✕ wired earphones")),
-      h("span", { class: "etiket-girmez" }, t("✕ kılıf", "✕ case"))),
+      h("span", { class: "etiket-girer" }, "AirPods"),
+      h("span", { class: "etiket-girmez" }, t("kulak üstü kulaklık", "over-ear headphones")),
+      h("span", { class: "etiket-girmez" }, t("kablolu kulaklık", "wired earphones")),
+      h("span", { class: "etiket-girmez" }, t("kılıf", "case"))),
     h("p", { class: "soluk" }, t("Boş bırakırsanız sadece kılıf, yedek parça gibi aksesuarlar çıkarılır.",
       "If left empty, only accessories such as cases and spare parts are removed.")));
 }
@@ -245,8 +245,8 @@ async function girisSayfasi(sayfa) {
     h("section", { class: "kahraman-giris" },
       h("div", { class: "kahraman-ic" },
         DIL === "en"
-          ? h("h1", {}, "Find the market gap in ", h("span", { class: "vurgu-metin" }, "the voice of the customer"), ".")
-          : h("h1", {}, "Pazardaki boşluğu ", h("span", { class: "vurgu-metin" }, "müşterinin sesinden"), " bulun."),
+          ? h("h1", {}, "Find the market gap in ", h("span", { class: "vurgu-metin" }, "the voice of the customer"))
+          : h("h1", {}, "Pazardaki boşluğu ", h("span", { class: "vurgu-metin" }, "müşterinin sesinden"), " bulun"),
         h("p", { class: "kahraman-alt" }, t("Market Gap Analyzer; Trendyol, Hepsiburada, Amazon, n11 ve AliExpress'teki ürünleri " +
           "ve binlerce müşteri yorumunu inceler. Rakiplerin nerede yetersiz kaldığını, hangi segmentte boşluk olduğunu ve " +
           "satış kanalındaki riskleri dakikalar içinde raporlar.",
@@ -293,7 +293,7 @@ async function girisSayfasi(sayfa) {
     const top = (a) => hazir.reduce((t_, p) => t_ + (p[a] || 0), 0);
     doldur(sayac,
       [[hazir.length, t("pazar analiz edildi", "markets analysed")], [top("taranan"), t("ürün tarandı", "products scanned")],
-       [top("yorum"), t("yorum yapay zekâyla okundu", "reviews read by AI")]]
+       [top("yorum"), t("yorum incelendi", "reviews analysed")]]
         .map(([n, ad]) => h("div", { class: "sayac" }, h("b", {}, bin(n)), h("span", {}, ad))));
     doldur(sonPazarlar, hazir.length ? h("div", { class: "cip-satir" }, hazir.slice(0, 8).map(p =>
       h("a", { class: "pazar-cipi", href: yol("sirket", p.ad) }, h("b", {}, p.goster || p.ad),
@@ -477,7 +477,7 @@ async function filtreCubugu(k) {
     h("div", { class: "filtre-satir-ust" },
       h("span", { class: "filtre-etiket" }, t("Filtrele", "Filter")), secimler,
       aktif && h("button", { class: "btn-temizle", type: "button", onclick: () => filtreUygula({}) },
-        t("✕ Filtreleri temizle", "✕ Clear filters"))),
+        t("Filtreleri temizle", "Clear filters"))),
     h("p", { class: "filtre-not" },
       aktif ? t(`Filtreli görünüm: ${d.yorum} yorum. `, `Filtered view: ${d.yorum} reviews. `) : "",
       t(`Yalnızca en az ${d.min} yorumu olan seçenekler listelenir. Grafiklerde segment, platform ya da markaya tıklayarak da filtreleyebilirsiniz.`,
@@ -783,11 +783,12 @@ function isSayfasi(sayfa, isId, rol) {
       sure = ` · ${Math.floor((bitis - new Date(d.baslangic)) / 60000)} ${t("dk", "min")}`;
     }
     const adimlar = d.adimlar.map((a, i) => {
-      let ikon_ = "○", sinif = "adim";
-      if (i < d.adim) { ikon_ = "✓"; sinif += " bitti"; }
-      else if (i === d.adim && d.durum === "calisiyor") { ikon_ = "●"; sinif += " suruyor"; }
-      else if (i === d.adim && d.durum === "hata") { ikon_ = "✕"; sinif += " hata"; }
-      return h("li", { class: sinif }, h("span", { class: "adim-ikon", "aria-hidden": "true" }, ikon_),
+      // durum: işaret glifi yerine nokta (bekliyor = boş halka, bitti = dolu yeşil, sürüyor = canlı, hata = mercan)
+      let sinif = "adim", durumAd = t("bekliyor", "waiting");
+      if (i < d.adim) { sinif += " bitti"; durumAd = t("tamamlandı", "done"); }
+      else if (i === d.adim && d.durum === "calisiyor") { sinif += " suruyor"; durumAd = t("sürüyor", "running"); }
+      else if (i === d.adim && d.durum === "hata") { sinif += " hata"; durumAd = t("durdu", "stopped"); }
+      return h("li", { class: sinif }, h("span", { class: "adim-ikon", role: "img", "aria-label": durumAd }),
         h("div", {}, h("b", {}, a.ad), h("div", { class: "soluk" }, d.mesajlar[a.anahtar] || a.aciklama)));
     });
     const gunluk = h("details", { class: "tablo-kap", ontoggle: e => { gunlukAcik = e.target.open; } },

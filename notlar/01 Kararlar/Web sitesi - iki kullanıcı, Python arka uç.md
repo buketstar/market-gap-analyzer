@@ -183,3 +183,9 @@ tarih: 2026-11-25
 - typeset: Inter → IBM Plex Sans (site + grafikler); okuma ölçüsü 62ch; text-wrap pretty/balance; grafik içi 11 px → 12 px; ▲/ℹ glifleri ve uzun tire yoğunluğu azaltıldı.
 - Sonuç: 7 sayfa + mobilde dedektör bulgusu 0; kaynakta 2 yanlış alarm (footer h4 tahmini, maske saydamlığı). Tüm pazar sekmeleri tarandı, JS hatası yok, 390 px taşma yok.
 - 2026-12-12: unslop skill'i kuruldu (heydamir/unslop, CC BY 4.0, Damir Sokolovsky): yapay zekâ üretimi görünen arayüzü sırasıyla boşluk, renk, ikon, metin, yazı, yerleşim, detay, görsel ve hareket katmanlarında düzeltir. Betikleri yalnızca yerel Chrome ile ekran görüntüsü alır.
+
+## 2026-12-12 — unslop (cila modu)
+- unslop denetimi: hafif slop → kullanıcı "cila modu"nu seçti (renk, yazı tipi, yerleşim, logo korunur). Kayıt noktası `unslop-oncesi`.
+- Yön: Ürün = pazar yorumlarından rakiplerin zayıf noktalarını gösteren analiz aracı; Karakter = sakin, kanıta dayalı, dobra; Dünya = analist masası (lacivert dosya, beyaz rapor, alıntılar); Anlar = fırsat haritası + fırsat kartlarındaki gerçek alıntılar; İmza = logodaki ayrık yeşil dilim.
+- Uygulanan: başlık/değer kalınlıkları 650–700 → 600; italik kaldırıldı (alıntılar ve kapsam örneği düz, birincil renk); tüm boşluklar 4 px ızgarasında (6/10/14/18/22 → 8/12/16/20/24); analiz adımlarında ○✓●✕ glifleri yerine durum noktası (boş halka, dolu yeşil, canlı, mercan; ekran okuyucu etiketli), kapsam örneklerinde ✓✕ yerine renkli nokta, "✕ Filtreleri temizle" → "Filtreleri temizle"; giriş başlığı sonundaki nokta kaldırıldı; "yapay zekâ" tekrarları azaltıldı (sayaç "yorum incelendi", footer "pazar araştırma aracı"); düğme bağlantılarında alt çizgi kaldırıldı.
+- Öneri olarak bırakılan (uygulanmadı): girişin sağına gerçek veriden ürün önizlemesi; rapor sekmelerinde tek ana grafik + küçük yan grafik hiyerarşisi.
