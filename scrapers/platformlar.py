@@ -1,6 +1,6 @@
 """Desteklenen platformların tek listesi ve önbellekli erişim.
 
-Ajan, main_scraper, canli_analiz ve testler platformlara bu dosyadaki fonksiyonlarla ulaşır:
+Ajan, main_scraper ve testler platformlara bu dosyadaki fonksiyonlarla ulaşır:
   urun_ara(platform, sorgu, adet)               -> [{platform, baslik, link, puan, degerlendirme_sayisi, ...}]
   yorum_cek(url, hedef_yorum_sayisi, kategori)  -> {platform, link, urun_id, kaydedilen, elenen, hata, onbellek}
   pazar_tara(kategori, sorgular, adet)          -> Adım 1: pazar_taramalari + tarama_sonuclari
