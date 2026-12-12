@@ -133,6 +133,8 @@ def uret(contents, ayar, modeller=None):
 def json_iste(prompt, sema, sistem=None, modeller=None):
     """Modelden `sema` (Pydantic model ya da list[Model]) biçiminde cevap ister; doğrulanmış nesne döndürür.
     modeller: deneme sırası (varsayılan MODELLER; çok istekli işler için HAFIF_ONCE)."""
+    if os.getenv("LLM_SAGLAYICI", "").lower() == "claude":
+        return claude_json_iste(prompt, sema, sistem)
     ayar = types.GenerateContentConfig(
         response_mime_type="application/json",
         response_schema=sema,
@@ -143,3 +145,29 @@ def json_iste(prompt, sema, sistem=None, modeller=None):
     if cevap.parsed is None:
         raise ValueError(f"Model şemaya uygun cevap vermedi: {(cevap.text or '')[:200]}")
     return cevap.parsed
+
+
+# --- Claude (Anthropic) yolu: deneme amaçlı ---
+# .env'de LLM_SAGLAYICI=claude ise json_iste çağrıları Gemini yerine Claude Haiku 5.5'e gider.
+# Anahtar .env'deki ANTHROPIC_API_KEY'den okunur (SDK kendisi okur). Ajan döngüsü (uret) Gemini'de kalır.
+CLAUDE_MODEL = "claude-haiku-5-5"
+
+
+def claude_json_iste(prompt, sema, sistem=None):
+    """json_iste'nin Claude karşılığı: aynı Pydantic şemasıyla doğrulanmış nesne döndürür."""
+    import anthropic
+    from pydantic import BaseModel, create_model
+
+    tek = isinstance(sema, type) and issubclass(sema, BaseModel)
+    # list[Model] gibi şemalar tek bir nesne içine sarılır, cevapta geri açılır
+    kalip = sema if tek else create_model("Sarmal", ogeler=(sema, ...))
+    istek = dict(model=CLAUDE_MODEL, max_tokens=16000, output_format=kalip,
+                 messages=[{"role": "user", "content": prompt}])
+    if sistem:
+        istek["system"] = sistem
+    cevap = anthropic.Anthropic().messages.parse(**istek)
+    sonuc = cevap.parsed_output
+    if sonuc is None:
+        raise ValueError(f"Claude şemaya uygun cevap vermedi (stop_reason={cevap.stop_reason})")
+    _say(CLAUDE_MODEL)
+    return sonuc if tek else sonuc.ogeler
