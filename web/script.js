@@ -766,10 +766,18 @@ let yoklamaZamanlayici = null;
 let gunlukAcik = false;
 
 function isSayfasi(sayfa, isId, rol) {
+  let ustUsteHata = 0;
   async function yokla() {
     let d;
-    try { d = await api(`/api/is/${isId}`); }
-    catch (e) { hataGoster(sayfa, e); return; }
+    try { d = await api(`/api/is/${isId}`); ustUsteHata = 0; }
+    catch (e) {
+      // Tek bir başarısız yoklama (bağlantı kopması, sekmenin uyuması) işi durdurmaz: bir süre sessizce tekrar dene
+      if (++ustUsteHata < 20 && location.hash === yol("is", isId, rol)) {
+        yoklamaZamanlayici = setTimeout(yokla, 3000);
+        return;
+      }
+      hataGoster(sayfa, e); return;
+    }
     if (location.hash !== yol("is", isId, rol)) return;  // kullanıcı başka sayfaya geçti
     ciz(d);
     if (d.durum === "bekliyor" || d.durum === "calisiyor") yoklamaZamanlayici = setTimeout(yokla, 3000);
