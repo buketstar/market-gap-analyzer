@@ -51,9 +51,12 @@ def skorla(yorum_idler, urun_idler, konu_satirlari, yorum_urun):
     sonuc = []
     for konu in bahseden:
         b, o, e = len(bahseden[konu]), len(olumsuz[konu]), len(etkilenen[konu])
-        siklik, olumsuzluk, yayginlik = b / n, o / b, e / r
-        sonuc.append({"konu": konu, "skor": round(100 * siklik * olumsuzluk * yayginlik, 1),
-                      "siklik": siklik, "olumsuzluk": olumsuzluk, "yayginlik": yayginlik,
+        frekans = b / n       # konudan bahseden yorumların payı
+        olumsuzluk = o / b    # bahsedenlerin olumsuz olanı
+        yayginlik = e / r     # şikâyeti olan rakiplerin payı
+        skor = round(100 * frekans * olumsuzluk * yayginlik, 1)
+        sonuc.append({"konu": konu, "skor": skor,
+                      "siklik": frekans, "olumsuzluk": olumsuzluk, "yayginlik": yayginlik,
                       "bahseden": b, "olumsuz": o, "etkilenen": e, "rakip": r, "guven": guven(o),
                       "kanitlar": kanitlar[konu]})
     sonuc.sort(key=lambda x: (-x["skor"], -x["olumsuz"], x["konu"]))
