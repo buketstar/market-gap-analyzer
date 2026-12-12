@@ -182,3 +182,4 @@ tarih: 2026-11-25
 - quieter: KPI ve fırsat kartlarındaki 3 px üst çizgi ve risk kartının sol çubuğu kaldırıldı (tam ton kenarlık + ton zemin); kahraman arka plan ışıltısı (radial glow) ve başlık üstü rozet kaldırıldı; "Kimin için" ikonları başlığın yanında.
 - typeset: Inter → IBM Plex Sans (site + grafikler); okuma ölçüsü 62ch; text-wrap pretty/balance; grafik içi 11 px → 12 px; ▲/ℹ glifleri ve uzun tire yoğunluğu azaltıldı.
 - Sonuç: 7 sayfa + mobilde dedektör bulgusu 0; kaynakta 2 yanlış alarm (footer h4 tahmini, maske saydamlığı). Tüm pazar sekmeleri tarandı, JS hatası yok, 390 px taşma yok.
+- 2026-12-12: unslop skill'i kuruldu (heydamir/unslop, CC BY 4.0, Damir Sokolovsky): yapay zekâ üretimi görünen arayüzü sırasıyla boşluk, renk, ikon, metin, yazı, yerleşim, detay, görsel ve hareket katmanlarında düzeltir. Betikleri yalnızca yerel Chrome ile ekran görüntüsü alır.
