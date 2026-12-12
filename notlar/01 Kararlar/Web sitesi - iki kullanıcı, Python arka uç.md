@@ -172,3 +172,13 @@ tarih: 2026-11-25
 - 2026-12-12: Premium koyu 'Genel bakış' kullanıcı beğenmedi → geri alındı (git revert); site tasarim-oncesi kayıt noktasıyla aynı. Koyu tema/app-shell tasarımı istenmiyor.
 - 2026-12-12: Tasarım skill'leri kuruldu (proje .claude/skills/): ui-ux-pro-max (nextlevelbuilder, MIT; yerel arama verisi, Python betikleri) ve impeccable 4.13.8 (pbakaus, Apache 2.0; komutlar: audit, critique, polish, layout, typeset, colorize…). impeccable'ın CLI'si ilk kullanımda GitHub sürümlerinden checksum doğrulamalı bir 'engine' indiriyor. Git dışında tutuluyor.
 - 2026-12-12: impeccable audit: 11/20 (Kabul edilebilir). Erişilebilirlik 2, performans 2, tema 2, duyarlılık 3, uygulama bütünlüğü 2. P1: filtre notu kontrastı 3,1:1, risk KPI 4,1:1, başlık atlaması h1→h3, 20 px details hedefleri. Rapor: .impeccable/audit/. Düzeltme yapılmadı (audit yalnızca raporlar).
+
+## 2026-12-12 — impeccable düzeltmeleri uygulandı (11/20 → 18/20)
+- Kayıt noktası önce: `denetim-oncesi` etiketi.
+- harden: ikincil yazı #64748b → #4f5d73 (≥5,5:1), filtre notu (3,1:1) ve risk KPI (4,1:1) düzeltildi; renkli zeminlerde ikincil yazı o rengin koyu tonundan; başlık sırası h1→h2→h3 (kart başlıkları h2, pazar kartları h3, Yönetici özeti gerçek h2).
+- adapt: açılır satırlar (summary) ≥44 px; düğme/seçim/çip yükseklikleri büyüdü.
+- optimize: plotly.js index.html'den kaldırıldı, ilk grafikte bir kez yükleniyor (giriş sayfası 4,5 MB indirmiyor).
+- document: DESIGN.md (renk, yazı ölçeği, köşe, boşluk belirteçleri + kurallar, kullanıcının reddettikleri dahil). CSS üç katmandan tek katmana birleştirildi; yazı boyutu 7 basamak (--t-xs…--t-3xl), köşe 8/14/999, renkler :root belirteçleri.
+- quieter: KPI ve fırsat kartlarındaki 3 px üst çizgi ve risk kartının sol çubuğu kaldırıldı (tam ton kenarlık + ton zemin); kahraman arka plan ışıltısı (radial glow) ve başlık üstü rozet kaldırıldı; "Kimin için" ikonları başlığın yanında.
+- typeset: Inter → IBM Plex Sans (site + grafikler); okuma ölçüsü 62ch; text-wrap pretty/balance; grafik içi 11 px → 12 px; ▲/ℹ glifleri ve uzun tire yoğunluğu azaltıldı.
+- Sonuç: 7 sayfa + mobilde dedektör bulgusu 0; kaynakta 2 yanlış alarm (footer h4 tahmini, maske saydamlığı). Tüm pazar sekmeleri tarandı, JS hatası yok, 390 px taşma yok.

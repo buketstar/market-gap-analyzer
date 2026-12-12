@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Market Gap Analyzer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
   <link rel="stylesheet" href="/style.css">
 </head>
 <body>
@@ -45,7 +45,7 @@
   <!-- Sayfa içeriği script.js tarafından doldurulur (adres çubuğundaki # bölümüne göre).
        Aşağıdaki mesaj yalnızca dosya sunucusuz açılırsa görünür (script.js yüklenince yerine sayfa gelir). -->
   <main class="kap" id="sayfa">
-    <div style="max-width:640px;margin:40px auto;padding:20px;border:1px solid #c2c2c2;border-radius:10px;font-family:system-ui,sans-serif;line-height:1.5">
+    <div style="max-width:640px;margin:40px auto;padding:20px;border:1px solid #d5dde8;border-radius:8px;font-family:system-ui,sans-serif;line-height:1.5">
       <h2 style="margin-top:0">Site sunucu üzerinden açılmalı</h2>
       <p>Bu dosyayı doğrudan açtınız. Sayfalar, grafikler ve veriler Python sunucusundan geldiği için boş görünür.</p>
       <ol>
@@ -111,8 +111,7 @@
     </div>
   </footer>
 
-  <!-- Grafik çizici (plotly.js) Python'un plotly paketinden sunulur; internet gerekmez. -->
-  <script src="/vendor/plotly.min.js" defer></script>
+  <!-- Grafik çizici (plotly.js, Python'un plotly paketinden) ilk grafikte script.js tarafından yüklenir; giriş sayfası indirmez. -->
   <script src="/script.js" defer></script>
 </body>
 </html>

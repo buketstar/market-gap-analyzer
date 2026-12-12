@@ -343,7 +343,7 @@ def api_sirket_ozet():
         {"baslik": T("Ortalama puan", "Average rating"),
          "deger": f"{ondalik(r['agirlikli_puan'])} ★" if r and r["agirlikli_puan"] else "—",
          "alt": T("değerlendirme sayısıyla ağırlıklı", "weighted by number of ratings")},
-        {"baslik": T("▲ En büyük fırsat", "▲ Biggest opportunity"), "deger": V(ilk[0]["konu"]) if ilk else "—", "ton": "firsat",
+        {"baslik": T("En büyük fırsat", "Biggest opportunity"), "deger": V(ilk[0]["konu"]) if ilk else "—", "ton": "firsat",
          "alt": ilk and T(f"endeks 100 · {ilk[0]['etkilenen']}/{ilk[0]['rakip']} üründe şikâyet",
                           f"index 100 · complaints in {ilk[0]['etkilenen']}/{ilk[0]['rakip']} products")},
         {"baslik": T("Satış kanalı riski", "Sales channel risk"), "deger": pct(kanal) if kanal is not None else "—",
@@ -444,13 +444,13 @@ def api_sirket_firsat():
                 if deger is not None and toplam < AZ_VERI:
                     satir_n.append(0)
                     satir_m.append(T(f"{c['olumlu']} memnun · {c['olumsuz']} değil", f"{c['olumlu']} satisfied · {c['olumsuz']} not")
-                                   + f"<br><span style='font-size:11px;color:#8a94a6'>{T('az veri', 'too few reviews')}</span>")
+                                   + f"<br><span style='font-size:12px;color:#8a94a6'>{T('az veri', 'too few reviews')}</span>")
                 else:
                     satir_n.append(None if deger is None else deger * min(1, toplam / GUVENLI_YORUM))
                     isaret = '+' if deger and deger > 0 else '−' if deger and deger < 0 else ''
                     satir_m.append("" if deger is None else
                                    isaret + T(f"%{abs(deger) * 100:.0f}", f"{abs(deger) * 100:.0f}%")
-                                   + f"<br><span style='font-size:11px'>{toplam} {T('yorum', 'reviews')}</span>")
+                                   + f"<br><span style='font-size:12px'>{toplam} {T('yorum', 'reviews')}</span>")
                 satir_h.append(T(f"<b>{kn}</b> · {s}<br>memnun {c['olumlu']} · memnun değil {c['olumsuz']}",
                                  f"<b>{V(kn)}</b> · {V(s)}<br>satisfied {c['olumlu']} · dissatisfied {c['olumsuz']}")
                                if toplam else T(f"<b>{kn}</b> · {s}<br>değinme yok", f"<b>{V(kn)}</b> · {V(s)}<br>no mentions"))

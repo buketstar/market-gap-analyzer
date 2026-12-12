@@ -87,7 +87,7 @@ function kutular(liste, sinif = "izgara-4") {
 }
 
 function kart(baslik, aciklama, ...icerik) {
-  return h("section", { class: "kart" }, baslik && h("h3", { class: "kart-baslik" }, baslik),
+  return h("section", { class: "kart" }, baslik && h("h2", { class: "kart-baslik" }, baslik),
     aciklama && h("p", { class: "kart-aciklama" }, aciklama), ...icerik);
 }
 
@@ -103,14 +103,24 @@ function tabloGorunumu(satirlar, baslik) {
   return h("details", { class: "tablo-kap" }, h("summary", {}, baslik || t("Tablo görünümü", "Table view")), tablo(satirlar));
 }
 
-// Grafik Python'da (Plotly) hazırlanır; burada yalnızca çizilir.
+// Grafik Python'da (Plotly) hazırlanır; burada yalnızca çizilir. plotly.js (4,5 MB) ilk grafikte bir kez yüklenir.
+let _plotlySozu = null;
+function plotlyYukle() {
+  if (window.Plotly) return Promise.resolve(window.Plotly);
+  return _plotlySozu || (_plotlySozu = new Promise((tamam, hata) => {
+    const s_ = document.createElement("script");
+    s_.src = "/vendor/plotly.min.js"; s_.onload = () => tamam(window.Plotly);
+    s_.onerror = () => { _plotlySozu = null; hata(new Error(t("Grafik kütüphanesi yüklenemedi", "Chart library failed to load"))); };
+    document.head.append(s_);
+  }));
+}
 // Dar ekranda (telefon, küçültülmüş pencere) grafik ezilmesin: grafiğin en az genişliği var, sığmazsa kendi kutusu
 // içinde yana kaydırılır (sayfa değil). minGenislik: px (ısı haritası gibi çok sütunlu grafiklerde daha geniş).
 function grafik(sekil, minGenislik = 420) {
   const div = h("div", { class: "grafik", style: `min-width:${minGenislik}px` });
   const kap = h("div", { class: "grafik-kaydir" }, div);
   const ipucu = h("p", { class: "kaydir-ipucu", hidden: "" }, t("← Grafiğin tamamı için yana kaydırın →", "← Scroll sideways to see the whole chart →"));
-  requestAnimationFrame(() => {
+  plotlyYukle().then(Plotly => requestAnimationFrame(() => {   // kap sayfaya eklendikten sonra çiz (genişlik doğru ölçülsün)
     Plotly.newPlot(div, sekil.data, sekil.layout, { displayModeBar: false, responsive: true, scrollZoom: false, doubleClick: false })
       .then(() => {
         // Grafiğe tıklayarak filtre: sunucu tıklanabilir öğelere "seg:premium", "pl:Trendyol", "marka:Stanley" koyar
@@ -123,13 +133,13 @@ function grafik(sekil, minGenislik = 420) {
         });
       });
     ipucu.hidden = kap.scrollWidth <= kap.clientWidth + 1;
-  });
+  })).catch(e => doldur(kap, h("p", { class: "soluk" }, e.message)));
   return [kap, ipucu];
 }
 
 function alintilar(liste) {
   return h("ul", { class: "alintilar" }, liste.map(([kaynak, metin]) =>
-    h("li", {}, h("span", { class: "alinti" }, `“${metin}”`), h("span", { class: "soluk" }, ` — ${kaynak}`))));
+    h("li", {}, h("span", { class: "alinti" }, `“${metin}”`), h("span", { class: "soluk" }, ` · ${kaynak}`))));
 }
 
 const bos = (mesaj, ...ek) => h("div", { class: "bos" }, h("p", {}, mesaj), ...ek);
@@ -155,7 +165,7 @@ function ikon(ad) {
 // "Kapsam" soyut bir kavram: tek cümle + tek örnek, sade dille (kullanıcı geri bildirimi: kısa olsun, teknik durmasın).
 function kapsamBilgiKutusu() {
   return h("div", { class: "bilgi-kutusu", role: "note" },
-    h("p", {}, h("b", {}, t("ℹ Kapsam nedir? ", "ℹ What is scope? ")),
+    h("p", {}, h("b", {}, t("Kapsam nedir? ", "What is scope? ")),
       t("Hangi ürünlere bakılacağını siz söylersiniz.", "You decide which products are analysed.")),
     h("p", {}, h("b", {}, t("Örnek: ", "Example: ")), t("“kulaklık” ararken kapsama ", "searching “headphones” with the scope "),
       h("i", {}, t("“Sadece kablosuz kulak içi kulaklıklar”", "“Only wireless in-ear headphones”")), t(" yazarsanız:", ":")),
@@ -191,7 +201,7 @@ function aramaKutusu(rol, yerTutucu, kapsamAlani) {
   return h("form", { class: "arama", onsubmit: ara },
     h("div", { class: "ara-satir" }, girdi, h("button", { class: "btn btn-ana", type: "submit" }, t("Ara", "Search"))),
     kapsam && h("details", { class: "kapsam-kap" },
-      h("summary", {}, t("Kapsam (isteğe bağlı) — hangi ürünler analize girsin?", "Scope (optional) — which products should be analysed?")),
+      h("summary", {}, t("Kapsam (isteğe bağlı): hangi ürünler analize girsin?", "Scope (optional): which products should be analysed?")),
       kapsamBilgiKutusu(), kapsam),
     DIL === "en" && h("p", { class: "soluk" }, t("", "New analyses search Turkish marketplaces, so type the category in " +
       "Turkish for the best results (e.g. “robot süpürge” for robot vacuum).")),
@@ -217,7 +227,7 @@ async function analizBaslat(kategori, kapsam, rol) {
 function pazarKartlari(pazarlar, rol, altMetin) {
   return h("div", { class: "izgara izgara-3" }, pazarlar.map(p =>
     h("a", { class: "pazar-karti", href: yol(rol, p.ad) },
-      h("h4", {}, p.goster || p.ad), h("div", { class: "soluk" }, altMetin(p)),
+      h("h3", {}, p.goster || p.ad), h("div", { class: "soluk" }, altMetin(p)),
       h("div", { class: "kart-olcu" }, rol === "sirket"
         ? (p.firsat ? t(`En büyük fırsat: ${p.firsat}`, `Biggest opportunity: ${p.firsat}`) : "")
         : (p.sikayet.length ? t(`En çok şikâyet: ${p.sikayet.join(", ")}`, `Most complaints: ${p.sikayet.join(", ")}`) : "")))));
@@ -234,7 +244,6 @@ async function girisSayfasi(sayfa) {
   doldur(sayfa,
     h("section", { class: "kahraman-giris" },
       h("div", { class: "kahraman-ic" },
-        h("span", { class: "rozet" }, t("Yapay zekâ destekli pazar araştırması", "AI-powered market research")),
         DIL === "en"
           ? h("h1", {}, "Find the market gap in ", h("span", { class: "vurgu-metin" }, "the voice of the customer"), ".")
           : h("h1", {}, "Pazardaki boşluğu ", h("span", { class: "vurgu-metin" }, "müşterinin sesinden"), " bulun."),
@@ -252,8 +261,7 @@ async function girisSayfasi(sayfa) {
       h("h2", { class: "bolum-baslik" }, t("Kimin için?", "Who is it for?")),
       h("div", { class: "izgara izgara-2" },
         h("a", { class: "secim", href: yol("sirket") },
-          ikon("grafik"),
-          h("h3", {}, t("Pazara ürün sunacak şirketler", "Companies launching a product")),
+          h("div", { class: "secim-baslik" }, ikon("grafik"), h("h3", {}, t("Pazara ürün sunacak şirketler", "Companies launching a product"))),
           h("ul", { class: "secim-liste" },
             h("li", {}, t("Fırsat haritası: müşteri neyi önemsiyor, nerede memnun değil",
                           "Opportunity map: what customers care about and where they are dissatisfied")),
@@ -261,8 +269,7 @@ async function girisSayfasi(sayfa) {
             h("li", {}, t("Satıcı ve teslimat kaynaklı riskler", "Risks from sellers and delivery"))),
           h("span", { class: "secim-git" }, t("Şirket paneline git →", "Go to the company dashboard →"))),
         h("a", { class: "secim", href: yol("tuketici") },
-          ikon("balon"),
-          h("h3", {}, t("Satın almayı düşünenler", "Shoppers about to buy")),
+          h("div", { class: "secim-baslik" }, ikon("balon"), h("h3", {}, t("Satın almayı düşünenler", "Shoppers about to buy"))),
           h("ul", { class: "secim-liste" },
             h("li", {}, t("Modellerin yorumlara göre karnesi", "A report card for each model, based on reviews")),
             h("li", {}, t("En çok şikâyet edilen konular", "The most complained-about issues")),
@@ -290,7 +297,7 @@ async function girisSayfasi(sayfa) {
         .map(([n, ad]) => h("div", { class: "sayac" }, h("b", {}, bin(n)), h("span", {}, ad))));
     doldur(sonPazarlar, hazir.length ? h("div", { class: "cip-satir" }, hazir.slice(0, 8).map(p =>
       h("a", { class: "pazar-cipi", href: yol("sirket", p.ad) }, h("b", {}, p.goster || p.ad),
-        p.firsat && h("span", {}, `▲ ${p.firsat}`)))) : bos(t("Henüz analiz yok.", "No analyses yet.")));
+        p.firsat && h("span", {}, p.firsat)))) : bos(t("Henüz analiz yok.", "No analyses yet.")));
   } catch (e) { hataGoster(sonPazarlar, e); }
 }
 
@@ -374,7 +381,7 @@ function urunKarti(u) {
       u.sikayet.map(([a, n]) => `${a} (${n})`).join(", ") || t("yok", "none")),
     ilkSikayet && h("div", { class: "soluk alinti" }, `“${ilkSikayet}”`),
     u.satici_sorunlu > 0 && h("div", { class: "uyari" }, h("b", {}, t("Satıcı: ", "Seller: ")),
-      t(`${u.satici_sorunlu}/${u.satici_toplam} yorumda sorun — `, `problem in ${u.satici_sorunlu}/${u.satici_toplam} reviews — `) +
+      t(`${u.satici_sorunlu}/${u.satici_toplam} yorumda sorun: `, `problem in ${u.satici_sorunlu}/${u.satici_toplam} reviews: `) +
       u.satici_sorunlari.map(([a]) => a).join(", ")),
     u.yonlendirme > 0 && h("div", { class: "uyari" }, h("b", {}, t("Yıldız: ", "Stars: ")),
       t(`${u.yonlendirme} müşteri şikâyetini öne çıkarmak için 5★ verdiğini yazmış`,
@@ -575,14 +582,14 @@ const CIZ = {
       "No scope definition (general rule)."), h("br"), d.kaynak);
     return [
       h("section", { class: "yonetici-ozeti" },
-        h("div", { class: "yo-baslik" }, h("span", { class: "rozet rozet-koyu" }, t("Yönetici özeti", "Executive summary")),
+        h("div", { class: "yo-baslik" }, h("h2", {}, t("Yönetici özeti", "Executive summary")),
           h("span", { class: "soluk" }, d.inceleme)),
         h("ul", {}, d.ozet.map(c => h("li", {}, c)))),
       kutular(d.kutular, "izgara-6"),
       d.yontem && h("details", { class: "tablo-kap" }, h("summary", {}, t("Bu ürünler nasıl seçildi?", "How were these products chosen?")),
         h("p", { class: "kart-aciklama" }, d.yontem)),
       h("div", { class: "izgara izgara-2 grafik-izgara" },
-        d.harita && kart(t("▲ Fırsat haritası", "▲ Opportunity map"), t("Her nokta bir konu. Sağa gittikçe müşteriler o konudan daha çok bahsediyor, " +
+        d.harita && kart(t("Fırsat haritası", "Opportunity map"), t("Her nokta bir konu. Sağa gittikçe müşteriler o konudan daha çok bahsediyor, " +
           "yukarı çıktıkça daha memnuniyetsiz (bu pazarın ortalamasına göre). Yeşil bölge = çok konuşulan ve " +
           "memnuniyetsiz konular. Yeşil nokta = büyük fırsat; nokta büyüklüğü olumsuz yorum sayısı.",
           "Each dot is a topic. Further right = customers talk about it more; higher = more dissatisfied (relative to " +
@@ -592,7 +599,7 @@ const CIZ = {
           t("Konu başına memnun olmayan (sol, kırmızı) ve memnun olan (sağ, yeşil) yorum sayısı. Uzun kırmızı çubuk = rakiplerin zayıf noktası.",
             "Per topic: number of dissatisfied (left, red) and satisfied (right, green) reviews. A long red bar = a weak spot of competitors."),
           grafik(d.memnuniyet))),
-      h("h2", { class: "bolum" }, t("▲ En büyük 3 fırsat", "▲ Top 3 opportunities")),
+      h("h2", { class: "bolum" }, t("En büyük 3 fırsat", "Top 3 opportunities")),
       h("div", { class: "izgara izgara-3" }, d.firsatlar.map((x, i) =>
         h("section", { class: "kart kart-firsat" },
           h("div", { class: "firsat-ust" }, h("span", { class: "firsat-sira" }, i + 1),
@@ -641,7 +648,7 @@ const CIZ = {
     const d = await api(`/api/sirket/firsat?${qf(k)}`);
     if (!d.hazir) return [d.filtreli ? filtreBos() : analizYokKutusu(k, "sirket")];
     return [
-      kart(t("▲ Fırsat endeksi", "▲ Opportunity index"), t("Müşterinin çok konuştuğu, memnun olmadığı ve birçok rakipte görülen konular yüksek çıkar. " +
+      kart(t("Fırsat endeksi", "Opportunity index"), t("Müşterinin çok konuştuğu, memnun olmadığı ve birçok rakipte görülen konular yüksek çıkar. " +
         "Koyu yeşil = güçlü fırsat. Hesap: 100 × sıklık × olumsuzluk × yaygınlık (ayrıntı tablo görünümünde).",
         "Topics that customers talk about a lot, are dissatisfied with and that appear across many competitors score high. " +
         "Dark green = strong opportunity. Formula: 100 × frequency × negativity × spread (details in the table view)."),
@@ -656,7 +663,7 @@ const CIZ = {
         grafik(d.isi, 260 + 150 * (d.isi.data[0].x || []).length), tabloGorunumu(d.isi_tablo)),
       kart(t("Müşteriler ne diyor? (farklı ürünlerden kanıt)", "What do customers say? (evidence from different products)"), null,
         d.kanitlar.map(x => h("details", { class: "tablo-kap" },
-          h("summary", {}, t(`${x.konu} — ${x.olumsuz} olumsuz yorum`, `${x.konu} — ${x.olumsuz} negative reviews`)),
+          h("summary", {}, t(`${x.konu} · ${x.olumsuz} olumsuz yorum`, `${x.konu} · ${x.olumsuz} negative reviews`)),
           alintilar(x.kanitlar))))];
   },
 

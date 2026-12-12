@@ -15,7 +15,7 @@ import plotly.graph_objects as go
 
 from dil import T, V  # site dili (Türkçe / İngilizce)
 
-YAZI = '"Inter", system-ui, -apple-system, "Segoe UI", sans-serif'
+YAZI = '"IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif'
 MUREKKEP, IKINCIL = "#191919", "#666666"
 IZGARA, EKSEN, ZEMIN = "#eef1f5", "#cbd5e1", "#ffffff"
 # ---- Tema paleti (2026-12-08, kullanıcı: "renkler site temasından bağımsız, alakasız") ----------------------------
@@ -102,13 +102,13 @@ def firsat_haritasi(noktalar, esik_x, esik_y):
     fig.add_shape(type="rect", x0=esik_x, x1=xmax, y0=esik_y, y1=ymax, fillcolor="#ecfdf5", line=dict(width=0),
                   layer="below")
     fig.add_annotation(x=xmax, y=ymax, xanchor="right", yanchor="top", showarrow=False,
-                       text=T("▲ Fırsat bölgesi", "▲ Opportunity zone"), font=dict(color=FIRSAT, size=12))
+                       text=T("Fırsat bölgesi", "Opportunity zone"), font=dict(color=FIRSAT, size=12))
     konum = ["top center", "bottom center", "middle right"]
     fig.add_trace(go.Scatter(
         x=[n["x"] for n in noktalar], y=[n["y"] for n in noktalar], mode="markers+text",
         text=[n["konu"] if n["konu"] in ilk3 else "" for n in noktalar],
         textposition=[konum[ilk3.index(n["konu"])] if n["konu"] in ilk3 else "top center" for n in noktalar],
-        textfont=dict(size=11, color=MUREKKEP),
+        textfont=dict(size=12, color=MUREKKEP),
         marker=dict(size=[10 + 3 * min(n["olumsuz"], 12) for n in noktalar],
                     color=[FIRSAT if n["endeks"] >= 40 else NOTR_GRI for n in noktalar],
                     line=dict(color=ZEMIN, width=2), opacity=0.9),
@@ -256,9 +256,9 @@ def hizmet_dengesi(temalar, ovgu, sikayet):
                      zeroline=True, zerolinecolor=EKSEN, zerolinewidth=1.5)
     fig.update_yaxes(autorange="reversed", showgrid=False, ticksuffix="  ")
     fig.add_annotation(x=-ust, y=1.0, yref="paper", yanchor="bottom", xanchor="left", showarrow=False,
-                       text=T("◀ şikâyet", "◀ complaint"), font=dict(color=RISK, size=12))
+                       text=T("← şikâyet", "← complaint"), font=dict(color=RISK, size=12))
     fig.add_annotation(x=ust, y=1.0, yref="paper", yanchor="bottom", xanchor="right", showarrow=False,
-                       text=T("övgü ▶", "praise ▶"), font=dict(color=FIRSAT, size=12))
+                       text=T("övgü →", "praise →"), font=dict(color=FIRSAT, size=12))
     return _duzen(fig, max(220, 38 * len(temalar) + 90), barmode="relative", bargap=0.3,
                   margin=dict(l=8, r=24, t=28, b=8))
 
@@ -368,9 +368,9 @@ def konumlandirma(urunler, pb, ort_fiyat, ort_puan):
     fig.add_vline(x=ort_fiyat, line=dict(color=EKSEN, width=1, dash="dot"))
     fig.add_hline(y=ort_puan, line=dict(color=EKSEN, width=1, dash="dot"))
     fig.add_annotation(xref="paper", yref="paper", x=0.01, y=0.99, showarrow=False, xanchor="left", yanchor="top",
-                       text=T("ucuz + yüksek puan", "cheap + highly rated"), font=dict(size=11, color=FIRSAT))
+                       text=T("ucuz + yüksek puan", "cheap + highly rated"), font=dict(size=12, color=FIRSAT))
     fig.add_annotation(xref="paper", yref="paper", x=0.99, y=0.01, showarrow=False, xanchor="right", yanchor="bottom",
-                       text=T("pahalı + düşük puan", "expensive + low rated"), font=dict(size=11, color=RISK))
+                       text=T("pahalı + düşük puan", "expensive + low rated"), font=dict(size=12, color=RISK))
     fig.update_xaxes(title_text=f"{T('Fiyat', 'Price')} ({pb})", tickformat=",.0f", zeroline=False)
     fig.update_yaxes(title_text=T("Platform puanı (★)", "Platform rating (★)"), zeroline=False)
     return _duzen(fig, 360, showlegend=True, margin=dict(l=8, r=16, t=36, b=8),
@@ -383,7 +383,7 @@ def gosterge(deger, baslik_alt):
     fig = go.Figure(go.Indicator(
         mode="gauge+number", value=deger, number=dict(suffix=T("", "%"), prefix=T("%", ""),
                                                        font=dict(size=40, color=MUREKKEP, family=YAZI)),
-        gauge=dict(axis=dict(range=[0, 100], tickwidth=0, tickcolor=ZEMIN, tickfont=dict(size=11, color=IKINCIL),
+        gauge=dict(axis=dict(range=[0, 100], tickwidth=0, tickcolor=ZEMIN, tickfont=dict(size=12, color=IKINCIL),
                              tickvals=[0, 50, 70, 100]),
                    bar=dict(color=LACIVERT, thickness=0.28), bgcolor=ZEMIN, borderwidth=0,
                    steps=[dict(range=[0, 50], color="#fbe1df"), dict(range=[50, 70], color="#eef1f5"),
