@@ -274,7 +274,7 @@ def is_olustur(kategori, tanim=None, kapsam_degistir=False):
 
 def yurutucu_baslat():
     """Arka plan iş yürütücüsünü başlatır (zaten çalışıyorsa yenisi danışma kilidini alamaz ve hemen çıkar).
-    Sunucunun ortam değişkenleri aktarılır → yürütücü sunucuyla aynı Gemini anahtarlarını kullanır."""
+    Sunucunun ortam değişkenleri aktarılır → yürütücü sunucuyla aynı Claude anahtarını kullanır."""
     import subprocess
     gunluk = os.path.join(BASE_DIR, "data", "is_gunlukleri")
     os.makedirs(gunluk, exist_ok=True)

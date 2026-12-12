@@ -27,14 +27,13 @@ import sys
 from collections import Counter, defaultdict
 from typing import Literal, Optional
 
-from google.genai import types
 from pydantic import BaseModel
 
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, BASE_DIR)
 from config.database import (Session, Yorum, YorumEtiketi, YorumKonusu, Konu, KonuListesi, RakipSecimi, Marka,
                              AjanCalismasi, init_db, kategori_al)
-from analiz.llm import uret, KotaBitti, HAFIF_ONCE, MODELLER
+from analiz.llm import json_iste, KotaBitti, HAFIF_ONCE, CLAUDE_MODEL
 from scrapers.yorum_filtresi import sade
 
 PAKET_BOYUTU = 30
@@ -172,21 +171,17 @@ def konulari_getir(session, kategori, yorumlar, yenile=False):
 
     metin = "\n".join(f"- ({y.kullanici_puani}★) {y.yorum_metni}" for y in yorumlar)
     print(f"🔍 Konu keşfi: {len(yorumlar)} yorum tek istekte gönderiliyor...")
-    ayar = types.GenerateContentConfig(response_mime_type="application/json", response_schema=KonuKesfi,
-                                       temperature=0, system_instruction=KONU_SISTEM)
-    cevap = uret(f"Kategori: {kategori}\n\nYorumlar:\n{metin}", ayar, MODELLER)  # az istekli zor iş: güçlü model önce
-    if cevap.parsed is None:
-        raise ValueError(f"Konu keşfi şemaya uymadı: {(cevap.text or '')[:200]}")
+    kesif = json_iste(f"Kategori: {kategori}\n\nYorumlar:\n{metin}", KonuKesfi, sistem=KONU_SISTEM)
 
     if liste:
         liste.aktif = False  # eski sürüm kalır (tek aktif liste kuralı: önce pasifleştir)
         session.flush()
-    yeni = KonuListesi(kategori_id=kat.kategori_id, model=getattr(cevap, "model_version", None),
+    yeni = KonuListesi(kategori_id=kat.kategori_id, model=CLAUDE_MODEL,
                        prompt_surumu=KONU_PROMPT_SURUMU, aktif=True)
     session.add(yeni)
     session.flush()
     adlar = set()
-    for k in cevap.parsed.konular:
+    for k in kesif.konular:
         ad = k.ad.strip()[:60]
         if sade(ad) in adlar or konu_anahtari(ad) in (konu_anahtari(DIGER), konu_anahtari(GENEL)):
             continue
@@ -241,8 +236,6 @@ def etiketle(session, kategori, yorumlar, liste, konular):
     genel_konu = konu_esle.get(konu_anahtari(GENEL))  # eski listelerde adı farklıysa kural yalnızca prompt'ta kalır
     genel_atilan = 0
     konu_listesi = "\n".join(f"- {k.ad}: {k.aciklama}" for k in konular if k.ad != DIGER)
-    ayar = types.GenerateContentConfig(response_mime_type="application/json", response_schema=list[Etiket],
-                                       temperature=0, system_instruction=ETIKET_SISTEM)
     paket_sayisi = (len(bekleyen) + PAKET_BOYUTU - 1) // PAKET_BOYUTU
     print(f"🏷️  {len(bekleyen)} yorum etiketlenecek ({len(etiketli)} zaten etiketli) → {paket_sayisi} istek")
 
@@ -251,19 +244,20 @@ def etiketle(session, kategori, yorumlar, liste, konular):
         paket = bekleyen[p * PAKET_BOYUTU:(p + 1) * PAKET_BOYUTU]
         metin = "\n".join(f"[{y.yorum_id}] ({y.kullanici_puani}★) {y.yorum_metni}" for y in paket)
         try:
-            cevap = uret(f"Kategori: {kategori}\n\nKonu listesi:\n{konu_listesi}\n\nYorumlar:\n{metin}", ayar, ETIKET_MODELLERI)
+            etiketler = json_iste(f"Kategori: {kategori}\n\nKonu listesi:\n{konu_listesi}\n\nYorumlar:\n{metin}",
+                                  list[Etiket], sistem=ETIKET_SISTEM, sessiz=True)
         except KotaBitti as e:
             print(f"⛔ {e}\n   {toplam} yorum etiketlendi ve kaydedildi; kalan {len(bekleyen) - toplam} yorum için "
                   "yarın tekrar çalıştırın.")
             break
-        if cevap.parsed is None:
+        if etiketler is None:
             print(f"  ⚠️ Paket {p + 1} şemaya uymadı, atlandı (sonraki çalıştırmada tekrar denenir).")
             eksik += len(paket)
             continue
-        model = getattr(cevap, "model_version", None)
+        model = CLAUDE_MODEL
         paket_idler = {y.yorum_id for y in paket}
         gelen = set()
-        for e in cevap.parsed:
+        for e in etiketler:
             if e.yorum_id not in paket_idler or e.yorum_id in gelen:
                 continue  # uydurma ya da tekrar id
             gelen.add(e.yorum_id)

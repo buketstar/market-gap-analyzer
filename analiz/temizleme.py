@@ -3,7 +3,7 @@
 1. Varyant birleştirme (kural tabanlı, yapay zekâ yok): aynı platformda aynı değerlendirme sayısını ve puanı
    taşıyan, adının başı aynı ürünler aynı ürünün varyantlarıdır (renkler yorumları paylaşır). Birleştirilmezse
    talep birkaç kez sayılır. Örnek: Hepsiburada'da Stanley Aerolight'ın renkleri hep 2.136 değerlendirme.
-2. Alakalılık + marka (Gemini, yapılandırılmış JSON): her platformun ürünleri tek istekte gönderilir; model her ürün
+2. Alakalılık + marka (Claude, yapılandırılmış JSON): her platformun ürünleri tek istekte gönderilir; model her ürün
    için "bu kategoriye ait mi?", markası ve gerekçesini döndürür. Kelime eşleştirme bunu yapamıyor:
    n11'de "bebek alıştırma bardağı" içinde "bardak" geçtiği için termos sanılıyordu.
 
@@ -102,7 +102,7 @@ def tanim_yaz(kategori, tanim):
 
 
 def alakalilik_ve_marka(session, kategori, yenile=False, kapsam_degisti=False):
-    """Her platformun kontrol edilmemiş ürünlerini Gemini'ye sorar. Döner: {platform: (kontrol edilen, elenen)}.
+    """Her platformun kontrol edilmemiş ürünlerini Claude'a sorar. Döner: {platform: (kontrol edilen, elenen)}.
     kapsam_degisti: önce tüm kararlar sıfırlanır (eski tanıma göre verilmişlerdi); istek yarıda kalırsa sonraki
     çalıştırma kalanları normal şekilde ('kontrol edilmemiş') tamamlar, eski kararla ürün kalmaz."""
     if kapsam_degisti:
@@ -125,7 +125,7 @@ def alakalilik_ve_marka(session, kategori, yenile=False, kapsam_degisti=False):
     ozet = {}
     for platform, urunler in sorted(platformlara_gore.items()):
         liste = "\n".join(f"{u.urun_id}: {u.urun_adi}" for u in urunler)
-        print(f"🧠 {platform}: {len(urunler)} ürün Gemini'ye soruluyor...")
+        print(f"🧠 {platform}: {len(urunler)} ürün Claude'a soruluyor...")
         kararlar = json_iste(f"{baslik}\n\nÜrünler (id: ad):\n{liste}", list[UrunKarari], sistem=SISTEM)
 
         idye_gore = {u.urun_id: u for u in urunler}

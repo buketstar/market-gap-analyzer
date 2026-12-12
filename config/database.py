@@ -320,7 +320,7 @@ class AramaOnbellegi(Base):
 
 
 class LlmIstegi(Base):
-    """Gemini kota bütçesi: gün × model başarılı istek sayısı."""
+    """LLM kullanım sayacı: gün × model başarılı istek sayısı."""
     __tablename__ = "llm_istekleri"
     gun = Column(Date, primary_key=True)
     model = Column(String(60), primary_key=True)

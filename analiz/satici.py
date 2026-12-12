@@ -30,13 +30,12 @@ import sys
 from collections import Counter, defaultdict
 from typing import Literal, Optional
 
-from google.genai import types
 from pydantic import BaseModel
 
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, BASE_DIR)
 from config.database import Session, SaticiEtiketi, Marka, init_db
-from analiz.llm import uret, KotaBitti, HAFIF_ONCE
+from analiz.llm import json_iste, KotaBitti, HAFIF_ONCE, CLAUDE_MODEL
 from analiz.musteri_sesi import orneklem
 from analiz.firsat import skorla, cesitli_kanit
 from scrapers.yorum_filtresi import kucuk_harf
@@ -121,25 +120,23 @@ def tara(session, yorumlar, yenile=False):
     if not bekleyen:
         print("🏪 Tüm yorumlar satıcı açısından zaten taranmış.")
         return
-    ayar = types.GenerateContentConfig(response_mime_type="application/json", response_schema=list[SaticiDurumu],
-                                       temperature=0, system_instruction=SATICI_SISTEM)
     paket_sayisi = (len(bekleyen) + PAKET_BOYUTU - 1) // PAKET_BOYUTU
     print(f"🏪 Satıcı taraması: {len(bekleyen)} yorum → {paket_sayisi} istek")
     for p in range(paket_sayisi):
         paket = bekleyen[p * PAKET_BOYUTU:(p + 1) * PAKET_BOYUTU]
         metin = "\n".join(f"[{y.yorum_id}] ({y.kullanici_puani}★) {y.yorum_metni}" for y in paket)
         try:
-            cevap = uret(f"Yorumlar:\n{metin}", ayar, MODELLER_)
+            durumlar = json_iste(f"Yorumlar:\n{metin}", list[SaticiDurumu], sistem=SATICI_SISTEM, sessiz=True)
         except KotaBitti as e:
             print(f"⛔ {e}\n   Kaydedilenler kalır; tekrar çalıştırınca yalnızca kalanlar gönderilir.")
             return
-        if cevap.parsed is None:
+        if durumlar is None:
             print(f"  ⚠️ Paket {p + 1} şemaya uymadı, atlandı.")
             continue
-        model = getattr(cevap, "model_version", None)
+        model = CLAUDE_MODEL
         paket_idler, gelen = {y.yorum_id for y in paket}, set()
         metinler = {y.yorum_id: y.yorum_metni for y in paket}
-        for d in cevap.parsed:
+        for d in durumlar:
             if d.yorum_id not in paket_idler or d.yorum_id in gelen:
                 continue
             gelen.add(d.yorum_id)

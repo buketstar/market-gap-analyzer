@@ -1,7 +1,7 @@
 """İş yürütücü — siteden başlatılan uçtan uca analizi çalıştırır.
 
 Site (dashboard/app.py) analiz_isleri tablosuna 'bekliyor' durumunda bir satır ekler ve bu betiği arka planda başlatır.
-Betik kuyruktaki işleri SIRAYLA (aynı anda tek iş: Amazon tarayıcı profili ve Gemini kotası paylaşılıyor) çalıştırır:
+Betik kuyruktaki işleri SIRAYLA (aynı anda tek iş: Amazon tarayıcı profili ve Claude hız sınırı paylaşılıyor) çalıştırır:
 
   1. tarama       python analiz/pazar_haritasi.py "<k>" --tara AliExpress="<İngilizce sorgu>"
   2. temizleme    python analiz/temizleme.py "<k>" [--tanim "<kapsam>"]
@@ -212,7 +212,7 @@ def calistir(is_id):
                 break
             time.sleep(BEKLEME_SN)
         if eksik:
-            return hata(f"Temizleme tamamlanamadı ({eksik} ürün kontrol edilemedi; Gemini yoğun ya da kota bitti).")
+            return hata(f"Temizleme tamamlanamadı ({eksik} ürün kontrol edilemedi; Claude hız sınırı ya da bakiye sorunu).")
         _mesaj(is_id, "temizleme", f"{toplam} üründen {elenen} tanesi kapsam dışı bulundu ve ayrıldı")
         _guncelle(is_id, adim=2)
 
@@ -227,7 +227,7 @@ def calistir(is_id):
             if not sonuc:
                 time.sleep(BEKLEME_SN)
         if not sonuc:
-            return hata("Ajan rakip seçemedi (Gemini yoğun ya da kota bitti). Daha sonra “Yeniden tara” ile deneyin.")
+            return hata("Ajan rakip seçemedi (Claude hız sınırı ya da bakiye sorunu). Daha sonra “Yeniden tara” ile deneyin.")
         _mesaj(is_id, "ajan", f"{sonuc[1]} ürün seçildi, yorumları toplandı (ajan çalıştırması #{sonuc[0]})")
         _guncelle(is_id, adim=3)
 
@@ -241,7 +241,7 @@ def calistir(is_id):
                     break
                 time.sleep(BEKLEME_SN)
             if not d or d["denetlenen"] < d["secilen"]:
-                return hata("Kapsam doğrulaması tamamlanamadı (Gemini yoğun ya da kota bitti). “Yeniden tara” ile "
+                return hata("Kapsam doğrulaması tamamlanamadı (Claude hız sınırı ya da bakiye sorunu). “Yeniden tara” ile "
                             "kaldığı yerden devam eder.")
             if not d["disinda"] or tur == 2:
                 break
@@ -266,7 +266,7 @@ def calistir(is_id):
                 break
             time.sleep(BEKLEME_SN)
         if not toplam or n < toplam:
-            return hata(f"{dict((a, b) for a, b, _ in ADIMLAR)[anahtar]} tamamlanamadı ({n}/{toplam}); Gemini yoğun "
+            return hata(f"{dict((a, b) for a, b, _ in ADIMLAR)[anahtar]} tamamlanamadı ({n}/{toplam}); Claude hız sınırı "
                         "ya da günlük kota bitti. “Yeniden tara” ile kaldığı yerden devam eder.")
         _guncelle(is_id, adim=adim)
 

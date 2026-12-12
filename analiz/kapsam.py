@@ -62,7 +62,7 @@ def _onceki_karar(session, kategori_id, urun_id, tanim):
 
 def dogrula(kategori):
     """Son ajan çalıştırmasının seçtiği ürünleri denetler. Döner: {"uygun": [...], "belirsiz": [...],
-    "disinda": [...]} (ürün adlarıyla) ya da Gemini kotası bittiyse KotaBitti fırlatır (kaydedilenler kalır)."""
+    "disinda": [...]} (ürün adlarıyla) ya da Claude bakiyesi/hız sınırı sorunu varsa KotaBitti fırlatır (kaydedilenler kalır)."""
     from analiz.musteri_sesi import orneklem
     session = Session()
     try:

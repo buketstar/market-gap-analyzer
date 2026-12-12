@@ -517,8 +517,8 @@ async function sirketRapor(sayfa, k, sekme) {
 }
 
 async function yenidenTara(k, ad) {
-  if (!confirm(t(`“${ad}” pazarı yeniden taransın mı? Yaklaşık 15–25 dakika sürer ve Gemini kotası kullanır.`,
-                 `Rescan the “${ad}” market? It takes about 15–25 minutes and uses Gemini quota.`))) return;
+  if (!confirm(t(`“${ad}” pazarı yeniden taransın mı? Yaklaşık 15–25 dakika sürer ve Claude API kullanır.`,
+                 `Rescan the “${ad}” market? It takes about 15–25 minutes and uses the Claude API.`))) return;
   await analizBaslat(k, null, "sirket");
 }
 
@@ -546,9 +546,9 @@ async function kapsamDuzenle(k, panel, dugme) {
     }
     const ne = yeni ? t("yeni kapsamla", "with the new scope") : t("kapsam KALDIRILARAK (genel kural)", "WITHOUT a scope (general rule)");
     if (!confirm(t(`“${k}” ${ne} yeniden analiz edilsin mi?\n\nTüm ürünler yeni kapsama göre yeniden değerlendirilir, ` +
-                   "ajan ürünleri yeniden seçer. Yaklaşık 15–35 dakika sürer ve Gemini kotası kullanır.",
+                   "ajan ürünleri yeniden seçer. Yaklaşık 15–35 dakika sürer ve Claude API kullanır.",
                    `Re-analyse “${k}” ${ne}?\n\nAll products are re-evaluated against the new scope and the agent picks ` +
-                   "products again. It takes about 15–35 minutes and uses Gemini quota."))) return;
+                   "products again. It takes about 15–35 minutes and uses the Claude API."))) return;
     const c = await api("/api/is", { method: "POST", headers: { "Content-Type": "application/json" },
                                      body: JSON.stringify({ kategori: k, kapsam: yeni, kapsam_degistir: true }) });
     if (c.hata) { doldur(mesaj, c.hata); return; }
@@ -741,9 +741,9 @@ const CIZ = {
       "blind-labelled reviews for insulated mugs and sneakers; this category was run with the same, unchanged code."))];
     return [h("p", { class: "soluk" }, d.kaynak), kutular(d.kutular),
       kart(t("Ölçütler", "Metrics"), t("Kesinlik: model “var” dediğinde ne kadar haklı · duyarlılık: insanın bulduklarının ne kadarını " +
-        "model de buldu · F1: ikisinin harmonik ortalaması. Model eğitilmedi; Gemini talimatla kullanıldı.",
+        "model de buldu · F1: ikisinin harmonik ortalaması. Model eğitilmedi; dil modeli talimatla kullanıldı.",
         "Precision: how often the model is right when it says “yes” · recall: how much of what the human found the " +
-        "model also found · F1: the harmonic mean of the two. No model was trained; Gemini was used with instructions."),
+        "model also found · F1: the harmonic mean of the two. No model was trained; the language model was used with instructions."),
         tablo(d.olcutler)),
       kart(t("Konu başına F1", "F1 per topic"), null, grafik(d.konu), tabloGorunumu(d.konu_tablo)),
       h("p", { class: "soluk" }, t("Not: prompt düzeltmeleri bu yorumlardaki hatalara bakılarak yapıldı ve aynı yorumlarda " +

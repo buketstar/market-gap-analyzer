@@ -5,7 +5,7 @@ Ajan YALNIZCA araştırma kararlarını verir (hangi ürün, hangi platform, ver
 (bkz. not: "Ajan araştırmayı yönetir, analiz sabit hattır"). Sınırları kod koyar, model aşamaz:
 en fazla EN_FAZLA_ADIM model turu, EN_FAZLA_URUN rakip, ürün başına yorum_hedefi yorum.
 
-Gemini function calling elle yürütülür (otomatik çağırma kapalı): her araç çağrısı günlüğe yazılır →
+Claude tool use döngüsü elle yürütülür: her araç çağrısı günlüğe yazılır →
 ajan_calismalari.gunluk (JSONB). Gerçek çalıştırmanın seçimleri rakip_secimleri tablosuna kaydedilir.
 
 Kullanım:
@@ -20,12 +20,14 @@ import re
 import sys
 from collections import Counter, defaultdict
 
-from google.genai import types
+import inspect
+
+from pydantic import create_model
 
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, BASE_DIR)
 from config.database import Session, Yorum, Marka, RakipSecimi, AjanCalismasi, init_db, kategori_al
-from analiz.llm import uret, KotaBitti, HAFIF_ONCE
+from analiz.llm import mesaj, KotaBitti
 from analiz.pazar_haritasi import segmentle, agirlikli_puan, SEGMENTLER, ana_para_birimi
 from scrapers.platformlar import yorum_cek
 from scrapers.yorum_filtresi import sade
@@ -260,23 +262,29 @@ def _kisalt(deger, uzunluk=300):
     return metin if len(metin) <= uzunluk else metin[:uzunluk] + "…"
 
 
+def arac_tanimi(f):
+    """Python metodundan Claude araç tanımı: ad, docstring açıklaması, imzadan JSON şeması."""
+    alanlar = {ad: (p.annotation, ... if p.default is inspect.Parameter.empty else p.default)
+               for ad, p in inspect.signature(f).parameters.items() if ad != "self"}
+    sema = create_model(f.__name__, **alanlar).model_json_schema()
+    sema.pop("title", None)
+    for alan in sema.get("properties", {}).values():
+        alan.pop("title", None)
+    return {"name": f.__name__, "description": inspect.getdoc(f) or f.__name__, "input_schema": sema}
+
+
 def calistir(kategori, yorum_hedefi=30, yorum_cekilsin=True):
     init_db()
     ortam = AjanOrtami(kategori, yorum_hedefi, yorum_cekilsin)
     if not ortam.urunler:
         sys.exit(f"'{kategori}' için temizlenmiş pazar yok. Önce Adım 1–2: pazar_haritasi.py --tara, temizleme.py")
     araclar = {f.__name__: f for f in ortam.araclar()}
-    ayar = types.GenerateContentConfig(
-        system_instruction=SISTEM.format(en_fazla_urun=EN_FAZLA_URUN, ana_pb=ortam.ana_pb,
-                                         en_az_platform=EN_AZ_PLATFORM,
-                                         yorum_adimi=YORUM_ADIMI if yorum_cekilsin else SECIM_ADIMI),
-        tools=list(araclar.values()),
-        automatic_function_calling=types.AutomaticFunctionCallingConfig(disable=True),
-        temperature=0,
-    )
+    sistem = SISTEM.format(en_fazla_urun=EN_FAZLA_URUN, ana_pb=ortam.ana_pb, en_az_platform=EN_AZ_PLATFORM,
+                           yorum_adimi=YORUM_ADIMI if yorum_cekilsin else SECIM_ADIMI)
+    tanimlar = [arac_tanimi(f) for f in araclar.values()]
     gorev = (f"Kategori: {kategori}. Ürün başına yorum hedefi: {yorum_hedefi}. "
              f"Temsili rakip örneklemini oluştur ve yorumlarını topla.")
-    icerik = [types.Content(role="user", parts=[types.Part(text=gorev)])]
+    icerik = [{"role": "user", "content": gorev}]
     baslangic = datetime.datetime.now()
     calisma_id = f"{kategori} {baslangic:%Y-%m-%d %H:%M:%S}"
     gunluk = {"calisma_id": calisma_id, "kategori": kategori, "yorum_hedefi": yorum_hedefi,
@@ -287,26 +295,24 @@ def calistir(kategori, yorum_hedefi=30, yorum_cekilsin=True):
     while adim < EN_FAZLA_ADIM and ortam.biten is None:
         adim += 1
         try:
-            cevap = uret(icerik, ayar, HAFIF_ONCE)  # ajan turu çok istek harcar: güçlü modelin küçük kotasını koru
+            cevap = mesaj(max_tokens=16000, system=sistem, tools=tanimlar, messages=icerik)
         except KotaBitti as e:
             print(f"\n⛔ {e}")
             gunluk["kota_bitti"] = True
             break
-        model_icerigi = cevap.candidates[0].content
-        icerik.append(model_icerigi)  # düşünce imzaları dahil olduğu gibi geri gönderilir
-        metin = " ".join(p.text for p in (model_icerigi.parts or []) if getattr(p, "text", None)).strip()
+        icerik.append({"role": "assistant", "content": cevap.content})  # düşünme blokları dahil olduğu gibi
+        metin = " ".join(b.text for b in cevap.content if b.type == "text").strip()
         if metin:
             print(f"\n💭 {metin[:400]}")
-        cagrilar = cevap.function_calls or []
+        cagrilar = [b for b in cevap.content if b.type == "tool_use"]
         if not cagrilar:
             gunluk["adimlar"].append({"adim": adim, "dusunce": metin, "cagri": None})
-            icerik.append(types.Content(role="user", parts=[types.Part(
-                text="Devam et. Araştırma bittiyse bitir aracını çağır.")]))
+            icerik.append({"role": "user", "content": "Devam et. Araştırma bittiyse bitir aracını çağır."})
             continue
 
         yanitlar = []
         for c in cagrilar:
-            argumanlar = dict(c.args or {})
+            argumanlar = dict(c.input or {})
             try:
                 sonuc = araclar[c.name](**argumanlar) if c.name in araclar else {"hata": f"Bilinmeyen araç: {c.name}"}
             except Exception as e:  # araç hatası ajanı durdurmasın; modele bildirilir
@@ -314,12 +320,13 @@ def calistir(kategori, yorum_hedefi=30, yorum_cekilsin=True):
             print(f"🔧 {c.name}({_kisalt(argumanlar, 120)}) → {_kisalt(sonuc, 160)}")
             gunluk["adimlar"].append({"adim": adim, "dusunce": metin, "cagri": c.name,
                                       "argumanlar": argumanlar, "sonuc": sonuc})
-            yanitlar.append(types.Part.from_function_response(name=c.name, response={"sonuc": sonuc}))
-        icerik.append(types.Content(role="user", parts=yanitlar))
+            yanitlar.append({"type": "tool_result", "tool_use_id": c.id,
+                             "content": json.dumps(sonuc, ensure_ascii=False, default=str)})
+        icerik.append({"role": "user", "content": yanitlar})
 
     # Sonuç
     gunluk["bitis_ozeti"] = ortam.biten or (
-        "Gemini günlük kotası doldu; ajan bitirmeden durdu (seçimler kaydedildi)." if gunluk.get("kota_bitti")
+        "Claude bakiyesi/hız sınırı nedeniyle ajan bitirmeden durdu (seçimler kaydedildi)." if gunluk.get("kota_bitti")
         else f"Adım sınırına ({EN_FAZLA_ADIM}) ulaşıldı, ajan bitirmedi.")
     gunluk["adim_sayisi"] = adim
     gunluk["sure_sn"] = round((datetime.datetime.now() - baslangic).total_seconds())
