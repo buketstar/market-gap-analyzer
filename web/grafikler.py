@@ -434,34 +434,3 @@ def hizmet_radar(temalar, ovgu, sikayet):
                                  angularaxis=dict(gridcolor=IZGARA, linecolor=EKSEN, tickfont=dict(size=12, color=MUREKKEP))))
     return _duzen(fig, 360, showlegend=True, margin=dict(l=70, r=70, t=40, b=30),
                   legend=dict(orientation="h", y=1.08, yanchor="bottom", x=0.5, xanchor="center", font=dict(size=12)))
-
-
-
-# ==== Genel bakış (2026-12-12, premium koyu/açık tema) =================================================================
-def pazar_konum_haritasi(noktalar, koyu=True):
-    """Pazarlar: x = talep (değerlendirme, log), y = rekabet yoğunluğu (talep alan marka sayısı), kabarcık = incelenen yorum,
-    renk yoğunluğu = en büyük fırsatın memnuniyetsizlik oranı (vurgu rengi). Sakin: ince eksen, ızgara yok denecek kadar."""
-    import math
-    yazi = "#9AA3AE" if koyu else "#5B6573"
-    cizgi = "rgba(255,255,255,.07)" if koyu else "rgba(15,23,42,.08)"
-    vurgu = "#2FBF8F" if koyu else "#1F9D7A"
-    en = max((n["yorum"] for n in noktalar), default=1) or 1
-    fig = go.Figure(go.Scatter(
-        x=[n["talep"] for n in noktalar], y=[n["marka"] for n in noktalar], mode="markers+text",
-        text=[n["ad"] for n in noktalar], textposition="top center",
-        textfont=dict(size=12, color="#E8EAED" if koyu else "#0F1720", family=YAZI),
-        marker=dict(size=[16 + 30 * math.sqrt(n["yorum"] / en) for n in noktalar],
-                    color=[n["guc"] for n in noktalar], cmin=0, cmax=0.6,
-                    colorscale=[[0, "rgba(47,191,143,.18)" if koyu else "rgba(31,157,122,.15)"], [1, vurgu]],
-                    line=dict(color=vurgu, width=1)),
-        customdata=[n["anahtar"] for n in noktalar], hovertext=[n["hover"] for n in noktalar], hoverinfo="text", cliponaxis=False))
-    fig.update_layout(height=320, margin=dict(l=8, r=16, t=16, b=8), paper_bgcolor="rgba(0,0,0,0)",
-                      plot_bgcolor="rgba(0,0,0,0)", font=dict(family=YAZI, size=12, color=yazi), showlegend=False,
-                      dragmode=False, separators=T(",.", ".,"),
-                      hoverlabel=dict(bgcolor="#1A1E24" if koyu else "#FFFFFF", bordercolor=cizgi,
-                                      font=dict(family=YAZI, color="#E8EAED" if koyu else "#0F1720")))
-    fig.update_xaxes(type="log", dtick=1, tickformat=",.0f", title_text=T("Talep (değerlendirme, log ölçek) →", "Demand (ratings, log scale) →"),
-                     gridcolor=cizgi, zeroline=False, showline=False, tickfont=dict(color=yazi), fixedrange=True)
-    fig.update_yaxes(title_text=T("Rekabet yoğunluğu (marka sayısı) →", "Competition density (brands) →"),
-                     gridcolor=cizgi, zeroline=False, showline=False, tickfont=dict(color=yazi), fixedrange=True)
-    return fig
