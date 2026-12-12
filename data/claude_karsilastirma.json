@@ -1,0 +1,2897 @@
+{
+ "sonuc": {
+  "spor ayakkabı": {
+   "liste_id": 2,
+   "gemini": {
+    "n": 61,
+    "sikayet_var": 0.91,
+    "konu_tespiti": 0.63,
+    "konu_duygu": 0.59,
+    "olumsuz_sinifi": 0.51,
+    "duygu_dogrulugu": 0.93,
+    "satici_tarama": 0.89,
+    "konu_kesinlik": 0.87,
+    "konu_duyarlilik": 0.5
+   },
+   "claude": {
+    "n": 61,
+    "sikayet_var": 0.98,
+    "konu_tespiti": 0.65,
+    "konu_duygu": 0.61,
+    "olumsuz_sinifi": 0.58,
+    "duygu_dogrulugu": 0.95,
+    "satici_tarama": 0.73,
+    "konu_kesinlik": 0.85,
+    "konu_duyarlilik": 0.52
+   }
+  },
+  "termos bardak": {
+   "liste_id": 3,
+   "gemini": {
+    "n": 50,
+    "sikayet_var": 0.95,
+    "konu_tespiti": 0.83,
+    "konu_duygu": 0.81,
+    "olumsuz_sinifi": 0.83,
+    "duygu_dogrulugu": 0.97,
+    "satici_tarama": 0.8,
+    "konu_kesinlik": 0.82,
+    "konu_duyarlilik": 0.84
+   },
+   "claude": {
+    "n": 50,
+    "sikayet_var": 0.91,
+    "konu_tespiti": 0.86,
+    "konu_duygu": 0.85,
+    "olumsuz_sinifi": 0.75,
+    "duygu_dogrulugu": 0.99,
+    "satici_tarama": 0.8,
+    "konu_kesinlik": 0.85,
+    "konu_duyarlilik": 0.86
+   }
+  }
+ },
+ "claude_etiketleri": {
+  "spor ayakkabı": {
+   "etiketler": [
+    {
+     "yorum_id": 568,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 569,
+     "urunle_ilgili": true,
+     "sikayet_turu": [
+      "kargo"
+     ],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 572,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 578,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 579,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 599,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 600,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 601,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 602,
+     "urunle_ilgili": true,
+     "sikayet_turu": [
+      "satıcı",
+      "ürün"
+     ],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 609,
+     "urunle_ilgili": true,
+     "sikayet_turu": [
+      "ürün"
+     ],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 611,
+     "urunle_ilgili": true,
+     "sikayet_turu": [
+      "satıcı",
+      "ürün"
+     ],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 612,
+     "urunle_ilgili": true,
+     "sikayet_turu": [
+      "ürün"
+     ],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 810,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 811,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 813,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 816,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 823,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 826,
+     "urunle_ilgili": true,
+     "sikayet_turu": [
+      "ürün"
+     ],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 828,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 832,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 835,
+     "urunle_ilgili": true,
+     "sikayet_turu": [
+      "ürün"
+     ],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 837,
+     "urunle_ilgili": true,
+     "sikayet_turu": [
+      "ürün"
+     ],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 838,
+     "urunle_ilgili": true,
+     "sikayet_turu": [
+      "ürün"
+     ],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 839,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 841,
+     "urunle_ilgili": true,
+     "sikayet_turu": [
+      "ürün"
+     ],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 842,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 849,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 850,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 851,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 852,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 859,
+     "urunle_ilgili": true,
+     "sikayet_turu": [
+      "satıcı",
+      "ürün"
+     ],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 861,
+     "urunle_ilgili": true,
+     "sikayet_turu": [
+      "ürün"
+     ],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 863,
+     "urunle_ilgili": true,
+     "sikayet_turu": [
+      "ürün"
+     ],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 864,
+     "urunle_ilgili": true,
+     "sikayet_turu": [
+      "ürün"
+     ],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 865,
+     "urunle_ilgili": true,
+     "sikayet_turu": [
+      "ürün"
+     ],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 866,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 867,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 868,
+     "urunle_ilgili": true,
+     "sikayet_turu": [
+      "ürün"
+     ],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 869,
+     "urunle_ilgili": true,
+     "sikayet_turu": [
+      "satıcı",
+      "ürün"
+     ],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 873,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 874,
+     "urunle_ilgili": true,
+     "sikayet_turu": [
+      "ürün"
+     ],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 875,
+     "urunle_ilgili": true,
+     "sikayet_turu": [
+      "ürün"
+     ],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 876,
+     "urunle_ilgili": true,
+     "sikayet_turu": [
+      "ürün"
+     ],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 880,
+     "urunle_ilgili": true,
+     "sikayet_turu": [
+      "satıcı",
+      "ürün"
+     ],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 885,
+     "urunle_ilgili": true,
+     "sikayet_turu": [
+      "kargo"
+     ],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 886,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 889,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 894,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 895,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 899,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 904,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 905,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 907,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 908,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 909,
+     "urunle_ilgili": true,
+     "sikayet_turu": [
+      "ürün"
+     ],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 910,
+     "urunle_ilgili": true,
+     "sikayet_turu": [
+      "ürün"
+     ],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 918,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 922,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 923,
+     "urunle_ilgili": true,
+     "sikayet_turu": [
+      "satıcı",
+      "ürün"
+     ],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 930,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 931,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    }
+   ],
+   "konular": [
+    {
+     "yorum_id": 609,
+     "konu": "Beden ve Kalıp Uyumu",
+     "duygu": "olumsuz",
+     "kanit": "Kalıp biraz dar, 1 numara büyük alındı"
+    },
+    {
+     "yorum_id": 612,
+     "konu": "Beden ve Kalıp Uyumu",
+     "duygu": "olumsuz",
+     "kanit": "Yarım numara büyük alındı, yine olmadı"
+    },
+    {
+     "yorum_id": 810,
+     "konu": "Beden ve Kalıp Uyumu",
+     "duygu": "olumlu",
+     "kanit": "Tam kalıp ve duruşu harika"
+    },
+    {
+     "yorum_id": 811,
+     "konu": "Beden ve Kalıp Uyumu",
+     "duygu": "olumlu",
+     "kanit": "Kendi numaranızı alın"
+    },
+    {
+     "yorum_id": 826,
+     "konu": "Beden ve Kalıp Uyumu",
+     "duygu": "olumsuz",
+     "kanit": "42 giydiği halde 43 de olmadı"
+    },
+    {
+     "yorum_id": 832,
+     "konu": "Beden ve Kalıp Uyumu",
+     "duygu": "olumlu",
+     "kanit": "Ayağına tam oturmuştu"
+    },
+    {
+     "yorum_id": 835,
+     "konu": "Beden ve Kalıp Uyumu",
+     "duygu": "olumsuz",
+     "kanit": "Kalıp dar, ayağı sıkıyor"
+    },
+    {
+     "yorum_id": 841,
+     "konu": "Beden ve Kalıp Uyumu",
+     "duygu": "olumlu",
+     "kanit": "Tam kalıp"
+    },
+    {
+     "yorum_id": 842,
+     "konu": "Beden ve Kalıp Uyumu",
+     "duygu": "olumlu",
+     "kanit": "38 aldım, tam oldu"
+    },
+    {
+     "yorum_id": 850,
+     "konu": "Beden ve Kalıp Uyumu",
+     "duygu": "olumlu",
+     "kanit": "Tam beden alabilirsiniz"
+    },
+    {
+     "yorum_id": 852,
+     "konu": "Beden ve Kalıp Uyumu",
+     "duygu": "olumlu",
+     "kanit": "Kendi numaranızı sipariş edin"
+    },
+    {
+     "yorum_id": 861,
+     "konu": "Beden ve Kalıp Uyumu",
+     "duygu": "olumsuz",
+     "kanit": "Ucu daralan kalıp"
+    },
+    {
+     "yorum_id": 863,
+     "konu": "Beden ve Kalıp Uyumu",
+     "duygu": "olumsuz",
+     "kanit": "Numara küçük geldi, kalıp dar"
+    },
+    {
+     "yorum_id": 864,
+     "konu": "Beden ve Kalıp Uyumu",
+     "duygu": "olumsuz",
+     "kanit": "Kalıp dar, bir numara büyük alınmalı"
+    },
+    {
+     "yorum_id": 868,
+     "konu": "Beden ve Kalıp Uyumu",
+     "duygu": "olumsuz",
+     "kanit": "Kalıp çok küçük, 2 numara büyük seçilmeli"
+    },
+    {
+     "yorum_id": 869,
+     "konu": "Beden ve Kalıp Uyumu",
+     "duygu": "olumsuz",
+     "kanit": "44 istendi 43,5 geldi, ayakkabı kısa"
+    },
+    {
+     "yorum_id": 875,
+     "konu": "Beden ve Kalıp Uyumu",
+     "duygu": "olumsuz",
+     "kanit": "43,5 numara olmasına rağmen sıktı, kalıp dar"
+    },
+    {
+     "yorum_id": 886,
+     "konu": "Beden ve Kalıp Uyumu",
+     "duygu": "nötr",
+     "kanit": "Yarım numara büyük alınabilir"
+    },
+    {
+     "yorum_id": 889,
+     "konu": "Beden ve Kalıp Uyumu",
+     "duygu": "olumlu",
+     "kanit": "Tam numara alınabilir"
+    },
+    {
+     "yorum_id": 894,
+     "konu": "Beden ve Kalıp Uyumu",
+     "duygu": "olumlu",
+     "kanit": "Tam numara alınabilir"
+    },
+    {
+     "yorum_id": 904,
+     "konu": "Beden ve Kalıp Uyumu",
+     "duygu": "olumlu",
+     "kanit": "Kalıp mükemmel"
+    },
+    {
+     "yorum_id": 907,
+     "konu": "Beden ve Kalıp Uyumu",
+     "duygu": "olumlu",
+     "kanit": "Ayağa iyi oturuyor"
+    },
+    {
+     "yorum_id": 909,
+     "konu": "Beden ve Kalıp Uyumu",
+     "duygu": "olumsuz",
+     "kanit": "Beden dar, parmaklar ezilir"
+    },
+    {
+     "yorum_id": 918,
+     "konu": "Beden ve Kalıp Uyumu",
+     "duygu": "olumlu",
+     "kanit": "41 yerine 43 aldı, tam oldu, standart kalıp"
+    },
+    {
+     "yorum_id": 922,
+     "konu": "Beden ve Kalıp Uyumu",
+     "duygu": "olumlu",
+     "kanit": "Ayağı iyi sarıyor, numara mükemmel"
+    },
+    {
+     "yorum_id": 923,
+     "konu": "Beden ve Kalıp Uyumu",
+     "duygu": "olumlu",
+     "kanit": "42 giyiyor, 44 aldı, tam oldu"
+    },
+    {
+     "yorum_id": 931,
+     "konu": "Beden ve Kalıp Uyumu",
+     "duygu": "olumlu",
+     "kanit": "Ayağa tam oturuyor; iki numara büyük alınmasını öneriyor."
+    },
+    {
+     "yorum_id": 572,
+     "konu": "Rahatlık ve Konfor",
+     "duygu": "olumlu",
+     "kanit": "Ayakkabı rahat"
+    },
+    {
+     "yorum_id": 811,
+     "konu": "Rahatlık ve Konfor",
+     "duygu": "olumlu",
+     "kanit": "Çok rahat"
+    },
+    {
+     "yorum_id": 813,
+     "konu": "Rahatlık ve Konfor",
+     "duygu": "olumlu",
+     "kanit": "Rahat"
+    },
+    {
+     "yorum_id": 832,
+     "konu": "Rahatlık ve Konfor",
+     "duygu": "olumlu",
+     "kanit": "Rahattı"
+    },
+    {
+     "yorum_id": 841,
+     "konu": "Rahatlık ve Konfor",
+     "duygu": "olumlu",
+     "kanit": "Çok rahat"
+    },
+    {
+     "yorum_id": 849,
+     "konu": "Rahatlık ve Konfor",
+     "duygu": "olumlu",
+     "kanit": "Giydiği en rahat ayakkabı"
+    },
+    {
+     "yorum_id": 850,
+     "konu": "Rahatlık ve Konfor",
+     "duygu": "olumlu",
+     "kanit": "Çok rahat"
+    },
+    {
+     "yorum_id": 851,
+     "konu": "Rahatlık ve Konfor",
+     "duygu": "olumlu",
+     "kanit": "Çok rahat bir ayakkabı"
+    },
+    {
+     "yorum_id": 865,
+     "konu": "Rahatlık ve Konfor",
+     "duygu": "olumsuz",
+     "kanit": "Taban sert, rahat değil"
+    },
+    {
+     "yorum_id": 867,
+     "konu": "Rahatlık ve Konfor",
+     "duygu": "olumlu",
+     "kanit": "Gayet rahat"
+    },
+    {
+     "yorum_id": 874,
+     "konu": "Rahatlık ve Konfor",
+     "duygu": "olumsuz",
+     "kanit": "Yürürken topuk hareket ediyor, rahat değil"
+    },
+    {
+     "yorum_id": 886,
+     "konu": "Rahatlık ve Konfor",
+     "duygu": "olumlu",
+     "kanit": "İnanılmaz yumuşak ve rahat"
+    },
+    {
+     "yorum_id": 889,
+     "konu": "Rahatlık ve Konfor",
+     "duygu": "olumlu",
+     "kanit": "Çok rahat"
+    },
+    {
+     "yorum_id": 904,
+     "konu": "Rahatlık ve Konfor",
+     "duygu": "olumlu",
+     "kanit": "Çok rahat"
+    },
+    {
+     "yorum_id": 907,
+     "konu": "Rahatlık ve Konfor",
+     "duygu": "olumlu",
+     "kanit": "Antrenman için rahat"
+    },
+    {
+     "yorum_id": 910,
+     "konu": "Rahatlık ve Konfor",
+     "duygu": "olumsuz",
+     "kanit": "Uzun saatler kullanım için rahat değil"
+    },
+    {
+     "yorum_id": 918,
+     "konu": "Rahatlık ve Konfor",
+     "duygu": "olumlu",
+     "kanit": "Gün boyu ayakta çok rahat"
+    },
+    {
+     "yorum_id": 922,
+     "konu": "Rahatlık ve Konfor",
+     "duygu": "olumlu",
+     "kanit": "Çok hafif, rahat, iyi amortisman"
+    },
+    {
+     "yorum_id": 923,
+     "konu": "Rahatlık ve Konfor",
+     "duygu": "olumlu",
+     "kanit": "12 km yürüyüşte rahatsızlık hissetmedi"
+    },
+    {
+     "yorum_id": 923,
+     "konu": "Rahatlık ve Konfor",
+     "duygu": "olumsuz",
+     "kanit": "Dil kısmı biraz sert"
+    },
+    {
+     "yorum_id": 930,
+     "konu": "Rahatlık ve Konfor",
+     "duygu": "olumlu",
+     "kanit": "Çok hafif, 184 gr"
+    },
+    {
+     "yorum_id": 930,
+     "konu": "Rahatlık ve Konfor",
+     "duygu": "olumlu",
+     "kanit": "Uzun mesafe koşuya uygun"
+    },
+    {
+     "yorum_id": 931,
+     "konu": "Rahatlık ve Konfor",
+     "duygu": "olumlu",
+     "kanit": "Hafif ve amortisman mükemmel."
+    },
+    {
+     "yorum_id": 579,
+     "konu": "Kalite ve Dayanıklılık",
+     "duygu": "olumlu",
+     "kanit": "Ürün kalitesi çok güzel"
+    },
+    {
+     "yorum_id": 601,
+     "konu": "Kalite ve Dayanıklılık",
+     "duygu": "olumlu",
+     "kanit": "Kaliteli klasik samba"
+    },
+    {
+     "yorum_id": 602,
+     "konu": "Kalite ve Dayanıklılık",
+     "duygu": "olumsuz",
+     "kanit": "Tekinin derisi kırışık, ürün defolu"
+    },
+    {
+     "yorum_id": 611,
+     "konu": "Kalite ve Dayanıklılık",
+     "duygu": "olumsuz",
+     "kanit": "İki üründe de defo, sürekli deformasyon var"
+    },
+    {
+     "yorum_id": 813,
+     "konu": "Kalite ve Dayanıklılık",
+     "duygu": "olumlu",
+     "kanit": "Kaliteli"
+    },
+    {
+     "yorum_id": 823,
+     "konu": "Kalite ve Dayanıklılık",
+     "duygu": "olumlu",
+     "kanit": "Çok kaliteli"
+    },
+    {
+     "yorum_id": 837,
+     "konu": "Kalite ve Dayanıklılık",
+     "duygu": "olumsuz",
+     "kanit": "Ürünün kalitesini beğenmedim"
+    },
+    {
+     "yorum_id": 838,
+     "konu": "Kalite ve Dayanıklılık",
+     "duygu": "olumsuz",
+     "kanit": "Çok kaliteli değil, idare eder"
+    },
+    {
+     "yorum_id": 839,
+     "konu": "Kalite ve Dayanıklılık",
+     "duygu": "olumlu",
+     "kanit": "Kaliteli"
+    },
+    {
+     "yorum_id": 841,
+     "konu": "Kalite ve Dayanıklılık",
+     "duygu": "olumsuz",
+     "kanit": "6. giyişte yırtıldı, krem yerleri sarardı"
+    },
+    {
+     "yorum_id": 850,
+     "konu": "Kalite ve Dayanıklılık",
+     "duygu": "olumlu",
+     "kanit": "Çok kaliteli"
+    },
+    {
+     "yorum_id": 859,
+     "konu": "Kalite ve Dayanıklılık",
+     "duygu": "olumsuz",
+     "kanit": "1 ay sonra ayakkabı yırtıldı"
+    },
+    {
+     "yorum_id": 861,
+     "konu": "Kalite ve Dayanıklılık",
+     "duygu": "olumsuz",
+     "kanit": "Çok dayanıklı görünmedi"
+    },
+    {
+     "yorum_id": 869,
+     "konu": "Kalite ve Dayanıklılık",
+     "duygu": "olumlu",
+     "kanit": "Kaliteli"
+    },
+    {
+     "yorum_id": 874,
+     "konu": "Kalite ve Dayanıklılık",
+     "duygu": "olumsuz",
+     "kanit": "Topuk destek kısmı suni deri, kumaş değil"
+    },
+    {
+     "yorum_id": 880,
+     "konu": "Kalite ve Dayanıklılık",
+     "duygu": "olumsuz",
+     "kanit": "Ürün defolu çıktı"
+    },
+    {
+     "yorum_id": 905,
+     "konu": "Kalite ve Dayanıklılık",
+     "duygu": "olumlu",
+     "kanit": "Kaliteli"
+    },
+    {
+     "yorum_id": 931,
+     "konu": "Kalite ve Dayanıklılık",
+     "duygu": "olumlu",
+     "kanit": "İşçilik iyi."
+    },
+    {
+     "yorum_id": 832,
+     "konu": "Fiyat ve Performans",
+     "duygu": "olumlu",
+     "kanit": "Fiyat performans tam"
+    },
+    {
+     "yorum_id": 838,
+     "konu": "Fiyat ve Performans",
+     "duygu": "olumlu",
+     "kanit": "F/P ürünü"
+    },
+    {
+     "yorum_id": 852,
+     "konu": "Fiyat ve Performans",
+     "duygu": "olumlu",
+     "kanit": "Fiyat performans çok iyi"
+    },
+    {
+     "yorum_id": 867,
+     "konu": "Fiyat ve Performans",
+     "duygu": "olumlu",
+     "kanit": "Fiyat performans çok iyi"
+    },
+    {
+     "yorum_id": 905,
+     "konu": "Fiyat ve Performans",
+     "duygu": "olumlu",
+     "kanit": "İyi fiyat"
+    },
+    {
+     "yorum_id": 918,
+     "konu": "Fiyat ve Performans",
+     "duygu": "olumlu",
+     "kanit": "Mükemmel fiyat performans oranı"
+    },
+    {
+     "yorum_id": 922,
+     "konu": "Fiyat ve Performans",
+     "duygu": "olumlu",
+     "kanit": "Fiyatına göre çok değerli"
+    },
+    {
+     "yorum_id": 923,
+     "konu": "Fiyat ve Performans",
+     "duygu": "olumlu",
+     "kanit": "160,00 ödedi, değer"
+    },
+    {
+     "yorum_id": 886,
+     "konu": "Orijinallik",
+     "duygu": "olumlu",
+     "kanit": "Buçuklu numara satılıyorsa orijinal, çakma değil"
+    },
+    {
+     "yorum_id": 895,
+     "konu": "Orijinallik",
+     "duygu": "olumlu",
+     "kanit": "Orijinal ürün"
+    },
+    {
+     "yorum_id": 579,
+     "konu": "Tasarım ve Görünüm",
+     "duygu": "olumlu",
+     "kanit": "Tam görseldeki gibi"
+    },
+    {
+     "yorum_id": 813,
+     "konu": "Tasarım ve Görünüm",
+     "duygu": "olumlu",
+     "kanit": "Güzel ve şık"
+    },
+    {
+     "yorum_id": 841,
+     "konu": "Tasarım ve Görünüm",
+     "duygu": "olumlu",
+     "kanit": "Görüntüsü ve rengi harika"
+    },
+    {
+     "yorum_id": 849,
+     "konu": "Tasarım ve Görünüm",
+     "duygu": "olumlu",
+     "kanit": "Tüm renklerini alacağım"
+    },
+    {
+     "yorum_id": 863,
+     "konu": "Tasarım ve Görünüm",
+     "duygu": "olumlu",
+     "kanit": "Ayakkabı güzel"
+    },
+    {
+     "yorum_id": 864,
+     "konu": "Tasarım ve Görünüm",
+     "duygu": "olumlu",
+     "kanit": "Ayakkabı güzel"
+    },
+    {
+     "yorum_id": 876,
+     "konu": "Tasarım ve Görünüm",
+     "duygu": "olumsuz",
+     "kanit": "Renk tonu farkı var"
+    },
+    {
+     "yorum_id": 885,
+     "konu": "Tasarım ve Görünüm",
+     "duygu": "olumlu",
+     "kanit": "Ayakkabı güzel"
+    },
+    {
+     "yorum_id": 886,
+     "konu": "Tasarım ve Görünüm",
+     "duygu": "olumlu",
+     "kanit": "Nadir bulunan bir renk"
+    },
+    {
+     "yorum_id": 889,
+     "konu": "Tasarım ve Görünüm",
+     "duygu": "olumlu",
+     "kanit": "Çok güzel"
+    },
+    {
+     "yorum_id": 894,
+     "konu": "Tasarım ve Görünüm",
+     "duygu": "olumlu",
+     "kanit": "Çok güzel, rengi çok tatlı"
+    },
+    {
+     "yorum_id": 904,
+     "konu": "Tasarım ve Görünüm",
+     "duygu": "olumlu",
+     "kanit": "Rengi çok hoş"
+    },
+    {
+     "yorum_id": 823,
+     "konu": "Kargo ve Teslimat",
+     "duygu": "olumlu",
+     "kanit": "Kargo çok hızlı"
+    },
+    {
+     "yorum_id": 866,
+     "konu": "Kargo ve Teslimat",
+     "duygu": "olumlu",
+     "kanit": "Hızlı kargoyla 3 günde geldi"
+    },
+    {
+     "yorum_id": 923,
+     "konu": "Kargo ve Teslimat",
+     "duygu": "olumlu",
+     "kanit": "11 günde ulaştı, takip düzgün işledi"
+    },
+    {
+     "yorum_id": 931,
+     "konu": "Kargo ve Teslimat",
+     "duygu": "nötr",
+     "kanit": "15 günde Pará'ya ulaştı."
+    },
+    {
+     "yorum_id": 569,
+     "konu": "Paketleme ve Ambalaj",
+     "duygu": "olumsuz",
+     "kanit": "Kargo poşeti açılmış ve yırtılmış"
+    },
+    {
+     "yorum_id": 885,
+     "konu": "Paketleme ve Ambalaj",
+     "duygu": "olumsuz",
+     "kanit": "Kutu ezilmiş halde geldi"
+    },
+    {
+     "yorum_id": 923,
+     "konu": "Paketleme ve Ambalaj",
+     "duygu": "olumsuz",
+     "kanit": "Kutusu yok, plastik ve baloncuklu poşetle geldi"
+    },
+    {
+     "yorum_id": 602,
+     "konu": "Satıcı ve Hizmet",
+     "duygu": "olumsuz",
+     "kanit": "İndirimli diye defolu ürün gönderilmiş"
+    },
+    {
+     "yorum_id": 611,
+     "konu": "Satıcı ve Hizmet",
+     "duygu": "olumsuz",
+     "kanit": "İndirim ayağına defolu ayakkabı satılıyor"
+    },
+    {
+     "yorum_id": 823,
+     "konu": "Satıcı ve Hizmet",
+     "duygu": "olumlu",
+     "kanit": "Satıcıya teşekkür ederim"
+    },
+    {
+     "yorum_id": 859,
+     "konu": "Satıcı ve Hizmet",
+     "duygu": "olumsuz",
+     "kanit": "1 ay dolduğu için iade süreci başlatılamıyor"
+    },
+    {
+     "yorum_id": 869,
+     "konu": "Satıcı ve Hizmet",
+     "duygu": "olumsuz",
+     "kanit": "Yanlış numara gönderildi, iade edilecek"
+    },
+    {
+     "yorum_id": 880,
+     "konu": "Satıcı ve Hizmet",
+     "duygu": "olumsuz",
+     "kanit": "Sattıkları ürünün arkasında durmuyorlar"
+    },
+    {
+     "yorum_id": 923,
+     "konu": "Satıcı ve Hizmet",
+     "duygu": "olumlu",
+     "kanit": "Satıcı tavsiye edilir"
+    },
+    {
+     "yorum_id": 931,
+     "konu": "Satıcı ve Hizmet",
+     "duygu": "olumlu",
+     "kanit": "Her şey tam geldi, güvenilir."
+    },
+    {
+     "yorum_id": 568,
+     "konu": "Genel Memnuniyet",
+     "duygu": "olumlu",
+     "kanit": "Çok beğendim harikaa"
+    },
+    {
+     "yorum_id": 578,
+     "konu": "Genel Memnuniyet",
+     "duygu": "olumlu",
+     "kanit": "Eşime aldık çok beğendi"
+    },
+    {
+     "yorum_id": 599,
+     "konu": "Genel Memnuniyet",
+     "duygu": "olumlu",
+     "kanit": "Güzel ürün"
+    },
+    {
+     "yorum_id": 600,
+     "konu": "Genel Memnuniyet",
+     "duygu": "olumlu",
+     "kanit": "Ürünü beğendim"
+    },
+    {
+     "yorum_id": 816,
+     "konu": "Genel Memnuniyet",
+     "duygu": "olumlu",
+     "kanit": "Ürünü çok beğendim, tavsiye ederim"
+    },
+    {
+     "yorum_id": 828,
+     "konu": "Genel Memnuniyet",
+     "duygu": "olumlu",
+     "kanit": "Ürün güzel"
+    },
+    {
+     "yorum_id": 873,
+     "konu": "Genel Memnuniyet",
+     "duygu": "olumlu",
+     "kanit": "Güzel ürün"
+    },
+    {
+     "yorum_id": 899,
+     "konu": "Genel Memnuniyet",
+     "duygu": "olumlu",
+     "kanit": "Harika ayakkabı"
+    },
+    {
+     "yorum_id": 908,
+     "konu": "Genel Memnuniyet",
+     "duygu": "olumlu",
+     "kanit": "İyi ürün"
+    }
+   ],
+   "satici": [
+    {
+     "yorum_id": 568,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    },
+    {
+     "yorum_id": 569,
+     "sorunlar": [
+      "kullanılmış veya açılmış ürün",
+      "özensiz paketleme"
+     ],
+     "duygu": "olumsuz",
+     "kanit": "Kargo poşeti yırtılmış, ürün açılmış olabilir"
+    },
+    {
+     "yorum_id": 572,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    },
+    {
+     "yorum_id": 578,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    },
+    {
+     "yorum_id": 579,
+     "sorunlar": [],
+     "duygu": "olumlu",
+     "kanit": "Tam görseldeki gibi, ilanla birebir ürün"
+    },
+    {
+     "yorum_id": 599,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    },
+    {
+     "yorum_id": 600,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    },
+    {
+     "yorum_id": 601,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    },
+    {
+     "yorum_id": 602,
+     "sorunlar": [
+      "hasarlı veya kusurlu gönderim"
+     ],
+     "duygu": "olumsuz",
+     "kanit": "Ayakkabının derisi kırışık, defolu geldi"
+    },
+    {
+     "yorum_id": 609,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    },
+    {
+     "yorum_id": 611,
+     "sorunlar": [
+      "hasarlı veya kusurlu gönderim"
+     ],
+     "duygu": "olumsuz",
+     "kanit": "İki kez aldı, ikisi de defolu geldi"
+    },
+    {
+     "yorum_id": 612,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    },
+    {
+     "yorum_id": 810,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    },
+    {
+     "yorum_id": 811,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    },
+    {
+     "yorum_id": 813,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    },
+    {
+     "yorum_id": 816,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    },
+    {
+     "yorum_id": 823,
+     "sorunlar": [],
+     "duygu": "olumlu",
+     "kanit": "Kargo çok hızlı, satıcıya teşekkür ediyor"
+    },
+    {
+     "yorum_id": 826,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    },
+    {
+     "yorum_id": 828,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    },
+    {
+     "yorum_id": 832,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    },
+    {
+     "yorum_id": 835,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    },
+    {
+     "yorum_id": 837,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    },
+    {
+     "yorum_id": 838,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    },
+    {
+     "yorum_id": 839,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    },
+    {
+     "yorum_id": 841,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    },
+    {
+     "yorum_id": 842,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    },
+    {
+     "yorum_id": 849,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    },
+    {
+     "yorum_id": 850,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    },
+    {
+     "yorum_id": 851,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    },
+    {
+     "yorum_id": 852,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    },
+    {
+     "yorum_id": 859,
+     "sorunlar": [
+      "iade, değişim, garanti sorunu"
+     ],
+     "duygu": "olumsuz",
+     "kanit": "1 ay dolduğu için iade süreci başlatamıyorum"
+    },
+    {
+     "yorum_id": 861,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    },
+    {
+     "yorum_id": 863,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    },
+    {
+     "yorum_id": 864,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    },
+    {
+     "yorum_id": 865,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    },
+    {
+     "yorum_id": 866,
+     "sorunlar": [],
+     "duygu": "olumlu",
+     "kanit": "3 günde hızlı kargoyla geldi, memnunum"
+    },
+    {
+     "yorum_id": 867,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    },
+    {
+     "yorum_id": 868,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    },
+    {
+     "yorum_id": 869,
+     "sorunlar": [
+      "yanlış veya eksik ürün"
+     ],
+     "duygu": "olumsuz",
+     "kanit": "44 söyledim, 43.5 numara geldi"
+    },
+    {
+     "yorum_id": 873,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    },
+    {
+     "yorum_id": 874,
+     "sorunlar": [],
+     "duygu": "olumlu",
+     "kanit": "Mağaza ilgili; iç topuk desteği sunî deri"
+    },
+    {
+     "yorum_id": 875,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    },
+    {
+     "yorum_id": 876,
+     "sorunlar": [
+      "ilanla uyumsuz ürün"
+     ],
+     "duygu": "nötr",
+     "kanit": "Renk ton farkı var, başka sıkıntı yok"
+    },
+    {
+     "yorum_id": 880,
+     "sorunlar": [
+      "hasarlı veya kusurlu gönderim",
+      "ilgisizlik ve iletişim"
+     ],
+     "duygu": "olumsuz",
+     "kanit": "Ürün defolu çıktı, satıcı arkasında durmuyor"
+    },
+    {
+     "yorum_id": 885,
+     "sorunlar": [
+      "özensiz paketleme"
+     ],
+     "duygu": "olumsuz",
+     "kanit": "Kutu ezilmiş halde geldi"
+    },
+    {
+     "yorum_id": 886,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    },
+    {
+     "yorum_id": 889,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    },
+    {
+     "yorum_id": 894,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    },
+    {
+     "yorum_id": 895,
+     "sorunlar": [],
+     "duygu": "olumlu",
+     "kanit": "Orijinal ürün"
+    },
+    {
+     "yorum_id": 899,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    },
+    {
+     "yorum_id": 904,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    },
+    {
+     "yorum_id": 905,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    },
+    {
+     "yorum_id": 907,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    },
+    {
+     "yorum_id": 908,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    },
+    {
+     "yorum_id": 909,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    },
+    {
+     "yorum_id": 910,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    },
+    {
+     "yorum_id": 918,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    },
+    {
+     "yorum_id": 922,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    },
+    {
+     "yorum_id": 923,
+     "sorunlar": [
+      "özensiz paketleme"
+     ],
+     "duygu": "olumlu",
+     "kanit": "Satıcı önerildi; kutusuz, plastik poşetle gönderilmiş"
+    },
+    {
+     "yorum_id": 930,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    },
+    {
+     "yorum_id": 931,
+     "sorunlar": [],
+     "duygu": "olumlu",
+     "kanit": "Her şey eksiksiz geldi, 15 günde Pará'ya ulaştı."
+    }
+   ]
+  },
+  "termos bardak": {
+   "etiketler": [
+    {
+     "yorum_id": 315,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 316,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 319,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 326,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 327,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 329,
+     "urunle_ilgili": true,
+     "sikayet_turu": [
+      "ürün"
+     ],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 643,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 645,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 649,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 655,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 656,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 659,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 666,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 667,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 668,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 669,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 675,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 676,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 677,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 685,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 688,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 689,
+     "urunle_ilgili": true,
+     "sikayet_turu": [
+      "kargo",
+      "satıcı",
+      "ürün"
+     ],
+     "puan_celiskisi": true,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 692,
+     "urunle_ilgili": true,
+     "sikayet_turu": [
+      "kargo"
+     ],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 697,
+     "urunle_ilgili": true,
+     "sikayet_turu": [
+      "kargo"
+     ],
+     "puan_celiskisi": true,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 698,
+     "urunle_ilgili": true,
+     "sikayet_turu": [
+      "satıcı",
+      "ürün"
+     ],
+     "puan_celiskisi": true,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 702,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 704,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 705,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 707,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 710,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 717,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 737,
+     "urunle_ilgili": true,
+     "sikayet_turu": [
+      "ürün"
+     ],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 738,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 740,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 741,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 743,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 750,
+     "urunle_ilgili": true,
+     "sikayet_turu": [
+      "ürün"
+     ],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 751,
+     "urunle_ilgili": true,
+     "sikayet_turu": [
+      "ürün"
+     ],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 752,
+     "urunle_ilgili": true,
+     "sikayet_turu": [
+      "ürün"
+     ],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 753,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 754,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 760,
+     "urunle_ilgili": true,
+     "sikayet_turu": [
+      "kargo"
+     ],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 762,
+     "urunle_ilgili": true,
+     "sikayet_turu": [
+      "ürün"
+     ],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 763,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 767,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 770,
+     "urunle_ilgili": true,
+     "sikayet_turu": [
+      "ürün"
+     ],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 772,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 774,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 775,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "yorum_id": 777,
+     "urunle_ilgili": true,
+     "sikayet_turu": [],
+     "puan_celiskisi": false,
+     "model": "claude-haiku-5-5"
+    }
+   ],
+   "konular": [
+    {
+     "yorum_id": 316,
+     "konu": "Sıcak ve Soğuk Tutma",
+     "duygu": "olumlu",
+     "kanit": "saat 10'a kadar sıcak kalıyor"
+    },
+    {
+     "yorum_id": 319,
+     "konu": "Sıcak ve Soğuk Tutma",
+     "duygu": "olumlu",
+     "kanit": "6 saat sıcaklığı muhafaza etti"
+    },
+    {
+     "yorum_id": 327,
+     "konu": "Sıcak ve Soğuk Tutma",
+     "duygu": "olumlu",
+     "kanit": "sıcağı da soğuğu da saatlerce koruyor"
+    },
+    {
+     "yorum_id": 645,
+     "konu": "Sıcak ve Soğuk Tutma",
+     "duygu": "olumlu",
+     "kanit": "akşam 7'de koydum, 12'de hala sıcacıktı"
+    },
+    {
+     "yorum_id": 655,
+     "konu": "Sıcak ve Soğuk Tutma",
+     "duygu": "olumlu",
+     "kanit": "6 saat denedim, hala sıcacıktı"
+    },
+    {
+     "yorum_id": 676,
+     "konu": "Sıcak ve Soğuk Tutma",
+     "duygu": "olumlu",
+     "kanit": "4 saate kadar sıcak, 5-6. saatte ılık"
+    },
+    {
+     "yorum_id": 702,
+     "konu": "Sıcak ve Soğuk Tutma",
+     "duygu": "olumlu",
+     "kanit": "ertesi sabah 6'da hala soğuktu, 10'da normal"
+    },
+    {
+     "yorum_id": 737,
+     "konu": "Sıcak ve Soğuk Tutma",
+     "duygu": "olumlu",
+     "kanit": "7 saat sonra buzlar neredeyse hiç erimemiş"
+    },
+    {
+     "yorum_id": 738,
+     "konu": "Sıcak ve Soğuk Tutma",
+     "duygu": "olumlu",
+     "kanit": "Gördüğüm en iyi soğuk tutan termos"
+    },
+    {
+     "yorum_id": 740,
+     "konu": "Sıcak ve Soğuk Tutma",
+     "duygu": "olumlu",
+     "kanit": "12 saate kadar sıcak tutuyor"
+    },
+    {
+     "yorum_id": 743,
+     "konu": "Sıcak ve Soğuk Tutma",
+     "duygu": "olumlu",
+     "kanit": "Buz küpleri sabaha kadar hâlâ duruyordu"
+    },
+    {
+     "yorum_id": 750,
+     "konu": "Sıcak ve Soğuk Tutma",
+     "duygu": "olumlu",
+     "kanit": "6 saat sonra marka ile neredeyse aynı ısı"
+    },
+    {
+     "yorum_id": 775,
+     "konu": "Sıcak ve Soğuk Tutma",
+     "duygu": "olumlu",
+     "kanit": "En az 8 saat içeceği sıcak tutuyor"
+    },
+    {
+     "yorum_id": 319,
+     "konu": "Sızdırmazlık ve Akıtma",
+     "duygu": "olumlu",
+     "kanit": "kapağından su akıtmıyor"
+    },
+    {
+     "yorum_id": 327,
+     "konu": "Sızdırmazlık ve Akıtma",
+     "duygu": "olumlu",
+     "kanit": "kesinlikle sızdırmıyor"
+    },
+    {
+     "yorum_id": 675,
+     "konu": "Sızdırmazlık ve Akıtma",
+     "duygu": "olumlu",
+     "kanit": "akıtma yapmıyor"
+    },
+    {
+     "yorum_id": 704,
+     "konu": "Sızdırmazlık ve Akıtma",
+     "duygu": "olumlu",
+     "kanit": "hiç akıtmıyor"
+    },
+    {
+     "yorum_id": 705,
+     "konu": "Sızdırmazlık ve Akıtma",
+     "duygu": "olumlu",
+     "kanit": "çok güzel sızdırmıyor"
+    },
+    {
+     "yorum_id": 737,
+     "konu": "Sızdırmazlık ve Akıtma",
+     "duygu": "olumlu",
+     "kanit": "Kazara sızıntıyı önleyen kilit var"
+    },
+    {
+     "yorum_id": 741,
+     "konu": "Sızdırmazlık ve Akıtma",
+     "duygu": "olumlu",
+     "kanit": "İyi kapanıyor, sızdırmıyor"
+    },
+    {
+     "yorum_id": 750,
+     "konu": "Sızdırmazlık ve Akıtma",
+     "duygu": "olumsuz",
+     "kanit": "Kapak basınçla fırladı, sıcak kahve döküldü"
+    },
+    {
+     "yorum_id": 752,
+     "konu": "Sızdırmazlık ve Akıtma",
+     "duygu": "olumsuz",
+     "kanit": "Birkaç ay sonra kapaktan su sızdırmaya başladı"
+    },
+    {
+     "yorum_id": 770,
+     "konu": "Sızdırmazlık ve Akıtma",
+     "duygu": "olumsuz",
+     "kanit": "Çevirince akıntı yaptı, basınçla fışkırıyor"
+    },
+    {
+     "yorum_id": 329,
+     "konu": "Orijinallik ve Garanti",
+     "duygu": "olumsuz",
+     "kanit": "orijinal olduğunu düşünmüyor, farklar var"
+    },
+    {
+     "yorum_id": 698,
+     "konu": "Orijinallik ve Garanti",
+     "duygu": "olumsuz",
+     "kanit": "dışarıdan orijinal görünse de içi sorunlu"
+    },
+    {
+     "yorum_id": 702,
+     "konu": "Orijinallik ve Garanti",
+     "duygu": "olumlu",
+     "kanit": "sorgulamasını yaptı, orijinal stanley"
+    },
+    {
+     "yorum_id": 772,
+     "konu": "Orijinallik ve Garanti",
+     "duygu": "olumlu",
+     "kanit": "Orijinal ürün"
+    },
+    {
+     "yorum_id": 315,
+     "konu": "Tasarım ve Ergonomi",
+     "duygu": "olumlu",
+     "kanit": "simli yapısı var, daha çok hoşuma gitti"
+    },
+    {
+     "yorum_id": 319,
+     "konu": "Tasarım ve Ergonomi",
+     "duygu": "olumlu",
+     "kanit": "çantada rahat taşınabilir boyutta"
+    },
+    {
+     "yorum_id": 643,
+     "konu": "Tasarım ve Ergonomi",
+     "duygu": "olumlu",
+     "kanit": "fotoğraflardaki gibi çok güzel"
+    },
+    {
+     "yorum_id": 656,
+     "konu": "Tasarım ve Ergonomi",
+     "duygu": "olumlu",
+     "kanit": "istediğim renk"
+    },
+    {
+     "yorum_id": 668,
+     "konu": "Tasarım ve Ergonomi",
+     "duygu": "olumlu",
+     "kanit": "görselle birebir aynıydı"
+    },
+    {
+     "yorum_id": 669,
+     "konu": "Tasarım ve Ergonomi",
+     "duygu": "olumlu",
+     "kanit": "çok güzel şık bir ürün"
+    },
+    {
+     "yorum_id": 675,
+     "konu": "Tasarım ve Ergonomi",
+     "duygu": "olumlu",
+     "kanit": "görünüşü de çok güzel"
+    },
+    {
+     "yorum_id": 676,
+     "konu": "Tasarım ve Ergonomi",
+     "duygu": "olumlu",
+     "kanit": "rengi, modeli, içi aşırı rahat ve güzel"
+    },
+    {
+     "yorum_id": 685,
+     "konu": "Tasarım ve Ergonomi",
+     "duygu": "olumlu",
+     "kanit": "markalar kadar güzel, tonunu beğendim"
+    },
+    {
+     "yorum_id": 704,
+     "konu": "Tasarım ve Ergonomi",
+     "duygu": "olumlu",
+     "kanit": "rengi çok güzel"
+    },
+    {
+     "yorum_id": 737,
+     "konu": "Tasarım ve Ergonomi",
+     "duygu": "olumsuz",
+     "kanit": "Kulp biraz abartılı bulunmuş"
+    },
+    {
+     "yorum_id": 738,
+     "konu": "Tasarım ve Ergonomi",
+     "duygu": "olumlu",
+     "kanit": "Rahat, çanta gibi her yere taşınabiliyor"
+    },
+    {
+     "yorum_id": 743,
+     "konu": "Tasarım ve Ergonomi",
+     "duygu": "olumlu",
+     "kanit": "İçmesi çok kolay, son damlasına kadar"
+    },
+    {
+     "yorum_id": 767,
+     "konu": "Tasarım ve Ergonomi",
+     "duygu": "olumlu",
+     "kanit": "Çok güzel duruyor"
+    },
+    {
+     "yorum_id": 669,
+     "konu": "Kişiselleştirme ve Yazı",
+     "duygu": "olumlu",
+     "kanit": "yazı tam istediğim gibiydi"
+    },
+    {
+     "yorum_id": 326,
+     "konu": "Malzeme ve Üretim Kalitesi",
+     "duygu": "olumlu",
+     "kanit": "stanley kalitesi ömürlük"
+    },
+    {
+     "yorum_id": 327,
+     "konu": "Malzeme ve Üretim Kalitesi",
+     "duygu": "olumlu",
+     "kanit": "süper kalite"
+    },
+    {
+     "yorum_id": 649,
+     "konu": "Malzeme ve Üretim Kalitesi",
+     "duygu": "olumlu",
+     "kanit": "ürün kalitesi iyi"
+    },
+    {
+     "yorum_id": 677,
+     "konu": "Malzeme ve Üretim Kalitesi",
+     "duygu": "olumlu",
+     "kanit": "çok kaliteli bir ürün"
+    },
+    {
+     "yorum_id": 689,
+     "konu": "Malzeme ve Üretim Kalitesi",
+     "duygu": "olumsuz",
+     "kanit": "her yeri çizik, tutma yeri yamuk, hasarlı"
+    },
+    {
+     "yorum_id": 692,
+     "konu": "Malzeme ve Üretim Kalitesi",
+     "duygu": "olumlu",
+     "kanit": "güzel, kullanışlı ve sağlam bir ürün"
+    },
+    {
+     "yorum_id": 702,
+     "konu": "Malzeme ve Üretim Kalitesi",
+     "duygu": "olumlu",
+     "kanit": "ağır kaliteli bir ürün"
+    },
+    {
+     "yorum_id": 741,
+     "konu": "Malzeme ve Üretim Kalitesi",
+     "duygu": "olumlu",
+     "kanit": "Sağlam hissettiriyor"
+    },
+    {
+     "yorum_id": 743,
+     "konu": "Malzeme ve Üretim Kalitesi",
+     "duygu": "olumlu",
+     "kanit": "Silikon ağızlık ısırmaya rağmen hasar görmüyor"
+    },
+    {
+     "yorum_id": 750,
+     "konu": "Malzeme ve Üretim Kalitesi",
+     "duygu": "olumsuz",
+     "kanit": "1,5 ayda kapak arızası, kalite beklentisi karşılanmadı"
+    },
+    {
+     "yorum_id": 751,
+     "konu": "Malzeme ve Üretim Kalitesi",
+     "duygu": "olumlu",
+     "kanit": "Ürün çok kaliteli"
+    },
+    {
+     "yorum_id": 751,
+     "konu": "Malzeme ve Üretim Kalitesi",
+     "duygu": "olumsuz",
+     "kanit": "Makinede yıkayınca soyuldu, elde yıkamak gerekiyor"
+    },
+    {
+     "yorum_id": 762,
+     "konu": "Malzeme ve Üretim Kalitesi",
+     "duygu": "olumsuz",
+     "kanit": "Plastik kokuyor biraz"
+    },
+    {
+     "yorum_id": 770,
+     "konu": "Malzeme ve Üretim Kalitesi",
+     "duygu": "olumsuz",
+     "kanit": "Marka kalitesi beklentisi karşılanmadı"
+    },
+    {
+     "yorum_id": 774,
+     "konu": "Malzeme ve Üretim Kalitesi",
+     "duygu": "olumlu",
+     "kanit": "Stanley kalitesi"
+    },
+    {
+     "yorum_id": 645,
+     "konu": "Fiyat ve Performans",
+     "duygu": "olumlu",
+     "kanit": "fiyat performans ürünü"
+    },
+    {
+     "yorum_id": 655,
+     "konu": "Fiyat ve Performans",
+     "duygu": "olumlu",
+     "kanit": "uygun fiyatlı, harika bir termos"
+    },
+    {
+     "yorum_id": 743,
+     "konu": "Fiyat ve Performans",
+     "duygu": "olumlu",
+     "kanit": "Kesinlikle değer"
+    },
+    {
+     "yorum_id": 752,
+     "konu": "Fiyat ve Performans",
+     "duygu": "olumlu",
+     "kanit": "Fiyat performans ürünü"
+    },
+    {
+     "yorum_id": 754,
+     "konu": "Fiyat ve Performans",
+     "duygu": "olumlu",
+     "kanit": "Aldığı paranın hakkını veriyor"
+    },
+    {
+     "yorum_id": 760,
+     "konu": "Fiyat ve Performans",
+     "duygu": "olumlu",
+     "kanit": "Fiyat performans ürün"
+    },
+    {
+     "yorum_id": 319,
+     "konu": "Paketleme",
+     "duygu": "olumlu",
+     "kanit": "sağlam paketleme"
+    },
+    {
+     "yorum_id": 643,
+     "konu": "Paketleme",
+     "duygu": "olumlu",
+     "kanit": "paketleme süper"
+    },
+    {
+     "yorum_id": 656,
+     "konu": "Paketleme",
+     "duygu": "olumlu",
+     "kanit": "temiz ve sağlam geldi"
+    },
+    {
+     "yorum_id": 669,
+     "konu": "Paketleme",
+     "duygu": "olumlu",
+     "kanit": "kat kat paketlenmişti"
+    },
+    {
+     "yorum_id": 676,
+     "konu": "Paketleme",
+     "duygu": "olumlu",
+     "kanit": "güzel paketlemesi için teşekkür"
+    },
+    {
+     "yorum_id": 685,
+     "konu": "Paketleme",
+     "duygu": "olumlu",
+     "kanit": "paketlemesini beğendim"
+    },
+    {
+     "yorum_id": 689,
+     "konu": "Paketleme",
+     "duygu": "olumsuz",
+     "kanit": "poşete bile konmadan paketlenmiş"
+    },
+    {
+     "yorum_id": 692,
+     "konu": "Paketleme",
+     "duygu": "olumsuz",
+     "kanit": "kutusuz, pıt pıtlı, kağıda sarılmış geldi"
+    },
+    {
+     "yorum_id": 697,
+     "konu": "Paketleme",
+     "duygu": "olumsuz",
+     "kanit": "kutusu yok, kargo paketlemesi yırtık geldi"
+    },
+    {
+     "yorum_id": 702,
+     "konu": "Paketleme",
+     "duygu": "olumlu",
+     "kanit": "korunaklı kutusunda geldi"
+    },
+    {
+     "yorum_id": 760,
+     "konu": "Paketleme",
+     "duygu": "olumsuz",
+     "kanit": "Kargoyu açınca kutusu kir toz içindeydi"
+    },
+    {
+     "yorum_id": 319,
+     "konu": "Kargo ve Teslimat",
+     "duygu": "olumlu",
+     "kanit": "sabah kargo kapıda, hızlı teslim"
+    },
+    {
+     "yorum_id": 326,
+     "konu": "Kargo ve Teslimat",
+     "duygu": "olumlu",
+     "kanit": "ertesi gün elimde oldu"
+    },
+    {
+     "yorum_id": 643,
+     "konu": "Kargo ve Teslimat",
+     "duygu": "olumlu",
+     "kanit": "hemen elime ulaştı, kargocu ilgili ve nazikti"
+    },
+    {
+     "yorum_id": 645,
+     "konu": "Kargo ve Teslimat",
+     "duygu": "olumlu",
+     "kanit": "kargolaması da güzeldi"
+    },
+    {
+     "yorum_id": 649,
+     "konu": "Kargo ve Teslimat",
+     "duygu": "olumlu",
+     "kanit": "hızlı teslimat, kargo koşulları iyiydi"
+    },
+    {
+     "yorum_id": 667,
+     "konu": "Kargo ve Teslimat",
+     "duygu": "olumlu",
+     "kanit": "kargoya hızlıca verdiler, hemen elime ulaştı"
+    },
+    {
+     "yorum_id": 668,
+     "konu": "Kargo ve Teslimat",
+     "duygu": "olumlu",
+     "kanit": "hızlı teslimat"
+    },
+    {
+     "yorum_id": 688,
+     "konu": "Kargo ve Teslimat",
+     "duygu": "olumlu",
+     "kanit": "kargo hızlı ve sağlam geldi"
+    },
+    {
+     "yorum_id": 750,
+     "konu": "Kargo ve Teslimat",
+     "duygu": "olumlu",
+     "kanit": "Sipariş ertesi gün teslim edildi"
+    },
+    {
+     "yorum_id": 319,
+     "konu": "Satıcı İletişimi ve Hediyeler",
+     "duygu": "olumlu",
+     "kanit": "satıcıya teşekkür ediyor, tavsiye ediyorum"
+    },
+    {
+     "yorum_id": 668,
+     "konu": "Satıcı İletişimi ve Hediyeler",
+     "duygu": "olumlu",
+     "kanit": "satıcıya teşekkür, hediye çok beğenildi"
+    },
+    {
+     "yorum_id": 689,
+     "konu": "Satıcı İletişimi ve Hediyeler",
+     "duygu": "olumsuz",
+     "kanit": "kontrol etmeden hasarlı ürün gönderilmiş"
+    },
+    {
+     "yorum_id": 698,
+     "konu": "Satıcı İletişimi ve Hediyeler",
+     "duygu": "olumsuz",
+     "kanit": "satıcının kendisine açıklama yapmasını bekliyor"
+    },
+    {
+     "yorum_id": 702,
+     "konu": "Satıcı İletişimi ve Hediyeler",
+     "duygu": "olumlu",
+     "kanit": "orijinal ürün gönderdi, satıcıyı tavsiye ederim"
+    },
+    {
+     "yorum_id": 751,
+     "konu": "Satıcı İletişimi ve Hediyeler",
+     "duygu": "olumlu",
+     "kanit": "Satıcıya helal olsun"
+    },
+    {
+     "yorum_id": 659,
+     "konu": "Genel Memnuniyet",
+     "duygu": "olumlu",
+     "kanit": "çok güzel olmuş, aşırı beğendik"
+    },
+    {
+     "yorum_id": 666,
+     "konu": "Genel Memnuniyet",
+     "duygu": "olumlu",
+     "kanit": "mükemmel, beklediğimden iyi"
+    },
+    {
+     "yorum_id": 707,
+     "konu": "Genel Memnuniyet",
+     "duygu": "olumlu",
+     "kanit": "güvenle alabilirsiniz"
+    },
+    {
+     "yorum_id": 710,
+     "konu": "Genel Memnuniyet",
+     "duygu": "olumlu",
+     "kanit": "çook güzel"
+    },
+    {
+     "yorum_id": 717,
+     "konu": "Genel Memnuniyet",
+     "duygu": "olumlu",
+     "kanit": "Bayıldım, çok güzel, çok hoştu"
+    },
+    {
+     "yorum_id": 753,
+     "konu": "Genel Memnuniyet",
+     "duygu": "olumlu",
+     "kanit": "Günlük kullanım için yeterli"
+    },
+    {
+     "yorum_id": 777,
+     "konu": "Genel Memnuniyet",
+     "duygu": "olumlu",
+     "kanit": "Ürün çok iyi"
+    },
+    {
+     "yorum_id": 763,
+     "konu": "Diğer",
+     "duygu": "nötr",
+     "kanit": "Çay kahve için aldı, su için daha uygun"
+    }
+   ],
+   "satici": [
+    {
+     "yorum_id": 315,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    },
+    {
+     "yorum_id": 316,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    },
+    {
+     "yorum_id": 319,
+     "sorunlar": [],
+     "duygu": "olumlu",
+     "kanit": "Sipariş verdim sabah kargo kapıda sağlam paketleme"
+    },
+    {
+     "yorum_id": 326,
+     "sorunlar": [],
+     "duygu": "olumlu",
+     "kanit": "Ertesi gün elimde oldu"
+    },
+    {
+     "yorum_id": 327,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    },
+    {
+     "yorum_id": 329,
+     "sorunlar": [
+      "sahte ürün şüphesi"
+     ],
+     "duygu": "olumsuz",
+     "kanit": "Müşteri ürünün orijinal olmadığını düşünüyor"
+    },
+    {
+     "yorum_id": 643,
+     "sorunlar": [],
+     "duygu": "olumlu",
+     "kanit": "paketleme süper ve hemen elime ulaştı"
+    },
+    {
+     "yorum_id": 645,
+     "sorunlar": [],
+     "duygu": "olumlu",
+     "kanit": "kargolaması da güzeldi"
+    },
+    {
+     "yorum_id": 649,
+     "sorunlar": [],
+     "duygu": "olumlu",
+     "kanit": "hızlı teslimat oldu kargo koşulları sağlam"
+    },
+    {
+     "yorum_id": 655,
+     "sorunlar": [],
+     "duygu": "olumlu",
+     "kanit": "gelir gelmez hemen deneme yaptım"
+    },
+    {
+     "yorum_id": 656,
+     "sorunlar": [],
+     "duygu": "olumlu",
+     "kanit": "herhangi bir sorun yok temiz ve sağlam"
+    },
+    {
+     "yorum_id": 659,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    },
+    {
+     "yorum_id": 666,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    },
+    {
+     "yorum_id": 667,
+     "sorunlar": [],
+     "duygu": "olumlu",
+     "kanit": "kargoya hızlıca verdiler hemen elime ulaştı"
+    },
+    {
+     "yorum_id": 668,
+     "sorunlar": [],
+     "duygu": "olumlu",
+     "kanit": "Ürün görselle birebir aynıydı hızlı teslimattı"
+    },
+    {
+     "yorum_id": 669,
+     "sorunlar": [],
+     "duygu": "olumlu",
+     "kanit": "kargo çok özenliydi kat kat paketlenmişti"
+    },
+    {
+     "yorum_id": 675,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    },
+    {
+     "yorum_id": 676,
+     "sorunlar": [],
+     "duygu": "olumlu",
+     "kanit": "Güzel paketlemesi için satıcıya teşekkür ediyor"
+    },
+    {
+     "yorum_id": 677,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    },
+    {
+     "yorum_id": 685,
+     "sorunlar": [],
+     "duygu": "olumlu",
+     "kanit": "Paketlemesini çok beğendim"
+    },
+    {
+     "yorum_id": 688,
+     "sorunlar": [],
+     "duygu": "olumlu",
+     "kanit": "Kargo hızlı ve sağlam geldi"
+    },
+    {
+     "yorum_id": 689,
+     "sorunlar": [
+      "hasarlı veya kusurlu gönderim",
+      "özensiz paketleme"
+     ],
+     "duygu": "olumsuz",
+     "kanit": "Her yeri hasar içinde, poşete bile konmadan paketlenmiş"
+    },
+    {
+     "yorum_id": 692,
+     "sorunlar": [
+      "özensiz paketleme"
+     ],
+     "duygu": "olumsuz",
+     "kanit": "Stanley kutusuz, kağıda sarılmış geldi"
+    },
+    {
+     "yorum_id": 697,
+     "sorunlar": [
+      "özensiz paketleme"
+     ],
+     "duygu": "olumsuz",
+     "kanit": "kargo paketlemesi yırtık geldi"
+    },
+    {
+     "yorum_id": 698,
+     "sorunlar": [
+      "sahte ürün şüphesi"
+     ],
+     "duygu": "olumsuz",
+     "kanit": "Dışarıdan orijinal gibi görünüyor, açınca sorun var"
+    },
+    {
+     "yorum_id": 702,
+     "sorunlar": [],
+     "duygu": "olumlu",
+     "kanit": "orjinal ürün gönderdi ve korunaklı kutusunda idi"
+    },
+    {
+     "yorum_id": 704,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    },
+    {
+     "yorum_id": 705,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    },
+    {
+     "yorum_id": 707,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    },
+    {
+     "yorum_id": 710,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    },
+    {
+     "yorum_id": 717,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    },
+    {
+     "yorum_id": 737,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    },
+    {
+     "yorum_id": 738,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    },
+    {
+     "yorum_id": 740,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    },
+    {
+     "yorum_id": 741,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    },
+    {
+     "yorum_id": 743,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    },
+    {
+     "yorum_id": 750,
+     "sorunlar": [],
+     "duygu": "olumlu",
+     "kanit": "08.01 sipariş, 09.01 teslim, hızlı"
+    },
+    {
+     "yorum_id": 751,
+     "sorunlar": [],
+     "duygu": "olumlu",
+     "kanit": "satıcıya helal olsun ürün çok kaliteli"
+    },
+    {
+     "yorum_id": 752,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    },
+    {
+     "yorum_id": 753,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    },
+    {
+     "yorum_id": 754,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    },
+    {
+     "yorum_id": 760,
+     "sorunlar": [
+      "özensiz paketleme"
+     ],
+     "duygu": "olumsuz",
+     "kanit": "kendi kutusu kir toz içindeydi"
+    },
+    {
+     "yorum_id": 762,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    },
+    {
+     "yorum_id": 763,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    },
+    {
+     "yorum_id": 767,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    },
+    {
+     "yorum_id": 770,
+     "sorunlar": [],
+     "duygu": "nötr",
+     "kanit": "iade talebi oluşturacağım; ürün akıntı yapıyor"
+    },
+    {
+     "yorum_id": 772,
+     "sorunlar": [],
+     "duygu": "olumlu",
+     "kanit": "Orijinal ürün"
+    },
+    {
+     "yorum_id": 774,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    },
+    {
+     "yorum_id": 775,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    },
+    {
+     "yorum_id": 777,
+     "sorunlar": [],
+     "duygu": null,
+     "kanit": null
+    }
+   ]
+  }
+ }
+}
