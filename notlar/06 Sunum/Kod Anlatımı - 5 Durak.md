@@ -38,7 +38,7 @@ if tamam < 2:
 
 | Satır | Kod | Anlamı |
 |---|---|---|
-| 62 | `primary_key=True` | Her ürünün benzersiz numarası |
+| 63 | `primary_key=True` | Her ürünün benzersiz numarası |
 | 64 | `ForeignKey("platformlar.platform_id")` | Ürünü platform tablosuna bağlıyor |
 | 67 | `link = ... unique=True` | Aynı ürün iki kez kaydedilemiyor |
 
