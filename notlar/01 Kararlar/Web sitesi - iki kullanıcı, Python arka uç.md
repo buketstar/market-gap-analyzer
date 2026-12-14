@@ -224,3 +224,4 @@ tarih: 2026-11-25
 - Yeni slaytlar: `aiozet` (iki gerçek özet ekran görüntüsü: biri yalnızca övgü, diğerinde olumsuzlar tek cümlede), `yaklasim` (pazaryeri özeti ile MarketGap Analyzer karşılaştırma tablosu), `asamalar` (Ekim veri toplama → Kasım pazar haritası, yapay zekâ analizi, doğrulama → Aralık ürün ve Claude'a geçiş).
 - Yeni sıra: kapak, aiozet, yaklasim, problem, asamalar, pipeline…
 - PDF'ler masaüstünde yeniden üretildi: `MarketGap Sunum/MarketGap_Sunum_EN.pdf` ve `_TR.pdf`.
+- 2026-12-14: GitHub hazırlığı — README ve .env.example eklendi; pandas, langchain, playwright-stealth requirements'tan çıktı (kodda yok); eski SQLite .db, kişisel PDF ve .obsidian takipten çıkarıldı (yerelde duruyor). Depo adresi bekleniyor.
