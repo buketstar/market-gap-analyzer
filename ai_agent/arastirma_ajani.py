@@ -1,3 +1,4 @@
+
 """Adım 4 — Araştırma ajanı: temizlenmiş ve segmentlenmiş pazardan rakip ürünleri seçer, yorumlarını toplar,
 veri yeterli olunca durur.
 

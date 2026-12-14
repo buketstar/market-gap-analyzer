@@ -22,3 +22,8 @@ guncelleme: 2026-10-19
 
 ## Demo planı
 - Canlı demoda engellenme ve Gemini kotası riski var → **ana demo önceden toplanmış veriyle**, küçük bir parça (1 platform, 15 yorum) canlı.
+
+## 2026-12-12 — Slayt sunumu hazırlandı (İngilizce, 14 slayt, 10–15 dk)
+Link: https://claude.ai/artifact/QpkYCtmfbxCSAxjfmS6nYd (özel; paylaşmak için sayfadaki Share menüsü). PPTX/PDF olarak indirilebilir.
+Sıra: kapak · problem (86% satıcı şikâyeti 4–5★'da) · 7 adımlı akış · veri (6 pazar, 628 ürün, 718 yorum) · kod: ajan döngüsü · kod: Pydantic şema + alıntı doğrulama (9–10 işaret → 4/4) · kod: fırsat skoru + termos örneği (100×0,30×0,22×0,33=2,2) · termos fırsat endeksi grafiği · satış kanalı (33% / 86% / 4) · 6 pazar tablosu · F1 grafiği (termos vs ayakkabı) · site ekran görüntüsü · sınırlar · kapanış. Her slaytta konuşmacı notu var.
+- 2026-12-12 tutarlılık kontrolü (slayt ↔ kod/veri): skorla() satırları koda birebir (kodda `frekans`); ajan döngüsü gerçek satırlarla (yalnız günlük/hata kısımları çıkarıldı); SaticiDurumu "4 of 9 fields" + `= None`; "newest 30" düzeltildi → 6 pazarın 4'ü ürün başına 15 yorumla (30'a geçişten önce) analiz edilmiş; termos "135 reviews (15 each)"; alıntı "Turkish'ten çeviri, birebir doğrulandı"; süre 15–40 dk; ajan 4–12 ürün / 23–148 taranan. Diğer tüm rakamlar API ile doğrulandı.

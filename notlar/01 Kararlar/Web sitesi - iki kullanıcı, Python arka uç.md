@@ -189,3 +189,38 @@ tarih: 2026-11-25
 - Yön: Ürün = pazar yorumlarından rakiplerin zayıf noktalarını gösteren analiz aracı; Karakter = sakin, kanıta dayalı, dobra; Dünya = analist masası (lacivert dosya, beyaz rapor, alıntılar); Anlar = fırsat haritası + fırsat kartlarındaki gerçek alıntılar; İmza = logodaki ayrık yeşil dilim.
 - Uygulanan: başlık/değer kalınlıkları 650–700 → 600; italik kaldırıldı (alıntılar ve kapsam örneği düz, birincil renk); tüm boşluklar 4 px ızgarasında (6/10/14/18/22 → 8/12/16/20/24); analiz adımlarında ○✓●✕ glifleri yerine durum noktası (boş halka, dolu yeşil, canlı, mercan; ekran okuyucu etiketli), kapsam örneklerinde ✓✕ yerine renkli nokta, "✕ Filtreleri temizle" → "Filtreleri temizle"; giriş başlığı sonundaki nokta kaldırıldı; "yapay zekâ" tekrarları azaltıldı (sayaç "yorum incelendi", footer "pazar araştırma aracı"); düğme bağlantılarında alt çizgi kaldırıldı.
 - Öneri olarak bırakılan (uygulanmadı): girişin sağına gerçek veriden ürün önizlemesi; rapor sekmelerinde tek ana grafik + küçük yan grafik hiyerarşisi.
+
+## 2026-12-12 · Claude Haiku 5.5 denemesi
+- `analiz/llm.py`'ye `claude_json_iste()` eklendi (model `claude-haiku-5-5`, Pydantic şemalı `messages.parse`). `list[Model]` şemaları sarılıp açılıyor.
+- `.env`'de `LLM_SAGLAYICI=claude` olursa tüm `json_iste` çağrıları Claude'a gider; ajan döngüsü (`uret`, function calling) Gemini'de kalır.
+- Deneme betiği: `deneme_claude.py`. Bekleyen: kullanıcının `.env`'e `ANTHROPIC_API_KEY` eklemesi (sohbete yapıştırılan anahtarlar kullanılmadı, iptal önerildi).
+- 2026-12-12 test: anahtar `.env`'e eklendi, `deneme_claude.py` çalıştı. 6,3 sn, örnek termos yorumundan 3 konu çıktı (sıcak tutma olumlu, kargoda ezilme olumsuz, kapak sızdırma olumsuz), hepsi doğru. Not: yeni Console anahtarları `sk-ant-usr-` ile başlıyor, bu anahtarın süresi 2027-01-11'de doluyor.
+
+## 2026-12-12 · Karar: Gemini bırakıldı, tüm hat Claude Haiku 5.5
+- Kullanıcı kararı: "Gemini ile yapmak istemiyorum". `analiz/llm.py` artık yalnızca Claude kullanıyor (`json_iste` = `messages.parse` + Pydantic, `mesaj` = ajan turu). `LLM_SAGLAYICI` anahtarı kaldırıldı.
+- Yeniden deneme işini SDK yapıyor (`max_retries=6`, zaman aşımı 180 sn). Bakiye biterse ya da hız sınırı geçmezse `KotaBitti` veriliyor; çağıranlar eskisi gibi ilerlemeyi kaydedip duruyor.
+- `musteri_sesi`, `satici`: doğrudan `uret` yerine `json_iste(..., sessiz=True)`. Ajan: Gemini function calling yerine Claude tool use; araç şeması metot imzası ve docstring'den (`arac_tanimi`).
+- Test: ajan termosta `--sadece-secim` ile 7 adımda, 17 sn'de 11 rakip seçti, eksik yok (ajan_calismalari #15).
+- DİKKAT: Veritabanındaki mevcut etiketler ve slaytlardaki sonuçlar Gemini ile üretildi. Slaytlarda "Gemini" geçen yerler (pipeline, agent) yeniden analiz yapılmadan değiştirilmemeli.
+- Eski prototipler (insight_agent.py, canli_analiz.py, test_api.py) 2026-12-12 silindi (git geçmişinde duruyor).
+
+## 2026-12-12 · Gemini ve Claude, aynı 111 insan etiketinde
+- `analiz/claude_karsilastirma.py`: elle etiketlenen yorumlar Claude ile yeniden etiketlenip satıcı taramasından geçiriliyor, F1 iki model için yan yana. Her şey tek DB işleminde yapılıp geri alınıyor; sayımlar önce ve sonra aynı (1233 / 2248 / 1098). Claude etiketleri `data/claude_karsilastirma.json`'da.
+- Termos (50 yorum), Gemini → Claude: şikâyet var mı 0.95 → 0.91, konu tespiti 0.83 → 0.86, ABSA 0.81 → 0.85, olumsuz 0.83 → 0.75, satıcı taraması 0.80 → 0.80.
+- Spor ayakkabı (61 yorum), Gemini → Claude: şikâyet 0.91 → 0.98, konu 0.63 → 0.65, ABSA 0.59 → 0.61, olumsuz 0.51 → 0.58, satıcı taraması 0.89 → 0.73.
+- Yorum: modeller benzer aralıkta. Örneklem küçük (0.05 genelde 1–3 yorum). Prompt'lar bu yorumlardaki Gemini hatalarına göre düzeltildiği için Gemini avantajlı.
+- Slayt güncellendi (sürüm 14): accuracy (karşılaştırma tablosu), agent (kod artık Claude tool use döngüsü), pipeline (6 pazar Gemini ile, sonrası Claude), cover (teknoloji listesinde Claude).
+
+## 2026-12-12 · Slaytta örnek pazar artık airfryer (sürüm 15)
+- Airfryer, Claude ile yapılan ilk tam analiz (iş #5, ajan çalıştırması #16): 143 ürün tarandı, 11 rakip seçildi, 306 yorum (ürün başına en yeni 30), 4 platform.
+- Fırsat endeksi: Satıcı ve iletişim 100 (%72 olumsuz, 9/11 ürün), Paketleme 51, Arıza ve sigorta 49, Kullanılmış veya sahte ürün 33, Pişirme performansı 16 (en çok konuşulan konu ama yalnızca %12 olumsuz).
+- Satıcı: 1–3★ yorumların %67'si satıcı/teslimat kaynaklı. Satıcı şikâyeti olan yorumların ortalaması 2.3★, olmayanların 4.7★. 10 yorum kullanılmış veya açılmış ürün diyor (11 ilanın 4'ünde).
+- Değişen slaytlar: termos.html (airfryer fırsat çubukları), seller, score (örnek hesap 100 × 0.127 × 0.718 × 0.818 = 7.5), markets (7 pazar), data (7 pazar / 771 ürün / 1.024 yorum), product (airfryer ekran görüntüsü), pipeline, agent.
+- Problem slaytındaki %86 bilgisi termostan ve slaytta da öyle yazıyor, değişmedi.
+- Not: Claude'un satıcı taramasındaki `kanit` alanı birebir alıntı değil, kısa Türkçe özet. Birebir alıntı kontrolü yalnızca puan yönlendirmede ve kapsam dışı bırakmada yapılıyor. Slayttaki alıntı yorum metninin tamamının çevirisi.
+
+## 2026-12-14 · Slaytlara giriş bölümü eklendi (iki deste de 17 slayt)
+- Projenin çıkış noktası (kullanıcının görüşü): pazaryerlerinin yapay zekâ yorum özetleri yetersiz, ürünü satın aldırmaya yönelik ve satıcı taraflı.
+- Yeni slaytlar: `aiozet` (iki gerçek özet ekran görüntüsü: biri yalnızca övgü, diğerinde olumsuzlar tek cümlede), `yaklasim` (pazaryeri özeti ile MarketGap Analyzer karşılaştırma tablosu), `asamalar` (Ekim veri toplama → Kasım pazar haritası, yapay zekâ analizi, doğrulama → Aralık ürün ve Claude'a geçiş).
+- Yeni sıra: kapak, aiozet, yaklasim, problem, asamalar, pipeline…
+- PDF'ler masaüstünde yeniden üretildi: `MarketGap Sunum/MarketGap_Sunum_EN.pdf` ve `_TR.pdf`.

@@ -1,15 +1,11 @@
-playwright
-beautifulsoup4
-pandas
-sqlalchemy
-langchain
-streamlit
-python-dotenv
-playwright-stealth
-# PostgreSQL (2026-11-23) ve projede kullanılan ama listede olmayan bağımlılıklar
-psycopg[binary]
-curl_cffi
-pydantic
-plotly==5.24.1
-flask==3.0.3
 anthropic
+pydantic
+sqlalchemy
+psycopg[binary]
+python-dotenv
+playwright
+curl_cffi
+beautifulsoup4
+flask==3.0.3
+plotly==5.24.1
+streamlit

@@ -8,3 +8,9 @@ data/is_gunlukleri/
 .claudian/
 .claude/skills/
 .impeccable/
+
+# Eski SQLite veritabanları (2026-11-23'te PostgreSQL'e taşındı; yerelde duruyor)
+*.db
+# Kişisel / editör dosyaları
+*.pdf
+.obsidian/
