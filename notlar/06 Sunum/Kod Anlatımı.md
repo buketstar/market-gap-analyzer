@@ -1,5 +1,19 @@
 # Kod anlatımı: çalışma rehberi
 
+## Kısa plan: sunumda sadece bunları anlat (5–6 dk)
+
+| Sıra | Dosya | Süre | Söyleyeceğin ana fikir |
+|---|---|---|---|
+| 1 | `analiz/is_yurutucu.py:37` | 30 sn | "Siteye kategori yazınca bu 7 adım sırayla çalışıyor." |
+| 1b | `config/database.py:60` ve `:345` (Durak 2) | 1 dk | "21 tablo; fiyat ayrı tabloda (normalizasyon); SQL görünümüyle fiyat geçmişi." |
+| 2 | `ai_agent/arastirma_ajani.py:296` (Durak 4) | 2 dk | "Model aracı seçiyor, kod çalıştırıyor, kurallar kodda." |
+| 3 | `analiz/satici.py:103` (Durak 5) | 1,5 dk | "Model uydurursa birebir alıntıyla yakalıyorum." |
+| 4 | `analiz/firsat.py:54` (Durak 6) | 1,5 dk | "Skorda yapay zekâ yok, üç oranın çarpımı." |
+
+Diğer duraklar (veri çekme, veritabanı, Claude bağlantısı, site, F1) **yedek**: sadece hoca sorarsa açarsın. Okuyup ne olduklarını bilmen yeterli.
+
+Kütüphaneleri ayrı bir slayt ya da liste olarak anlatma. Her dosyayı açtığında en üstteki `import` satırını göster: "Burada SQLAlchemy var, veritabanı için" gibi tek cümle yeter.
+
 Bu not sunumdan önce çalışmak için. Sunumda VS Code'da dosyaları açıp kendi cümlelerinle anlatacaksın. Ezberleme; her durakta şu üç soruya cevap verebiliyorsan yeterli:
 
 1. **Ne yapıyor?**
