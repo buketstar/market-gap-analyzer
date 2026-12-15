@@ -107,6 +107,15 @@ Döngü model `bitir` diyene kadar ya da en fazla 40 tur sürüyor.
 **Sorulursa, "Bu gerçekten ajan mı?"**
 > "Sıralı kodda hangi adımın ne zaman çalışacağı önceden bellidir. Burada model her turda duruma bakıp hangi segmenti inceleyeceğine, hangi ürünü alıp hangisini bırakacağına kendisi karar veriyor. Ben sadece sınırları belirliyorum."
 
+**Sorulursa, "Ajanın türü ne?"**
+> "Tek bir LLM ajanı; Claude'un tool use (araç çağırma) özelliğiyle çalışıyor. Döngüsü ReAct tarzında: model durumu değerlendiriyor, bir araç seçiyor, sonucu görüp sonraki adıma karar veriyor. Hedef odaklı bir ajan: hedefi temsili bir rakip örneklemi oluşturmak. Kuralları kod koruyor (en fazla 40 tur, 12 ürün; eksik varken bitir reddediliyor)."
+
+**Sorulursa, "Öğrenen bir ajan mı?"**
+> "Hayır. Her çalışma sıfırdan başlıyor ve model eğitilmiyor. Çalışma içinde araç sonuçlarına göre kararını değiştiriyor ama bu kalıcı değil. Sistemi geliştiren bendim: modelin hatalarını 111 elle etiketlenmiş yorumla ölçtüm, prompt'ları ve kontrolleri buna göre düzelttim, her değişikliği sürüm numarasıyla kaydettim. Öğrenen yapmak isteseydim, veritabanında zaten duran günlükleri ve kapsam dışı çıkan ürünleri bir sonraki çalışmada ajana gösterirdim."
+
+**Sorulursa, "LangChain gibi hazır bir framework mü kullandın?"**
+> "Hayır. Döngüyü Anthropic'in kendi kütüphanesiyle kendim yazdım, yaklaşık 30 satır (satır 296–326). Böylece her adımı kontrol edip veritabanına kaydedebiliyorum."
+
 ---
 
 ## 4. Satıcı analizi: `analiz/satici.py` (1,5 dk)
