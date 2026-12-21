@@ -117,7 +117,10 @@ function plotlyYukle() {
 // Dar ekranda (telefon, küçültülmüş pencere) grafik ezilmesin: grafiğin en az genişliği var, sığmazsa kendi kutusu
 // içinde yana kaydırılır (sayfa değil). minGenislik: px (ısı haritası gibi çok sütunlu grafiklerde daha geniş).
 function grafik(sekil, minGenislik = 420) {
-  const div = h("div", { class: "grafik", style: `min-width:${minGenislik}px` });
+  // Yükseklik kutuya da yazılır: responsive modda Plotly pencere boyutu değişince yüksekliği kutudan okur; kutunun
+  // yüksekliği yoksa grafik min-height'e (120 px) eziliyordu (kullanıcı ekran görüntüsü, 2026-12-21)
+  const yukseklik = sekil.layout && sekil.layout.height;
+  const div = h("div", { class: "grafik", style: `min-width:${minGenislik}px` + (yukseklik ? `;height:${yukseklik}px` : "") });
   const kap = h("div", { class: "grafik-kaydir" }, div);
   const ipucu = h("p", { class: "kaydir-ipucu", hidden: "" }, t("← Grafiğin tamamı için yana kaydırın →", "← Scroll sideways to see the whole chart →"));
   plotlyYukle().then(Plotly => requestAnimationFrame(() => {   // kap sayfaya eklendikten sonra çiz (genişlik doğru ölçülsün)
