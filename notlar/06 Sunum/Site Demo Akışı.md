@@ -81,7 +81,9 @@ Sonra filtreyi **Tümü**'ne geri al.
 ## 7. Doğruluk (F1) sekmesi (1 dk)
 
 Bu sekme sadece **termos bardak** ve **spor ayakkabı**'da görünüyor, çünkü 111 elle etiketlenen yorum o pazarlardan. Şirket sayfasından termos bardağı aç ve **Doğruluk (F1)** sekmesine geç.
-> "Modele güvenip güvenemeyeceğimi ölçtüm: 111 yorumu modelin cevabını görmeden kendim etiketledim. Şikâyet tespitinde F1 0,91–0,98, konu + duygu 0,61–0,85."
+> "Modele güvenip güvenemeyeceğimi ölçtüm: yorumları modelin cevabını görmeden kendim etiketledim. Termosta şikâyet tespitinde F1 0,95, konu tespitinde 0,83."
+
+**Dikkat:** Bu sekmedeki sayılar veritabanındaki etiketlerden, yani **Gemini** döneminden geliyor (termos: 0,95 / 0,83 / ABSA 0,81). Claude ile aynı yorumlarda ölçtüğünde sonuçlar aynı aralıktaydı (termos: 0,91 / 0,86 / ABSA 0,85). Hoca "bu hangi model?" derse bunu söyle.
 
 ## 8. Kategorileri karşılaştır (30 sn)
 
