@@ -96,7 +96,7 @@ Bu sekme sadece **termos bardak** ve **spor ayakkabı**'da görünüyor, çünk�
 
 ## 10. Kapanış (30 sn)
 
-- Sağ üstten **EN**'e geçip bir sayfayı göster: "Site iki dilli; konu adları ve alıntılar da çevriliyor."
+- Sunum tamamen Türkçe arayüzle yapılıyor. Sorulursa: "Site İngilizce de çalışıyor" deyip sağ üstteki EN'i gösterebilirsin.
 - Kapanış slaytı (isteğe bağlı): sınırlar + teşekkürler.
 
 ---
