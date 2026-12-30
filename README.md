@@ -4,6 +4,44 @@ MIS443 dönem projesi. Bir ürün kategorisinin adını yazıyorsunuz, örneğin
 
 Pazaryerlerindeki yapay zekâ yorum özetleri satın almaya yönelik ve olumsuzları tek cümleye sıkıştırıyor. Bu proje aynı yorumları satıcı ya da platform adına değil, pazara girmek isteyen bir şirket adına okuyor: sorunlar sayılarla, yaygınlığıyla ve birebir alıntılarla gösteriliyor.
 
+Hazırlayan: Yıldız Buket Akbaş
+
+## Ekran görüntüleri
+
+Site yerelde çalışıyor (http://127.0.0.1:8050); veriler yerel PostgreSQL veritabanında olduğu için depoda yok. Aşağıdaki görüntüler airfryer pazarının analizinden (11 ürün, 306 yorum).
+
+**Giriş sayfası:** şirket ve tüketici için iki ayrı yol
+
+![Giriş sayfası](docs/ekranlar/1_giris.png)
+
+**Şirket: analiz başlatma ve analiz edilmiş pazarlar**
+
+![Şirket sayfası](docs/ekranlar/2_sirket.png)
+
+**Yönetici özeti:** pazarın tek bakışta özeti
+
+![Özet](docs/ekranlar/3_ozet.png)
+
+**Pazar:** segmentler, fiyat–puan konumlandırması, marka payları
+
+![Pazar](docs/ekranlar/4_pazar.png)
+
+**Fırsat endeksi:** 100 × sıklık × olumsuzluk × yaygınlık
+
+![Fırsatlar](docs/ekranlar/5_firsat.png)
+
+**Satıcı analizi:** düşük puanların %67'si ürün değil, satıcı ya da gönderim kaynaklı
+
+![Satıcı](docs/ekranlar/6_satici.png)
+
+**Doğruluk:** modelin etiketleri, kör insan etiketleriyle F1 üzerinden karşılaştırılıyor (termos bardak)
+
+![Doğruluk](docs/ekranlar/7_dogruluk.png)
+
+**Tüketici sayfası:** almadan önce ürün karneleri
+
+![Tüketici](docs/ekranlar/8_tuketici.png)
+
 ## Nasıl çalışıyor
 
 Web sitesinde bir kategori adı girildiğinde 7 adım sırayla çalışır ([analiz/is_yurutucu.py](analiz/is_yurutucu.py)):
