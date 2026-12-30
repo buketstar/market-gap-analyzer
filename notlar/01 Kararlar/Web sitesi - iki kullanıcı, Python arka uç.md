@@ -226,3 +226,5 @@ tarih: 2026-11-25
 - PDF'ler masaüstünde yeniden üretildi: `MarketGap Sunum/MarketGap_Sunum_EN.pdf` ve `_TR.pdf`.
 - 2026-12-14: GitHub hazırlığı — README ve .env.example eklendi; pandas, langchain, playwright-stealth requirements'tan çıktı (kodda yok); eski SQLite .db, kişisel PDF ve .obsidian takipten çıkarıldı (yerelde duruyor). Depo adresi bekleniyor.
 - 2026-12-21: GitHub'a yüklendi (private): github.com/buketstar/market-gap-analyzer, dal main.
+
+- 2026-12-31: Depo **public** yapıldı (hoca slayttaki linkten görebilsin). Öncesinde geçmiş `git filter-branch` ile temizlendi: kariyer rehberi PDF, eski SQLite `.db` dosyaları ve `.obsidian/` tüm commitlerden silindi (yerelde duruyorlar). Geçmiş tarandı: gerçek anahtar/şifre yok, commit e-postası `proje@localhost`. Son slayta `github.com/buketstar/market-gap-analyzer` eklendi, iki PDF yeniden üretildi.
